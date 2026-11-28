@@ -345,7 +345,7 @@ function checkpointState(label='Автоматическая копия',{force=
 function restoreCheckpoint(point){
  if(!point||!point.data||!Array.isArray(point.data.custom))return;
  if(!confirm('Объединить сохранённый прогресс с текущим? Новые карточки не будут удалены.'))return;
- try{checkpointState('Перед восстановлением',{force:true});safeMergeBackup(point.data);closeModal();renderWords();toast('Точка восстановления объединена с текущими данными.','good')}
+ try{checkpointState('Перед восстановлением',{force:true});safeMergeBackup(point.data);closeModal();renderWords();renderDrafts();toast('Точка восстановления объединена с текущими данными.','good')}
  catch(err){toast('Не удалось восстановить: '+err.message,'bad')}
 }
 
@@ -782,9 +782,11 @@ function wordForm(w,onSubmit,submitText='Сохранить карточку',al
 function addNewWord(prefill={}){showModal('Добавить слово или иероглиф',wordForm(prefill,w=>{
  if(builtins.has(w.ch)||state.custom.some(x=>x.ch===w.ch)){toast('Такое слово уже есть в каталоге — дубликат не добавлен.','bad');return}
  const complete=validWord(w);
+ if(!complete&&state.drafts.some(x=>x.ch===w.ch)){toast('Такой черновик уже есть. Открой его в разделе «Изучение», чтобы дополнить.','bad');return}
+ const previous=JSON.stringify(state);
  state.drafts=state.drafts.filter(x=>x.ch!==w.ch);
  if(complete)state.custom.push(w);else state.drafts.push({...w,origin:'custom'});
- if(!save())return;
+ if(!save()){state=JSON.parse(previous);updateStats();return}
  closeModal();renderWords();renderDrafts();
  if(complete)toast(`✦ ${w.ch} добавлен в каталог.`,'good');
  else{navigate('learn');$('word-drafts')?.scrollIntoView({behavior:'smooth',block:'start'});toast(`✦ ${w.ch} сохранён для уточнения. Можно дополнить позже.`,'good')}
@@ -1233,15 +1235,16 @@ function findExample(ch,recognized){
 }
 function editDraft(draft){showModal('Уточнить '+draft.ch,wordForm(draft,w=>{
  if(builtins.has(w.ch)||state.custom.some(x=>x.ch===w.ch)){toast('Такое слово уже есть в каталоге.','bad');return}
- const complete=validWord(w);state.drafts=state.drafts.filter(x=>x.ch!==draft.ch&&x.ch!==w.ch);
+ if(w.ch!==draft.ch&&state.drafts.some(x=>x.ch===w.ch)){toast('Черновик с таким словом уже существует.','bad');return}
+ const previous=JSON.stringify(state);const complete=validWord(w);state.drafts=state.drafts.filter(x=>x.ch!==draft.ch&&x.ch!==w.ch);
  if(complete)state.custom.push({...w,origin:'custom'});else state.drafts.push({...w,origin:'custom'});
- if(!save())return;closeModal();renderWords();renderDrafts();toast(complete?'Карточка добавлена в каталог.':'Черновик сохранён.','good');
+ if(!save()){state=JSON.parse(previous);updateStats();return}closeModal();renderWords();renderDrafts();toast(complete?'Карточка добавлена в каталог.':'Черновик сохранён.','good');
 },'Сохранить',true))}
 function renderDrafts(){
  const panel=$('word-drafts');if(!panel)return;panel.replaceChildren();
  const drafts=cleanPhotoDrafts(state.drafts).filter(w=>!lookup(w.ch));if(!drafts.length)return;
  const heading=document.createElement('h3');heading.textContent=`Сохранённые для уточнения · ${drafts.length}`;panel.append(heading);
- const hint=document.createElement('p');hint.className='muted tiny';hint.textContent='Здесь хранятся неполные карточки, которые можно дополнить вручную. Их можно дополнить позже; в упражнения они попадут после проверки полей.';panel.append(hint);
+ const hint=document.createElement('p');hint.className='muted tiny';hint.textContent='Дополни черновики вручную. В упражнения карточки попадут после заполнения и проверки всех полей.';panel.append(hint);
  const list=document.createElement('div');list.className='scan-list';
  for(const draft of drafts){const row=document.createElement('div');row.className='scan-card';
   const glyph=document.createElement('div');glyph.className='scan-glyph';glyph.textContent=draft.ch;
@@ -1249,7 +1252,7 @@ function renderDrafts(){
   const name=document.createElement('strong');name.textContent=`${draft.pinyin||'Чтение уточняется'} · ${draft.meaning||'Значение уточняется'}`;info.append(name);
   const actions=document.createElement('div');actions.className='row';actions.style.marginTop='10px';
   actions.append(makeBtn('✎ Уточнить','soft',()=>editDraft(draft)));
-  actions.append(makeBtn('Удалить','ghost',()=>{state.drafts=state.drafts.filter(x=>x.ch!==draft.ch);save();renderDrafts()}));
+  actions.append(makeBtn('Удалить','ghost',()=>{const previous=state.drafts;state.drafts=state.drafts.filter(x=>x.ch!==draft.ch);if(!save()){state.drafts=previous;updateStats();return}renderDrafts()}));
   info.append(actions);row.append(glyph,info);list.append(row);
  }
  panel.append(list);
@@ -1346,14 +1349,14 @@ function openSettings(){
  validateBackup(raw.data);
  const count=(raw.data.learned||[]).length,personal=raw.data.custom.length;
  if(!confirm(`Объединить резервную копию с текущими данными?\nВ файле: ${count} изученных слов и ${personal} личных карточек.\nТекущие данные останутся.`))return;
- checkpointState('Перед импортом',{force:true});safeMergeBackup(raw.data);closeModal();renderWords();toast('Резервная копия объединена. Дубликаты исключены.','good')
+ checkpointState('Перед импортом',{force:true});safeMergeBackup(raw.data);closeModal();renderWords();renderDrafts();toast('Резервная копия объединена. Дубликаты исключены.','good')
  }catch(e){toast(`Ошибка импорта: ${e.message}`,'bad')}finally{input.value=''}};
  importLabel.append(input);block.append(exportBtn,importLabel);backup.append(block);
  try{const snapshot=localStorage.getItem(LEGACY_SNAPSHOT);if(snapshot){
   const details=document.createElement('details');details.className='settings-legacy';
   const head=document.createElement('summary');head.textContent='Восстановление после обновления';details.append(head);
   const explain=document.createElement('p');explain.textContent='Если после обновления пропал прогресс, попробуй объединить его со старой копией. Текущие данные останутся.';details.append(explain);
-  const recovery=makeBtn('↶ Объединить со старой копией','ghost',()=>{try{const data=JSON.parse(snapshot);if(!data||!Array.isArray(data.custom))throw Error('Формат старых данных не распознан');if(!confirm('Объединить сохранённую старую копию с текущими данными? Текущие данные не будут удалены.'))return;safeMergeBackup(data);closeModal();renderWords();toast('Старая копия объединена с текущими данными.','good')}catch(err){toast('Не удалось восстановить: '+err.message,'bad')}});
+  const recovery=makeBtn('↶ Объединить со старой копией','ghost',()=>{try{const data=JSON.parse(snapshot);if(!data||!Array.isArray(data.custom))throw Error('Формат старых данных не распознан');if(!confirm('Объединить сохранённую старую копию с текущими данными? Текущие данные не будут удалены.'))return;safeMergeBackup(data);closeModal();renderWords();renderDrafts();toast('Старая копия объединена с текущими данными.','good')}catch(err){toast('Не удалось восстановить: '+err.message,'bad')}});
   details.append(recovery);backup.append(details);
  }}catch(_){}el.append(backup);
  const privacy=document.createElement('section');privacy.className='settings-section settings-privacy';
