@@ -6,7 +6,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "To be",
     "subtitle": "Глагол «быть»",
-    "rule": "По-русски мы говорим «я дома», «она врач», «мы друзья» — без глагола. В английском в таких предложениях нужен to be: I am at home, she is a doctor, we are friends. Выбирай форму по тому, о ком говоришь: I → am; he, she, it → is; you, we, they → are.",
+    "rule": "По-русски мы говорим «я дома», «она врач», «мы друзья» — без глагола. В английском в таких предложениях нужен to be: I am at home, she is a doctor, we are friends. Выбирай форму по тому, о ком говоришь: I → am; he, she, it → is; you, we, they → are. Для состояния, профессии и местоположения используй be, но для обычного действия отдельное am/is/are не нужно: I work — я работаю. Вопрос с be не требует do.",
     "table": [
       [
         "I",
@@ -162,7 +162,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Present Simple",
     "subtitle": "Настоящее простое",
-    "rule": "Если говоришь о привычке, факте или том, что происходит регулярно, используй Present Simple. I work every day — я работаю каждый день, а не обязательно прямо сейчас. С he, she, it в обычном утвердительном предложении добавляй к глаголу -s или -es: she works.",
+    "rule": "Если говоришь о привычке, факте или том, что происходит регулярно, используй Present Simple. I work every day — я работаю каждый день, а не обязательно прямо сейчас. С he, she, it в обычном утвердительном предложении добавляй к глаголу -s или -es: she works. С I/you/we/they используй начальную форму глагола. С he/she/it окончание появляется только в утверждении. Это время также подходит для состояний: I know her — я её знаю.",
     "table": [
       [
         "Утверждение",
@@ -180,7 +180,7 @@ window.daliaGrammarLessons=[
         "Does she work?"
       ]
     ],
-    "note": "She doesn't works — ошибка: does уже показывает форму для she, поэтому основной глагол возвращается к work. Так же в вопросе: Does she work? Study → studies, go → goes.",
+    "note": "She doesn't works — ошибка: does уже показывает форму для she, поэтому основной глагол возвращается к work. Так же в вопросе: Does she work? Study → studies, go → goes. Для глаголов состояния и обычных действий не добавляй be перед начальной формой: She works, а не She is work.",
     "examples": [
       [
         "She studies English every day.",
@@ -313,7 +313,7 @@ window.daliaGrammarLessons=[
     "category": "Артикли",
     "title": "A / an / the",
     "subtitle": "Артикли",
-    "rule": "В русском нет артиклей. A/an ставится перед исчисляемым существительным в единственном числе, когда не выделяем конкретный предмет: a book. The показывает, что слушатель может определить, о каком предмете речь: the book on the desk. С множественным числом и неисчисляемыми словами в общем смысле артикль часто не нужен. A/an также используется для профессий: an engineer.",
+    "rule": "В русском нет артиклей. A/an ставится перед исчисляемым существительным в единственном числе, когда слушателю не нужно определять, какой именно предмет имеется в виду: a book. The показывает, что слушатель может определить, о каком предмете речь: the book on the desk. С множественным числом и неисчисляемыми словами в общем смысле артикль часто не нужен. A/an также используется для профессий: an engineer. Сравни I like apples — мне нравятся яблоки вообще; I like the apples on this plate — мне нравятся конкретные яблоки на этой тарелке. Перед my, your, this артикль не ставится: my book, this book.",
     "table": [
       [
         "a",
@@ -453,7 +453,7 @@ window.daliaGrammarLessons=[
           "The cat was black."
         ],
         "wrong": [],
-        "why": "Повторно упомянутый кот требует the."
+        "why": "В условии речь идёт о том же коте, которого уже упомянули. Слушатель может определить, о каком коте речь, поэтому the."
       },
       {
         "type": "translate",
@@ -473,7 +473,7 @@ window.daliaGrammarLessons=[
     "category": "Местоимения",
     "title": "Личные и притяжательные",
     "subtitle": "I, me, my, mine — я, меня, мой",
-    "rule": "В английском форма зависит от роли слова. I — я (подлежащее), me — меня/мне (дополнение), my — мой перед названием предмета, mine — мой без повторения названия. Например: I like you; you like me; my bag; the bag is mine. У каждого лица свои формы.",
+    "rule": "В английском форма зависит от роли слова. I — я (подлежащее), me — меня/мне (дополнение), my — мой перед названием предмета, mine — мой без повторения названия. Например: I like you; you like me; my bag; the bag is mine. У каждого лица свои формы. Подлежащее — тот, о ком говорится; дополнение — тот или то, на кого направлено действие. После предлога тоже нужна форма me/him/her/us/them: with me, for her.",
     "table": [
       [
         "I / me",
@@ -642,7 +642,7 @@ window.daliaGrammarLessons=[
     "category": "Существительные",
     "title": "Множественное число",
     "subtitle": "Books, boxes, children",
-    "rule": "Чтобы сказать «две книги», обычно добавь к английскому слову -s: two books. После sh, ch, s, x, z обычно нужно -es: boxes. Если слово заканчивается на согласную и y, меняем y на -ies: city → cities. После гласной + y обычно просто -s: toy → toys. У некоторых частых слов форма особая: child → children, man → men.",
+    "rule": "Чтобы сказать «две книги», обычно добавь к английскому слову -s: two books. После sh, ch, s, x, z обычно нужно -es: boxes. Если слово заканчивается на согласную и y, меняем y на -ies: city → cities. После гласной + y обычно просто -s: toy → toys. У некоторых частых слов форма особая: child → children, man → men. У некоторых слов форма не меняется: one sheep, two sheep. Если предметов несколько, обычно меняется и форма be: one book is, two books are.",
     "table": [
       [
         "book → books",
@@ -797,7 +797,7 @@ window.daliaGrammarLessons=[
     "category": "Предлоги",
     "title": "In / on / at",
     "subtitle": "Время и место",
-    "rule": "Русское «в» может переводиться по-разному. Для времени представь масштаб: at — точное время (at six), on — день (on Monday), in — большой период (in July). Для места: at — точка или место встречи, on — поверхность, in — внутри пространства.",
+    "rule": "Русское «в» может переводиться по-разному. Для времени представь масштаб: at — точное время (at six), on — день (on Monday), in — большой период (in July). Для места: at — точка или место встречи, on — поверхность, in — внутри пространства. Для года и времени года тоже используй in: in 2026, in winter; для даты — on 5 May. С last, next, every в выражениях времени предлог обычно не нужен: next Monday.",
     "table": [
       [
         "at",
@@ -946,7 +946,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "There is / there are",
     "subtitle": "Наличие предметов",
-    "rule": "Если хочешь сообщить, что где-то что-то есть, начни с there is или there are. There is a café near here — здесь рядом есть кафе. Is используем для одного предмета или того, что обычно нельзя посчитать, are — для нескольких предметов.",
+    "rule": "Если хочешь сообщить, что где-то что-то есть, начни с there is или there are. There is a café near here — здесь рядом есть кафе. Is используем для одного предмета или того, что обычно нельзя посчитать, are — для нескольких предметов. Для отрицания можно добавить not после is/are, а в вопросе переставить их перед there. Например: There isn't any milk. Are there any chairs?",
     "table": [
       [
         "Единственное",
@@ -1090,7 +1090,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Present Continuous",
     "subtitle": "Настоящее длительное",
-    "rule": "Если действие происходит прямо сейчас или временно продолжается в этот период, используй am/is/are + глагол с -ing. I read every day — привычка. I am reading now — читаю сейчас. Не забудь обе части конструкции: am и reading.",
+    "rule": "Если действие происходит прямо сейчас или временно продолжается в этот период, используй am/is/are + глагол с -ing. I read every day — привычка. I am reading now — читаю сейчас. Не забудь обе части конструкции: am и reading. Окончание -ing иногда меняет написание: make → making (убираем конечную e), run → running (удваиваем n), study → studying. В вопросе am/is/are идёт перед подлежащим.",
     "table": [
       [
         "Утверждение",
@@ -1108,7 +1108,7 @@ window.daliaGrammarLessons=[
         "Is she working?"
       ]
     ],
-    "note": "I reading и I am read — ошибки. Нужно I am reading. Глаголы состояния вроде know обычно не требуют Continuous: I know the answer, а не I am knowing the answer.",
+    "note": "Для значения «я сейчас читаю» I reading и I am read — неверные формы: нужна конструкция I am reading. Глаголы состояния вроде know обычно употребляются в Simple: I know the answer. В этом уроке речь о действии чтения, а не о пассивном залоге.",
     "examples": [
       [
         "He is reading now.",
@@ -1244,8 +1244,8 @@ window.daliaGrammarLessons=[
     "category": "Местоимения",
     "title": "This / that / these / those",
     "subtitle": "Этот, тот, эти, те",
-    "rule": "Если показываешь на один предмет рядом, скажи this; на один дальше — that. Для нескольких предметов рядом — these, дальше — those. В русском расстояние тоже различается: «этот» и «тот».",
-    "note": "Не соединяй this с множественным числом: this books — ошибка. Говори these books. С this/that используется is, с these/those — are.",
+    "rule": "Если показываешь на один предмет рядом, скажи this; на один дальше — that. Для нескольких предметов рядом — these, дальше — those. В русском расстояние тоже различается: «этот» и «тот». Эти слова могут стоять перед существительным (this phone) или заменять его (This is mine). Расстояние может быть не только физическим: that idea — та идея, о которой уже говорили.",
+    "note": "Не соединяй this с множественным числом: this books — ошибка. Говори these books. Когда this/that сами обозначают один предмет, в Present Simple с be используются is; с these/those, обозначающими несколько предметов, — are.",
     "table": [
       [
         "this / that",
@@ -1285,7 +1285,7 @@ window.daliaGrammarLessons=[
           "These",
           "Those"
         ],
-        "why": "Одна сумка рядом — this."
+        "why": "This относится к одному предмету рядом. Сумка одна, поэтому these не подходит."
       },
       {
         "prompt": "___ are the mountains over there.",
@@ -1296,7 +1296,7 @@ window.daliaGrammarLessons=[
           "That",
           "This"
         ],
-        "why": "Горы далеко и их несколько."
+        "why": "Those указывает на несколько удалённых предметов. That относилось бы к одному предмету."
       },
       {
         "prompt": "These ___ my keys.",
@@ -1307,7 +1307,7 @@ window.daliaGrammarLessons=[
           "is",
           "am"
         ],
-        "why": "These во множественном числе."
+        "why": "These обозначает несколько предметов, поэтому форма be — are, а не is."
       },
       {
         "prompt": "That ___ your coat.",
@@ -1318,7 +1318,7 @@ window.daliaGrammarLessons=[
           "are",
           "am"
         ],
-        "why": "That обозначает один предмет."
+        "why": "That обозначает один предмет; в настоящем времени с ним употребляется is."
       },
       {
         "prompt": "___ apples here are fresh.",
@@ -1329,7 +1329,7 @@ window.daliaGrammarLessons=[
           "This",
           "That"
         ],
-        "why": "Яблоки рядом, их несколько."
+        "why": "These указывает на несколько предметов рядом. This можно было бы использовать только с одним."
       },
       {
         "type": "translate",
@@ -1338,7 +1338,7 @@ window.daliaGrammarLessons=[
           "This book is mine."
         ],
         "wrong": [],
-        "why": "This для одного предмета рядом."
+        "why": "This перед book означает «эта книга», mine заменяет my book целиком."
       },
       {
         "type": "correct",
@@ -1347,7 +1347,7 @@ window.daliaGrammarLessons=[
           "Those are my shoes."
         ],
         "wrong": [],
-        "why": "Those требует are."
+        "why": "Those обозначает несколько предметов вдали, поэтому сказуемое — are."
       },
       {
         "type": "order",
@@ -1362,7 +1362,7 @@ window.daliaGrammarLessons=[
           "my",
           "friends"
         ],
-        "why": "These + are для нескольких людей."
+        "why": "These указывает на нескольких людей рядом. Для множественного числа нужна форма are."
       },
       {
         "type": "rewrite",
@@ -1371,7 +1371,7 @@ window.daliaGrammarLessons=[
           "These chairs are red."
         ],
         "wrong": [],
-        "why": "This → these, is → are."
+        "why": "При переходе от одного стула к нескольким меняются this → these, chair → chairs и is → are."
       },
       {
         "type": "translate",
@@ -1381,7 +1381,7 @@ window.daliaGrammarLessons=[
           "That house is large."
         ],
         "wrong": [],
-        "why": "That для одного предмета дальше."
+        "why": "That указывает на один удалённый дом; с house в единственном числе нужна форма is."
       }
     ]
   },
@@ -1391,7 +1391,7 @@ window.daliaGrammarLessons=[
     "category": "Существительные",
     "title": "Possessive ’s",
     "subtitle": "Как сказать «книга Анны»",
-    "rule": "Чтобы показать, кому что принадлежит, часто добавляем 's к владельцу: Anna's book — книга Анны. У обычного множественного числа на -s ставим только апостроф: the students' books.",
+    "rule": "Чтобы показать, кому что принадлежит, часто добавляем 's к владельцу: Anna's book — книга Анны. У обычного множественного числа на -s ставим только апостроф: the students' books. Апостроф относится к владельцу, а не к предмету: Anna's books — несколько книг одной Анны; the girls' book — одна книга нескольких девочек.",
     "note": "Не путай 's принадлежности с сокращением is. Anna's bag — сумка Анны, Anna's tired — Анна устала. Children не заканчивается на s, поэтому children's toys. Если владелец — один человек, имя которого заканчивается на s, обычно допустимо James's, а в некоторых стилях James'.",
     "table": [
       [
@@ -1432,7 +1432,7 @@ window.daliaGrammarLessons=[
           "Toms",
           "Toms'"
         ],
-        "why": "Один владелец — Tom's."
+        "why": "Tom — один владелец. Добавляем апостроф и s к имени: Tom's."
       },
       {
         "prompt": "The ___ toys are here. (children)",
@@ -1443,7 +1443,7 @@ window.daliaGrammarLessons=[
           "childrens'",
           "children"
         ],
-        "why": "Неправильное множественное требует 's."
+        "why": "Children уже является множественным числом, но не оканчивается на s, поэтому добавляем 's."
       },
       {
         "prompt": "The two ___ bags are heavy. (girls)",
@@ -1454,7 +1454,7 @@ window.daliaGrammarLessons=[
           "girl's",
           "girls"
         ],
-        "why": "Несколько девочек: апостроф после s."
+        "why": "Girls — несколько девочек, слово уже заканчивается на s. Для принадлежности ставим только апостроф после s."
       },
       {
         "prompt": "___ book is new. (Anna)",
@@ -1465,7 +1465,7 @@ window.daliaGrammarLessons=[
           "Annas",
           "Annas'"
         ],
-        "why": "Принадлежность одному человеку."
+        "why": "Anna's показывает, что предмет принадлежит Анне. Апостроф ставится у имени владельца."
       },
       {
         "prompt": "The ___ tail is long. (один кот)",
@@ -1476,7 +1476,7 @@ window.daliaGrammarLessons=[
           "cats'",
           "cats"
         ],
-        "why": "У одного кота — cat's."
+        "why": "Cat — один кот, поэтому добавляем 's к cat, а не к названию предмета."
       },
       {
         "type": "translate",
@@ -1485,7 +1485,7 @@ window.daliaGrammarLessons=[
           "This is Tom's phone."
         ],
         "wrong": [],
-        "why": "'s обозначает владельца."
+        "why": "Сначала называем владельца Tom's, затем предмет phone. Так выражается принадлежность."
       },
       {
         "type": "correct",
@@ -1494,7 +1494,7 @@ window.daliaGrammarLessons=[
           "This is Mary's bag."
         ],
         "wrong": [],
-        "why": "Нужен апостроф."
+        "why": "Mary's — притяжательная форма имени Mary: сумка принадлежит Мэри. Без апострофа Marys не выражает эту принадлежность."
       },
       {
         "type": "order",
@@ -1510,7 +1510,7 @@ window.daliaGrammarLessons=[
           "is",
           "blue"
         ],
-        "why": "Girl's указывает на одну владелицу."
+        "why": "Girl's — принадлежность одной девочке, girls' — нескольким. Здесь по условию одна владелица."
       },
       {
         "type": "rewrite",
@@ -1522,7 +1522,7 @@ window.daliaGrammarLessons=[
           "The book is Ben's."
         ],
         "wrong": [],
-        "why": "Ben's показывает принадлежность."
+        "why": "Ben's ставится перед book: книга принадлежит Бену."
       },
       {
         "type": "translate",
@@ -1532,7 +1532,7 @@ window.daliaGrammarLessons=[
           "teachers' books"
         ],
         "wrong": [],
-        "why": "Апостроф после множественного -s."
+        "why": "Teachers — множественное число с -s, поэтому апостроф после s; books обозначает сами книги."
       }
     ]
   },
@@ -1542,7 +1542,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Imperatives",
     "subtitle": "Просьбы и инструкции",
-    "rule": "Когда даёшь инструкцию или просьбу, начинай с обычной формы глагола: Open the door. Подлежащее you обычно не пишут. Для запрета добавь Don't: Don't touch it. Please делает просьбу вежливее.",
+    "rule": "Когда даёшь инструкцию или просьбу, начинай с обычной формы глагола: Open the door. Подлежащее you обычно не пишут. Для запрета добавь Don't: Don't touch it. Please делает просьбу вежливее. Форма команды одинакова, обращаешься ли ты к одному человеку или к группе. Для отрицания с be тоже нужен don't: Don't be late.",
     "note": "Не добавляй to в начало обычной команды: To sit down — не повелительное предложение. Для совместного предложения можно Let's go — давай пойдём.",
     "table": [
       [
@@ -1695,7 +1695,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Always / usually / never",
     "subtitle": "Как часто что-то происходит",
-    "rule": "Наречия частоты показывают привычки: always — всегда, usually — обычно, often — часто, sometimes — иногда, never — никогда. Обычно они стоят перед обычным глаголом, но после am/is/are: I often read, she is often late.",
+    "rule": "Наречия частоты показывают привычки: always — всегда, usually — обычно, often — часто, sometimes — иногда, never — никогда. Обычно они стоят перед обычным глаголом, но после am/is/are: I often read, she is often late. Если есть модальный или вспомогательный глагол, наречие частоты обычно стоит после первого помощника: I can often help; I have never seen it.",
     "note": "Never уже содержит отрицание: I never smoke, а не I don't never smoke в стандартном английском. Sometimes может стоять и в начале предложения. Often и usually также могут стоять в начале или в других естественных позициях, в зависимости от акцента.",
     "table": [
       [
@@ -1736,7 +1736,7 @@ window.daliaGrammarLessons=[
           "always",
           "never"
         ],
-        "why": "Often означает часто."
+        "why": "Often означает «часто» и описывает повторяющееся действие, а не процесс сейчас."
       },
       {
         "prompt": "She is ___ tired after work. (всегда)",
@@ -1747,7 +1747,7 @@ window.daliaGrammarLessons=[
           "never",
           "sometimes"
         ],
-        "why": "После is — always."
+        "why": "С обычным глаголом always обычно стоит перед ним, но с be — после is."
       },
       {
         "prompt": "He ___ goes there. (никогда)",
@@ -1758,7 +1758,7 @@ window.daliaGrammarLessons=[
           "always",
           "usually"
         ],
-        "why": "Never уже передаёт отрицание."
+        "why": "Never само означает «никогда не». Дополнительное don't в стандартной форме не нужно."
       },
       {
         "prompt": "Do you ___ work on Sundays? (обычно)",
@@ -1769,7 +1769,7 @@ window.daliaGrammarLessons=[
           "never",
           "always"
         ],
-        "why": "Usually означает обычно."
+        "why": "Usually означает «обычно»: действие происходит регулярно, но не обязательно всегда."
       },
       {
         "prompt": "We ___ eat out. (иногда)",
@@ -1780,7 +1780,7 @@ window.daliaGrammarLessons=[
           "never",
           "always"
         ],
-        "why": "Sometimes — иногда."
+        "why": "Sometimes — «иногда», то есть действие повторяется лишь время от времени."
       },
       {
         "type": "translate",
@@ -1789,7 +1789,7 @@ window.daliaGrammarLessons=[
           "I always have breakfast."
         ],
         "wrong": [],
-        "why": "Always перед have."
+        "why": "Always перед обычным глаголом have показывает постоянную привычку."
       },
       {
         "type": "correct",
@@ -1798,7 +1798,7 @@ window.daliaGrammarLessons=[
           "He never reads."
         ],
         "wrong": [],
-        "why": "Never уже отрицание, reads с he."
+        "why": "Never уже выражает отрицание; с he обычный глагол read получает -s: reads."
       },
       {
         "type": "order",
@@ -1816,7 +1816,7 @@ window.daliaGrammarLessons=[
           "at",
           "home"
         ],
-        "why": "Наречие после is."
+        "why": "Usually ставится после is, потому что is — форма be."
       },
       {
         "type": "rewrite",
@@ -1826,7 +1826,7 @@ window.daliaGrammarLessons=[
           "I drink coffee often."
         ],
         "wrong": [],
-        "why": "Often обычно перед глаголом, возможна конечная позиция."
+        "why": "Often обычно стоит перед drink, но может стоять в конце: I drink coffee often."
       },
       {
         "type": "translate",
@@ -1836,7 +1836,7 @@ window.daliaGrammarLessons=[
           "He's never late."
         ],
         "wrong": [],
-        "why": "Never после is."
+        "why": "Never ставится после is и выражает «никогда не опаздывает»."
       }
     ]
   },
@@ -1846,7 +1846,7 @@ window.daliaGrammarLessons=[
     "category": "Существительные",
     "title": "Countable / uncountable",
     "subtitle": "Что можно посчитать",
-    "rule": "Book можно посчитать: one book, two books. Water, rice, information обычно считаются массой или общим понятием, поэтому не говорят two waters в нейтральном значении. Чтобы посчитать порции, назови единицу: two glasses of water.",
+    "rule": "Book можно посчитать: one book, two books. Water, rice, information обычно считаются массой или общим понятием, поэтому не говорят two waters в нейтральном значении. Чтобы посчитать порции, назови единицу: two glasses of water. С исчисляемым существительным в единственном числе обычно нужен a/an, the или другое определяющее слово: a chair, my chair. С неисчисляемым нельзя использовать a/an в его обычном неисчисляемом значении: some advice.",
     "note": "Advice и information в английском обычно неисчисляемые, хотя по-русски «советы» и «сведения» могут считаться. Используй a piece of advice, some information. В кафе two waters может означать две порции или бутылки воды; это особый контекст, а не основное правило.",
     "table": [
       [
@@ -1887,7 +1887,7 @@ window.daliaGrammarLessons=[
           "informations",
           "an information"
         ],
-        "why": "Information неисчисляемое."
+        "why": "Information обычно неисчисляемое: для некоторого количества используют some information, а не informations."
       },
       {
         "prompt": "Two ___ of water, please. (стакана)",
@@ -1898,7 +1898,7 @@ window.daliaGrammarLessons=[
           "glass",
           "a glass"
         ],
-        "why": "Считаем стаканы."
+        "why": "Two относится к стаканам, поэтому glass получает -es: two glasses of water."
       },
       {
         "prompt": "She gave me some ___. (совет)",
@@ -1909,7 +1909,7 @@ window.daliaGrammarLessons=[
           "advices",
           "an advice"
         ],
-        "why": "Advice неисчисляемое."
+        "why": "Advice обычно неисчисляемое; отдельный совет — a piece of advice, а не an advice."
       },
       {
         "prompt": "There are three ___. (chair)",
@@ -1920,7 +1920,7 @@ window.daliaGrammarLessons=[
           "chair",
           "chaires"
         ],
-        "why": "Chair можно посчитать."
+        "why": "Chair — предмет, который можно посчитать. После числительного больше одного нужна форма chairs."
       },
       {
         "prompt": "A piece of ___. (совет)",
@@ -1931,7 +1931,7 @@ window.daliaGrammarLessons=[
           "advices",
           "an advice"
         ],
-        "why": "Piece делает количество исчисляемым."
+        "why": "Piece позволяет посчитать отдельный совет; advice остаётся в неисчисляемой форме."
       },
       {
         "type": "translate",
@@ -1941,7 +1941,7 @@ window.daliaGrammarLessons=[
           "I need some water."
         ],
         "wrong": [],
-        "why": "Water обычно неисчисляемое."
+        "why": "Water в общем смысле неисчисляемое. Артикль a не нужен; some water тоже возможно в подходящем контексте."
       },
       {
         "type": "correct",
@@ -1952,7 +1952,7 @@ window.daliaGrammarLessons=[
           "He gave me advice."
         ],
         "wrong": [],
-        "why": "Advice не сочетается с an."
+        "why": "Advice нельзя употреблять с an в обычном значении. Some advice обозначает некоторое количество советов."
       },
       {
         "type": "order",
@@ -1969,7 +1969,7 @@ window.daliaGrammarLessons=[
           "of",
           "tea"
         ],
-        "why": "Считаются чашки."
+        "why": "Считаются чашки, а tea обозначает их содержимое. Поэтому cups во множественном числе."
       },
       {
         "type": "rewrite",
@@ -1979,7 +1979,7 @@ window.daliaGrammarLessons=[
           "one piece of advice"
         ],
         "wrong": [],
-        "why": "Piece of advice обозначает один совет."
+        "why": "A piece of advice — единица неисчисляемого advice, то есть один совет."
       },
       {
         "type": "translate",
@@ -1988,7 +1988,7 @@ window.daliaGrammarLessons=[
           "two bottles of water"
         ],
         "wrong": [],
-        "why": "Bottles можно посчитать."
+        "why": "Two относится к bottles; water остаётся без окончания множественного числа."
       }
     ]
   },
@@ -1998,7 +1998,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Past Simple",
     "subtitle": "Прошедшее простое",
-    "rule": "Когда рассказываешь о том, что произошло в законченном прошлом, используй Past Simple. I worked yesterday — я вчера работал. К обычным глаголам добавляем -ed, а неправильные меняют форму: go → went, see → saw. Для to be используются was и were.",
+    "rule": "Когда рассказываешь о том, что произошло в законченном прошлом, используй Past Simple. I worked yesterday — я вчера работал. К обычным глаголам добавляем -ed, а неправильные меняют форму: go → went, see → saw. Для to be используются was и were. Прошедшее состояние тоже может быть выражено Past Simple: I was tired. Для обычного глагола используй did только в вопросе и отрицании; в утверждении ставь V2.",
     "table": [
       [
         "Утверждение",
@@ -2147,7 +2147,7 @@ window.daliaGrammarLessons=[
     "category": "Глаголы",
     "title": "Неправильные глаголы",
     "subtitle": "V1, V2, V3",
-    "rule": "У неправильных глаголов нужно запоминать три формы. V1 — обычная форма (go), V2 — действие в законченном прошлом (went), V3 — форма для Perfect или пассивных конструкций (gone). Лучше запоминать их в предложениях, а не только списком.",
+    "rule": "У неправильных глаголов нужно запоминать три формы. V1 — обычная форма (go), V2 — действие в законченном прошлом (went), V3 — форма для Perfect или пассивных конструкций (gone). Лучше запоминать их в предложениях, а не только списком. Третья форма сама по себе не означает конкретное время: I have written, I had written, the letter was written. Время определяется всей конструкцией.",
     "table": [
       [
         "go",
@@ -2356,7 +2356,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Will / going to",
     "subtitle": "Будущее",
-    "rule": "О будущем можно сказать по-разному. Will часто используют для обещания, решения прямо сейчас или прогноза. Be going to — когда план уже есть или видны признаки будущего события. Present Continuous подходит для конкретных договорённостей: I'm meeting Tom at six.",
+    "rule": "О будущем можно сказать по-разному. Will часто используют для обещания, решения прямо сейчас или прогноза. Be going to — когда план уже есть или видны признаки будущего события. Present Continuous подходит для конкретных договорённостей: I'm meeting Tom at six. Задай себе вопрос: решаю сейчас, уже намеревался или договорился о конкретной встрече? Например: I'll call him (решение); I'm going to call him (намерение); I'm meeting him at six (договорённость).",
     "table": [
       [
         "will + V1",
@@ -2506,7 +2506,7 @@ window.daliaGrammarLessons=[
     "category": "Существительные",
     "title": "Much / many / some / any",
     "subtitle": "Количество",
-    "rule": "Сначала реши, можно ли посчитать предметы по одному. Books можно: many books, a few books. Water обычно нельзя: much water, a little water. Some означает некоторое количество, any часто встречается в вопросах и отрицаниях. A lot of подходит и для книг, и для воды.",
+    "rule": "Сначала реши, можно ли посчитать предметы по одному. Books можно: many books, a few books. Water обычно нельзя: much water, a little water. Some означает некоторое количество, any часто встречается в вопросах и отрицаниях. A lot of подходит и для книг, и для воды. A few friends — несколько друзей; few friends — мало друзей. A little time — немного времени; little time — времени мало. Артикль a здесь меняет смысл.",
     "table": [
       [
         "many",
@@ -2666,7 +2666,7 @@ window.daliaGrammarLessons=[
     "category": "Прилагательные",
     "title": "Степени сравнения",
     "subtitle": "Bigger, more useful, the best",
-    "rule": "Если сравниваешь два предмета, нужна форма «больше/интереснее»: bigger, more interesting. Если выделяешь один среди группы — форма «самый»: the biggest, the most interesting. Короткие прилагательные часто получают -er/-est, длинные — more/most. У некоторых двусложных прилагательных возможны обе модели; не выбирай окончание только по числу букв.",
+    "rule": "Если сравниваешь два предмета, нужна форма «больше/интереснее»: bigger, more interesting. Если выделяешь один среди группы — форма «самый»: the biggest, the most interesting. Короткие прилагательные часто получают -er/-est, длинные — more/most. У некоторых двусложных прилагательных возможны обе модели; не выбирай окончание только по числу букв. Частая модель: happy → happier → happiest, big → bigger → biggest. Для равенства используй as + прилагательное в обычной форме + as: as tall as me.",
     "table": [
       [
         "small",
@@ -2827,7 +2827,7 @@ window.daliaGrammarLessons=[
     "category": "Глаголы",
     "title": "Can / must / should / have to",
     "subtitle": "Модальные глаголы",
-    "rule": "Can — умею или могу; should — стоит сделать; must — обязательно нужно; have to — приходится или необходимо. Эти слова показывают отношение к действию, а не само действие. Например, I can swim — я умею плавать; I should swim — мне стоит поплавать.",
+    "rule": "Can — умею или могу; should — стоит сделать; must — обязательно нужно; have to — приходится или необходимо. Эти слова показывают отношение к действию, а не само действие. Например, I can swim — я умею плавать; I should swim — мне стоит поплавать. Can/should/must не меняются по лицам, а вопрос обычно строится без do: Can she swim? Have to — отдельная конструкция, поэтому Does she have to work?",
     "table": [
       [
         "can + V1",
@@ -2990,7 +2990,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Порядок слов и вопросы",
     "subtitle": "Subject + verb + object",
-    "rule": "В обычном английском предложении сначала ставим того, кто действует, затем действие, затем объект: She likes music. В русском порядок гибче. В вопросе часто нужен помощник перед человеком: Does she like music? Если спрашиваем где, когда или что, это слово идёт первым.",
+    "rule": "В обычном английском предложении сначала ставим того, кто действует, затем действие, затем объект: She likes music. В русском порядок гибче. В вопросе часто нужен помощник перед человеком: Does she like music? Если спрашиваем где, когда или что, это слово идёт первым. С be и модальными глаголами не нужен отдельный do: Is she ready? Can she swim? Если вопросительное слово является объектом, помощник обычно нужен: Who did you call?",
     "table": [
       [
         "Утверждение",
@@ -3138,7 +3138,7 @@ window.daliaGrammarLessons=[
     "category": "Местоимения",
     "title": "Reflexive pronouns",
     "subtitle": "Myself, yourself, themselves",
-    "rule": "Когда действие возвращается к тому, кто его делает, используй myself, yourself, himself, herself, itself, ourselves, yourselves, themselves. She hurt herself — она поранилась. Эти формы также подчёркивают, что человек сделал что-то сам.",
+    "rule": "Когда действие возвращается к тому, кто его делает, используй myself, yourself, himself, herself, itself, ourselves, yourselves, themselves. She hurt herself — она поранилась. Эти формы также подчёркивают, что человек сделал что-то сам. Сравни She saw her (она увидела другую женщину) и She saw herself (она увидела себя). By myself означает «самостоятельно» или «в одиночестве», в зависимости от контекста.",
     "note": "Не говори I enjoyed me, если имеешь в виду себя: I enjoyed myself. Но для обычных действий вроде wash или dress возвратное местоимение часто не нужно.",
     "table": [
       [
@@ -3289,7 +3289,7 @@ window.daliaGrammarLessons=[
     "category": "Прилагательные",
     "title": "Too / enough",
     "subtitle": "Слишком или достаточно",
-    "rule": "Too означает «слишком»: too cold — слишком холодно. Enough означает «достаточно». После прилагательного enough ставится сзади: warm enough. Перед существительным — спереди: enough money.",
+    "rule": "Too означает «слишком»: too cold — слишком холодно. Enough означает «достаточно». После прилагательного enough ставится сзади: warm enough. Перед существительным — спереди: enough money. Для результата используй too + прилагательное + to + глагол: too tired to work; прилагательное + enough + to + глагол: old enough to drive.",
     "note": "Very cold — просто очень холодно, too cold — холоднее, чем нужно. Не переставляй enough перед прилагательным: old enough, а не enough old.",
     "table": [
       [
@@ -3440,7 +3440,7 @@ window.daliaGrammarLessons=[
     "category": "Глаголы",
     "title": "Used to",
     "subtitle": "Привычки в прошлом",
-    "rule": "Used to + начальная форма описывает прежнюю привычку или состояние, которого теперь обычно нет. I used to live here — раньше я жил здесь. Это не просто разовое событие.",
+    "rule": "Used to + начальная форма описывает прежнюю привычку или состояние, которого теперь обычно нет. I used to live here — раньше я жил здесь. Это не просто разовое событие. Сравни I used to work late — раньше я работал допоздна, и I'm used to working late — я привык работать допоздна. Во второй конструкции to — предлог, после него нужен -ing или существительное.",
     "note": "В стандартной учебной письменной речи после did/didn't используй use to: Did you use to live here? В реальной речи встречается и did used to, но для экзамена лучше use to. Не путай с be used to — быть привыкшим: I'm used to working late.",
     "table": [
       [
@@ -3590,7 +3590,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Present Simple vs Continuous",
     "subtitle": "Привычка или процесс сейчас",
-    "rule": "Present Simple описывает привычку или факт: I work here. Present Continuous описывает действие сейчас или временную ситуацию: I'm working from home this week. Выбирай по смыслу, а не только по слову now.",
+    "rule": "Present Simple описывает привычку или факт: I work here. Present Continuous описывает действие сейчас или временную ситуацию: I'm working from home this week. Выбирай по смыслу, а не только по слову now. Сравни She lives in London (обычное место жительства) и She's living with friends this month (временное жильё). Оба предложения могут описывать настоящее.",
     "note": "Глаголы состояния вроде know, want, believe обычно идут в Simple. Некоторые глаголы меняют смысл: I think you're right — мнение, I'm thinking about it — процесс размышления.",
     "table": [
       [
@@ -3631,7 +3631,7 @@ window.daliaGrammarLessons=[
           "is drinking",
           "drink"
         ],
-        "why": "Usually показывает привычку."
+        "why": "Usually показывает привычное действие. В Present Simple с he/she/it используется форма drinks."
       },
       {
         "prompt": "Look! She ___ outside. (run)",
@@ -3642,7 +3642,7 @@ window.daliaGrammarLessons=[
           "runs",
           "run"
         ],
-        "why": "Look обращает внимание на процесс."
+        "why": "Look! обращает внимание на происходящее сейчас. Is + running выражает процесс."
       },
       {
         "prompt": "I ___ the answer. (know)",
@@ -3653,7 +3653,7 @@ window.daliaGrammarLessons=[
           "am knowing",
           "knows"
         ],
-        "why": "Know обычно состояние."
+        "why": "Know описывает состояние знания, а не разворачивающееся действие, поэтому обычно используется Simple."
       },
       {
         "prompt": "They ___ with friends this week. (stay, временно)",
@@ -3664,7 +3664,7 @@ window.daliaGrammarLessons=[
           "stays",
           "is staying"
         ],
-        "why": "Временная ситуация."
+        "why": "Речь о временном проживании, а не постоянном месте жительства: are staying."
       },
       {
         "prompt": "My sister ___ every morning. (read)",
@@ -3675,7 +3675,7 @@ window.daliaGrammarLessons=[
           "read",
           "is read"
         ],
-        "why": "Регулярность, третье лицо."
+        "why": "Регулярное действие выражено Present Simple; с he/she/it к read добавляется -s."
       },
       {
         "type": "translate",
@@ -3687,7 +3687,7 @@ window.daliaGrammarLessons=[
           "I'm cooking dinner."
         ],
         "wrong": [],
-        "why": "Процесс сейчас."
+        "why": "Now и смысл предложения показывают, что готовка идёт сейчас: am + cooking."
       },
       {
         "type": "correct",
@@ -3696,7 +3696,7 @@ window.daliaGrammarLessons=[
           "I know her."
         ],
         "wrong": [],
-        "why": "Know обычно Simple."
+        "why": "Know выражает состояние знания или знакомства. Обычно говорят I know, не I am knowing."
       },
       {
         "type": "order",
@@ -3713,7 +3713,7 @@ window.daliaGrammarLessons=[
           "plays",
           "tennis"
         ],
-        "why": "Often показывает привычку."
+        "why": "Often обозначает привычку, поэтому Present Simple; с he глагол получает -s: plays."
       },
       {
         "type": "rewrite",
@@ -3725,7 +3725,7 @@ window.daliaGrammarLessons=[
           "She's reading right now."
         ],
         "wrong": [],
-        "why": "Переход к Continuous."
+        "why": "Now указывает на чтение в процессе. С she нужна форма is + reading."
       },
       {
         "type": "translate",
@@ -3735,7 +3735,7 @@ window.daliaGrammarLessons=[
           "He works here daily."
         ],
         "wrong": [],
-        "why": "Регулярность — Simple."
+        "why": "Every day указывает на привычный график, поэтому works, а не is working в данном контексте."
       }
     ]
   },
@@ -3745,7 +3745,7 @@ window.daliaGrammarLessons=[
     "category": "Предлоги",
     "title": "To / into / out of / across",
     "subtitle": "Предлоги движения",
-    "rule": "To показывает направление к месту, into — движение внутрь, out of — наружу, across — с одной стороны на другую, through — сквозь пространство. I walked to the park — я дошёл до парка; I walked into the room — вошёл в комнату.",
+    "rule": "To показывает направление к месту, into — движение внутрь, out of — наружу, across — с одной стороны на другую, through — сквозь пространство. I walked to the park — я пешком пошёл в парк; I walked into the room — вошёл в комнату. Across the street — через улицу с одной стороны на другую; along the street — вдоль улицы; through the tunnel — через внутреннее пространство туннеля.",
     "note": "С home после go обычно нет to: go home. In и on чаще обозначают положение, into и onto подчёркивают движение, хотя в реальной речи варианты иногда пересекаются.",
     "table": [
       [
@@ -3894,7 +3894,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Present Perfect",
     "subtitle": "Настоящее совершенное",
-    "rule": "Present Perfect связывает прошлое с настоящим. I lost my keys yesterday — рассказываю о вчерашнем событии. I have lost my keys — важно, что ключей сейчас нет. Это время также подходит для жизненного опыта без указания завершённого момента и ситуаций, которые продолжаются до сих пор. Формула have/has + третья форма глагола. В американском английском в некоторых ситуациях с недавним результатом также употребляется Past Simple.",
+    "rule": "Present Perfect связывает прошлое с настоящим. I lost my keys yesterday — рассказываю о вчерашнем событии. I have lost my keys — важно, что ключей сейчас нет. Это время также подходит для жизненного опыта без указания завершённого момента и ситуаций, которые продолжаются до сих пор. Формула have/has + третья форма глагола. В американском английском в некоторых ситуациях с недавним результатом также употребляется Past Simple. Вопрос образуется перестановкой have/has: Have you seen it? Отрицание — have/has + not + V3. Been to обычно означает опыт посещения, gone to часто подразумевает, что человек ушёл и ещё не вернулся.",
     "table": [
       [
         "Утверждение",
@@ -4045,7 +4045,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Past Continuous",
     "subtitle": "Прошедшее длительное",
-    "rule": "Представь кадр из прошлого: в тот момент действие уже шло. Для такого фона нужен Past Continuous: was/were + -ing. I was cooking when you called — готовка уже происходила, когда раздался звонок. Сам звонок — отдельное событие в Past Simple.",
+    "rule": "Представь кадр из прошлого: в тот момент действие уже шло. Для такого фона нужен Past Continuous: was/were + -ing. I was cooking when you called — готовка уже происходила, когда раздался звонок. Сам звонок — отдельное событие в Past Simple. Два одновременных процесса тоже могут быть в Past Continuous: I was cooking while she was studying. When и while сами по себе не определяют время.",
     "table": [
       [
         "Утверждение",
@@ -4063,7 +4063,7 @@ window.daliaGrammarLessons=[
         "Were they reading?"
       ]
     ],
-    "note": "Past Continuous не обязательно означает, что действие было прервано или не закончено. Он показывает процесс в выбранный момент прошлого. С I/he/she/it — was, с you/we/they — were.",
+    "note": "Past Continuous не обязательно означает, что действие было прервано или не закончено. Он показывает процесс в выбранный момент прошлого. В обычных утвердительных предложениях о прошлом с I/he/she/it — was, с you/we/they — were.",
     "examples": [
       [
         "I was cooking when you called.",
@@ -4195,7 +4195,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Zero / First / Second Conditional",
     "subtitle": "Условные предложения",
-    "rule": "Если в условии говорится о законе или привычном результате — Zero: If you heat ice, it melts. Если речь о возможном будущем — First: If it rains, I'll stay home. Если воображаешь маловероятное или нереальное сейчас или в будущем — Second: If I had more time, I would travel. Past в Second показывает дистанцию от реальности, а не обязательно прошлое.",
+    "rule": "Если в условии говорится о законе или привычном результате — Zero: If you heat ice, it melts. Если речь о возможном будущем — First: If it rains, I'll stay home. Если воображаешь маловероятное или нереальное сейчас или в будущем — Second: If I had more time, I would travel. Past в Second показывает дистанцию от реальности, а не обязательно прошлое. Сравни If I have time, I'll help (помощь реально возможна) и If I had time, I'd help (говорящий представляет условие как нереальное или менее вероятное).",
     "table": [
       [
         "0",
@@ -4213,7 +4213,7 @@ window.daliaGrammarLessons=[
         "If I had time, I'd travel."
       ]
     ],
-    "note": "В обычном First Conditional после if ставится Present Simple, хотя речь о будущем: if she comes, не if she will come. Для совета If I were you — устойчивый и предпочтительный вариант. В результате возможны и другие модальные глаголы, например can/might; will и would — не единственные формы. If I were you — стандартный вариант совета.",
+    "note": "В обычном First Conditional после if ставится Present Simple, хотя речь о будущем: if she comes, не if she will come. Для совета If I were you — устойчивый и предпочтительный вариант. В результате возможны и другие модальные глаголы, например can/might; will и would — не единственные формы.",
     "examples": [
       [
         "If I were you, I would wait.",
@@ -4348,11 +4348,11 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Passive Voice",
     "subtitle": "Пассивный залог",
-    "rule": "Когда важнее предмет, с которым что-то сделали, а не тот, кто это сделал, используй пассивный залог. Someone built the bridge — кто-то построил мост. The bridge was built — мост построили. По-русски часто переводим без указания исполнителя. Формула: be в нужном времени + V3.",
+    "rule": "Когда важнее предмет, с которым что-то сделали, а не тот, кто это сделал, используй пассивный залог. Someone built the bridge — кто-то построил мост. The bridge was built — мост построили. По-русски часто переводим без указания исполнителя. Формула: be в нужном времени + V3. Объект активного предложения становится подлежащим пассивного. Сравни They clean the room every day и The room is cleaned every day. Не все глаголы допускают пассивный залог.",
     "table": [
       [
         "Present Simple",
-        "is / are + V3",
+        "am / is / are + V3",
         "The room is cleaned."
       ],
       [
@@ -4501,7 +4501,7 @@ window.daliaGrammarLessons=[
     "category": "Глаголы",
     "title": "Gerund / infinitive",
     "subtitle": "Когда использовать -ing, а когда to",
-    "rule": "Когда после одного глагола идёт другой, английский не всегда строит его одинаково. Enjoy reading — люблю читать, want to read — хочу читать. Выбор часто зависит от первого слова: enjoy, avoid, finish требуют -ing; want, decide, hope — to + начальная форма. После предлога обычно ставим -ing.",
+    "rule": "Когда после одного глагола идёт другой, английский не всегда строит его одинаково. Enjoy reading — люблю читать, want to read — хочу читать. Выбор часто зависит от первого слова: enjoy, avoid, finish требуют -ing; want, decide, hope — to + начальная форма. После предлога обычно ставим -ing. Полезно учить первое слово сразу с моделью: enjoy doing, decide to do, be interested in doing. Например, remember to lock the door — не забыть запереть дверь, remember locking the door — помнить, как запирал её.",
     "table": [
       [
         "enjoy / avoid / finish",
@@ -4647,7 +4647,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Relative clauses",
     "subtitle": "Как соединять предложения через «который»",
-    "rule": "Вместо двух отдельных предложений можно связать их через «который»: The man who lives here is a doctor. Who — для людей, which — для вещей, that — для людей и вещей, когда уточняем, о ком или о чём речь. Whose означает «чей».",
+    "rule": "Вместо двух отдельных предложений можно связать их через «который»: The man who lives here is a doctor. Who — для людей, which — для вещей, that — для людей и вещей, когда уточняем, о ком или о чём речь. Whose означает «чей». Если относительное местоимение само выполняет действие, опустить его нельзя: the man who called me. Если действие выполняет другое подлежащее, возможно the man I called.",
     "table": [
       [
         "who",
@@ -4808,7 +4808,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Present Perfect vs Past Simple",
     "subtitle": "Опыт сейчас или завершённое прошлое",
-    "rule": "I saw that film yesterday — событие помещено во вчера. I've seen that film — важен опыт, время не указано. Present Perfect связывает прошлое с настоящим; Past Simple рассказывает о завершённом прошлом.",
+    "rule": "I saw that film yesterday — событие помещено во вчера. I've seen that film — важен опыт, время не указано. Present Perfect связывает прошлое с настоящим; Past Simple рассказывает о завершённом прошлом. Сначала спроси: помещаю ли я событие в законченный период или говорю об опыте/состоянии до настоящего? Сравни I lived there for five years (период в прошлом) и I've lived there for five years (живу до сих пор).",
     "note": "Не выбирай время только по русскому переводу: оба могут звучать как «видел». Today может сочетаться с обоими в зависимости от смысла. В американском английском Past Simple чаще встречается с just/already.",
     "table": [
       [
@@ -4958,7 +4958,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Future time clauses",
     "subtitle": "Будущее после when, until, as soon as",
-    "rule": "В придаточной части времени после when, until, as soon as, before обычно не ставят will, даже если событие произойдёт завтра. I'll call when I arrive — позвоню, когда приеду. Главная часть может содержать will. Иногда вместо Present Simple используется Present Perfect, чтобы подчеркнуть завершение: I'll call when I've finished.",
+    "rule": "В придаточной части времени после when, until, as soon as, before обычно не ставят will, даже если событие произойдёт завтра. I'll call when I arrive — позвоню, когда приеду. Главная часть может содержать will. Иногда вместо Present Simple используется Present Perfect, чтобы подчеркнуть завершение: I'll call when I've finished. Правило касается именно придаточного времени: When she arrives, we'll eat. В прямом вопросе When will she arrive? и косвенном I wonder when she will arrive будущее с will нормально.",
     "note": "Когда when вводит не временное условие, а вопрос, will возможен: I don't know when he will arrive. Сравни смысл: «когда приедет» как вопрос и как момент действия.",
     "table": [
       [
@@ -5114,7 +5114,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Question tags",
     "subtitle": "Вопросы-хвостики",
-    "rule": "Чтобы попросить подтверждение, добавь короткий вопрос в конце: You're tired, aren't you? В обычном подтверждающем вопросе после утверждения используется отрицательный хвостик, после отрицания — положительный. Помощник зависит от времени.",
+    "rule": "Чтобы попросить подтверждение, добавь короткий вопрос в конце: You're tired, aren't you? В обычном подтверждающем вопросе после утверждения используется отрицательный хвостик, после отрицания — положительный. Помощник зависит от времени. В хвостике повторяется подходящий помощник, а вместо существительного используется местоимение: Tom is here, isn't he? Интонация может показать реальный вопрос или ожидание согласия.",
     "note": "I am right, aren't I? — особая форма. Если в утверждении нет помощника, используй do/does/did: She works here, doesn't she? Положительный хвостик после утверждения тоже возможен, например для удивления или уточнения новой информации. Здесь тренируем обычную модель с противоположной полярностью. Amn't I встречается в некоторых региональных вариантах, но aren't I — общеупотребительная форма.",
     "table": [
       [
@@ -5155,7 +5155,7 @@ window.daliaGrammarLessons=[
           "are",
           "don't"
         ],
-        "why": "Положительное be → отрицательный tag."
+        "why": "В обычном вопросе для подтверждения после положительного are ставим отрицательное aren't и повторяем подлежащее местоимением."
       },
       {
         "prompt": "She works here, ___ she? (обычный вопрос на подтверждение)",
@@ -5265,7 +5265,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Indirect questions",
     "subtitle": "Вежливые косвенные вопросы",
-    "rule": "Вместо Where is the station? можно сказать Could you tell me where the station is? Внутри косвенного вопроса порядок как в утверждении: the station is. Если вопрос да/нет, используй if или whether.",
+    "rule": "Вместо Where is the station? можно сказать Could you tell me where the station is? Внутри косвенного вопроса порядок как в утверждении: the station is. Если вопрос да/нет, используй if или whether. Сравни Where does she work? и Do you know where she works? Внутри вложенной части do исчезает, а окончание -s возвращается к works.",
     "note": "Не переноси do/does/did из прямого вопроса внутрь косвенного: Do you know where she lives? Но вопросительная форма внешней части сохраняется. Do/does/did внутри косвенной части возможны для особого смыслового усиления, но не как обязательный показатель вопроса.",
     "table": [
       [
@@ -5417,7 +5417,7 @@ window.daliaGrammarLessons=[
     "category": "Глаголы",
     "title": "Phrasal verbs: word order",
     "subtitle": "Порядок слов во фразовых глаголах",
-    "rule": "Некоторые фразовые глаголы допускают разделение: turn off the light или turn the light off. Если объект — местоимение, оно обязательно между частями: turn it off. Но look after не разделяется: look after him.",
+    "rule": "Некоторые фразовые глаголы допускают разделение: turn off the light или turn the light off. Если объект — местоимение, оно обязательно между частями: turn it off. Но look after не разделяется: look after him. С разделяемым глаголом существительное допускает два порядка, но короткое объектное местоимение только один: pick up the bag / pick the bag up / pick it up.",
     "note": "Не все глаголы можно разделять. Изучай конкретное сочетание вместе с примером. Look him after — ошибка; pick him up — правильно.",
     "table": [
       [
@@ -5565,7 +5565,7 @@ window.daliaGrammarLessons=[
     "category": "Прилагательные",
     "title": "So / such",
     "subtitle": "Такой, настолько",
-    "rule": "So усиливает прилагательное или наречие: so beautiful, so quickly. Such усиливает группу с существительным: such a beautiful day, such good news. Если существительное исчисляемое и одно, нужен a/an после such.",
+    "rule": "So усиливает прилагательное или наречие: so beautiful, so quickly. Such усиливает группу с существительным: such a beautiful day, such good news. Если существительное исчисляемое и одно, нужен a/an после such. Для результата обе модели могут продолжаться через that: It was so cold that we stayed home; It was such a cold day that we stayed home.",
     "note": "So many, so much, so few, so little — особые сочетания. Не говори so a good idea: such a good idea или so good an idea в формальном стиле.",
     "table": [
       [
@@ -5717,7 +5717,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Past Perfect",
     "subtitle": "Предпрошедшее",
-    "rule": "Это способ посмотреть ещё дальше назад из прошлого. When I arrived, she had left — сначала она ушла, потом я приехал. Past Perfect подчёркивает, что действие произошло до выбранного момента в прошлом. Формула: had + V3 для всех лиц.",
+    "rule": "Это способ посмотреть ещё дальше назад из прошлого. When I arrived, she had left — сначала она ушла, потом я приехал. Past Perfect подчёркивает, что действие произошло до выбранного момента в прошлом. Формула: had + V3 для всех лиц. Удобно нарисовать мысленную линию времени: уход → мой приезд → настоящее. Had left относится к первому событию, arrived — ко второму.",
     "table": [
       [
         "Утверждение",
@@ -5871,7 +5871,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Reported Speech",
     "subtitle": "Косвенная речь",
-    "rule": "Когда пересказываешь чужие слова, часто нужно изменить точку отсчёта. She said, 'I am busy' → She said she was busy. При пересказе в прошлом время часто сдвигается назад, а местоимения, here/there и today/that day меняются по ситуации. Если факт всё ещё актуален, сдвиг времени не всегда нужен.",
+    "rule": "Когда пересказываешь чужие слова, часто нужно изменить точку отсчёта. She said, 'I am busy' → She said she was busy. При пересказе в прошлом время часто сдвигается назад, а местоимения, here/there и today/that day меняются по ситуации. Если факт всё ещё актуален, сдвиг времени не всегда нужен. При пересказе общего или косвенного вопроса не сохраняется вопросительный порядок: She asked if I was ready. Утверждение можно вводить через that, которое часто опускается.",
     "table": [
       [
         "am/is → was",
@@ -6027,7 +6027,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Present Perfect Continuous",
     "subtitle": "Длительное действие до настоящего",
-    "rule": "Это время показывает процесс, который тянулся до настоящего момента или только что закончился с заметным результатом. I've been waiting for an hour — я жду уже час. Формула: have/has been + -ing. Present Perfect Simple чаще отвечает на вопрос о результате или количестве, Continuous — о процессе и длительности.",
+    "rule": "Это время показывает процесс, который тянулся до настоящего момента или только что закончился с заметным результатом. I've been waiting for an hour — я жду уже час. Формула: have/has been + -ing. Present Perfect Simple чаще отвечает на вопрос о результате или количестве, Continuous — о процессе и длительности. Форма не гарантирует, что процесс продолжается прямо сейчас: Your hands are dirty. Have you been painting? Возможно, человек только что закончил красить.",
     "table": [
       [
         "Утверждение",
@@ -6180,7 +6180,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Third / Mixed Conditional",
     "subtitle": "Нереальные условия в прошлом",
-    "rule": "Third Conditional позволяет представить другое прошлое: If I had studied, I would have passed — если бы я учился, я бы сдал. Но события уже произошли иначе. Mixed Conditional связывает разные моменты: прошлое условие → результат сейчас или постоянное нереальное состояние → результат в прошлом. Возможный результат можно также выражать could have или might have, в зависимости от смысла.",
+    "rule": "Third Conditional позволяет представить другое прошлое: If I had studied, I would have passed — если бы я учился, я бы сдал. Но события уже произошли иначе. Mixed Conditional связывает разные моменты: прошлое условие → результат сейчас или постоянное нереальное состояние → результат в прошлом. Возможный результат можно также выражать could have или might have, в зависимости от смысла. Сравни If I had studied, I'd have passed (прошлый результат) и If I had studied, I'd know more now (результат сейчас). В смешанном условии формы выбираются отдельно для каждой точки времени.",
     "table": [
       [
         "Third",
@@ -6345,7 +6345,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Future Continuous",
     "subtitle": "Процесс в будущем",
-    "rule": "Will be + -ing показывает, что действие будет идти в определённый момент будущего: at eight tomorrow I'll be working. Мы как будто смотрим на один кадр из будущего. Эта форма также подходит для нейтрального вопроса о планах.",
+    "rule": "Will be + -ing показывает, что действие будет идти в определённый момент будущего: at eight tomorrow I'll be working. Мы как будто смотрим на один кадр из будущего. Эта форма также подходит для нейтрального вопроса о планах. Future Continuous также может описывать ожидаемый ход событий: I'll be seeing Tom tomorrow anyway. В вопросе will ставится перед подлежащим, be и -ing остаются на своих местах.",
     "note": "Не путай I'll work — буду работать, с I'll be working at eight — в восемь буду в процессе работы. После will be нужен -ing.",
     "table": [
       [
@@ -6386,7 +6386,7 @@ window.daliaGrammarLessons=[
           "work",
           "worked"
         ],
-        "why": "Will be + -ing."
+        "why": "Working — форма -ing, необходимая после will be для действия в процессе в будущем."
       },
       {
         "prompt": "She will ___ sleeping at midnight.",
@@ -6397,7 +6397,7 @@ window.daliaGrammarLessons=[
           "been",
           "being"
         ],
-        "why": "После will начальная форма be."
+        "why": "После will нужен be в начальной форме, одинаковый для всех лиц; далее идёт -ing."
       },
       {
         "prompt": "___ you be studying tonight?",
@@ -6408,7 +6408,7 @@ window.daliaGrammarLessons=[
           "Do",
           "Are"
         ],
-        "why": "Will в начале вопроса."
+        "why": "Для вопроса переносим will перед подлежащим. Be и основной глагол с -ing остаются после него."
       },
       {
         "prompt": "They won't be ___ tomorrow morning. (travel)",
@@ -6420,7 +6420,7 @@ window.daliaGrammarLessons=[
           "travel",
           "travelled"
         ],
-        "why": "Нужна форма -ing."
+        "why": "Travelling/traveling — форма -ing, которая вместе с will be показывает процесс в будущем."
       },
       {
         "prompt": "At noon he'll be ___ lunch. (have)",
@@ -6431,7 +6431,7 @@ window.daliaGrammarLessons=[
           "have",
           "had"
         ],
-        "why": "Have → having."
+        "why": "В форме having конечная e глагола have исчезает перед -ing; will be having описывает будущий процесс."
       },
       {
         "type": "translate",
@@ -6443,7 +6443,7 @@ window.daliaGrammarLessons=[
           "At eight tomorrow I will be working."
         ],
         "wrong": [],
-        "why": "Will be working описывает процесс."
+        "why": "At eight tomorrow задаёт момент, когда работа будет идти: will be working, а не результат к восьми."
       },
       {
         "type": "correct",
@@ -6453,7 +6453,7 @@ window.daliaGrammarLessons=[
           "She'll be sleeping at nine."
         ],
         "wrong": [],
-        "why": "Нужен -ing."
+        "why": "At nine задаёт будущую точку отсчёта; will be sleeping означает, что сон будет продолжаться в этот момент."
       },
       {
         "type": "order",
@@ -6470,7 +6470,7 @@ window.daliaGrammarLessons=[
           "for",
           "you"
         ],
-        "why": "Will be waiting — процесс."
+        "why": "Will be waiting описывает ожидаемый процесс ожидания, а не просто решение подождать."
       },
       {
         "type": "rewrite",
@@ -6479,7 +6479,7 @@ window.daliaGrammarLessons=[
           "Will he be working tonight?"
         ],
         "wrong": [],
-        "why": "Will переносится в начало."
+        "why": "В вопросе will ставится перед he; be working остаётся после подлежащего."
       },
       {
         "type": "translate",
@@ -6491,7 +6491,7 @@ window.daliaGrammarLessons=[
           "This time tomorrow we will be flying."
         ],
         "wrong": [],
-        "why": "Процесс в определённый момент будущего."
+        "why": "This time tomorrow — конкретный момент будущего, когда полёт будет в процессе: will be flying."
       }
     ]
   },
@@ -6501,7 +6501,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Future Perfect",
     "subtitle": "Результат к моменту в будущем",
-    "rule": "Will have + V3 показывает результат или состояние к будущему моменту. By Friday I'll have finished — к пятнице я уже закончу. By указывает срок: не позднее пятницы. Для состояния, продолжающегося до этого момента, тоже возможен Future Perfect: By June, I will have known her for ten years.",
+    "rule": "Will have + V3 показывает результат или состояние к будущему моменту. By Friday I'll have finished — к пятнице я уже закончу. By указывает срок: не позднее пятницы. Для состояния, продолжающегося до этого момента, тоже возможен Future Perfect: By June, I will have known her for ten years. Сравни At six I'll be writing the report (в шесть буду писать) и By six I'll have written the report (к шести уже напишу).",
     "note": "Не путай by Friday — к пятнице, и until Friday — до пятницы. Future Perfect выделяет результат к моменту, Future Continuous — процесс в этот момент.",
     "table": [
       [
@@ -6542,7 +6542,7 @@ window.daliaGrammarLessons=[
           "finish",
           "finishing"
         ],
-        "why": "Will have + V3."
+        "why": "После will have требуется третья форма глагола: finished. Эта модель показывает завершение к будущему сроку."
       },
       {
         "prompt": "She will ___ arrived by noon.",
@@ -6553,7 +6553,7 @@ window.daliaGrammarLessons=[
           "has",
           "had"
         ],
-        "why": "После will нужна have."
+        "why": "Will не меняется по лицам, после него нужна начальная форма have, даже с he или she."
       },
       {
         "prompt": "They will have left ___ six. (к шести)",
@@ -6564,7 +6564,7 @@ window.daliaGrammarLessons=[
           "until",
           "since"
         ],
-        "why": "By указывает срок."
+        "why": "By обозначает крайний срок, к которому действие будет завершено. Until показывает продолжение до момента."
       },
       {
         "prompt": "He won't have ___ the book by then. (read)",
@@ -6575,7 +6575,7 @@ window.daliaGrammarLessons=[
           "reading",
           "reads"
         ],
-        "why": "Третья форма read."
+        "why": "После will have нужна третья форма read, которая пишется так же, как начальная, но произносится /red/."
       },
       {
         "prompt": "___ you have finished by Monday?",
@@ -6586,7 +6586,7 @@ window.daliaGrammarLessons=[
           "Have",
           "Do"
         ],
-        "why": "Вопрос начинается с will."
+        "why": "В общем вопросе переносим will перед подлежащим; have и V3 остаются после него."
       },
       {
         "type": "translate",
@@ -6598,7 +6598,7 @@ window.daliaGrammarLessons=[
           "By Friday I will have finished the report."
         ],
         "wrong": [],
-        "why": "Результат к сроку."
+        "why": "By Friday — срок, к которому отчёт будет готов. Will have finished подчёркивает результат, а не процесс написания."
       },
       {
         "type": "correct",
@@ -6608,7 +6608,7 @@ window.daliaGrammarLessons=[
           "She'll have arrived by noon."
         ],
         "wrong": [],
-        "why": "Will + have."
+        "why": "Will have arrived означает, что к полудню она уже прибудет. После will используется have, не has."
       },
       {
         "type": "order",
@@ -6626,7 +6626,7 @@ window.daliaGrammarLessons=[
           "by",
           "then"
         ],
-        "why": "Will have left — действие завершится."
+        "why": "By then задаёт будущий момент, к которому они уже уйдут; left — третья форма leave."
       },
       {
         "type": "rewrite",
@@ -6635,7 +6635,7 @@ window.daliaGrammarLessons=[
           "Will you have finished by six?"
         ],
         "wrong": [],
-        "why": "Will перед you."
+        "why": "Will в начале образует вопрос о результате к шести. Have finished остаётся после you."
       },
       {
         "type": "translate",
@@ -6647,7 +6647,7 @@ window.daliaGrammarLessons=[
           "By then he'll have left."
         ],
         "wrong": [],
-        "why": "By then задаёт будущую точку."
+        "why": "К обозначенному будущему моменту он уже уйдёт: will have + left, третья форма leave."
       }
     ]
   },
@@ -6657,7 +6657,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Past Perfect Continuous",
     "subtitle": "Процесс до момента в прошлом",
-    "rule": "Had been + -ing показывает, сколько длился процесс до другого момента в прошлом. I had been waiting for an hour when she arrived — к её приходу я ждал уже час. В отличие от Past Perfect Simple, здесь акцент на процессе.",
+    "rule": "Had been + -ing показывает, сколько длился процесс до другого момента в прошлом. I had been waiting for an hour when she arrived — к её приходу я ждал уже час. В отличие от Past Perfect Simple, здесь акцент на процессе. Процесс мог закончиться незадолго до прошлого момента: He was out of breath because he had been running. Важна связь процесса с состоянием в прошлом, а не его обязательное продолжение.",
     "note": "Had been не меняется по лицам. Глаголы состояния обычно не используют в Continuous: I had known her for years, а не had been knowing.",
     "table": [
       [
@@ -6698,7 +6698,7 @@ window.daliaGrammarLessons=[
           "be",
           "being"
         ],
-        "why": "Had been + -ing."
+        "why": "Had been + форма -ing выражает процесс, начавшийся до другой точки прошлого. Been — третья форма be."
       },
       {
         "prompt": "She had been ___ before I arrived. (study)",
@@ -6709,7 +6709,7 @@ window.daliaGrammarLessons=[
           "studied",
           "study"
         ],
-        "why": "Форма -ing."
+        "why": "После had been нужен studying, поскольку внимание направлено на длительность учёбы до прошлого момента."
       },
       {
         "prompt": "They had been working ___ two hours.",
@@ -6720,7 +6720,7 @@ window.daliaGrammarLessons=[
           "since",
           "at"
         ],
-        "why": "For + длительность."
+        "why": "For вводит длительность процесса, а since — его начальный момент."
       },
       {
         "prompt": "He was wet because he had been ___. (walk)",
@@ -6731,7 +6731,7 @@ window.daliaGrammarLessons=[
           "walked",
           "walk"
         ],
-        "why": "Предыдущий процесс."
+        "why": "Walking после had been показывает предшествующий процесс ходьбы, а не одно завершённое событие."
       },
       {
         "prompt": "___ she been sleeping before you called?",
@@ -6742,7 +6742,7 @@ window.daliaGrammarLessons=[
           "Has",
           "Did"
         ],
-        "why": "Вопрос с had."
+        "why": "В вопросе had переносится перед подлежащим; been и -ing остаются после него."
       },
       {
         "type": "translate",
@@ -6754,7 +6754,7 @@ window.daliaGrammarLessons=[
           "I'd been waiting for an hour when she arrived."
         ],
         "wrong": [],
-        "why": "Процесс до прошлого события."
+        "why": "Час ожидания относится к периоду до её прихода. Had been waiting подчёркивает длительность."
       },
       {
         "type": "correct",
@@ -6764,7 +6764,7 @@ window.daliaGrammarLessons=[
           "She'd been working all day."
         ],
         "wrong": [],
-        "why": "После been нужен -ing."
+        "why": "All day указывает на продолжительность работы; после had been используется working, не worked."
       },
       {
         "type": "order",
@@ -6782,7 +6782,7 @@ window.daliaGrammarLessons=[
           "for",
           "hours"
         ],
-        "why": "Длительность до прошлого момента."
+        "why": "For hours выражает длительность ожидания до подразумеваемого момента в прошлом."
       },
       {
         "type": "rewrite",
@@ -6792,7 +6792,7 @@ window.daliaGrammarLessons=[
           "He hadn't been running."
         ],
         "wrong": [],
-        "why": "Not после had."
+        "why": "Not ставится после had: had not been running. Остальные части формы сохраняются."
       },
       {
         "type": "translate",
@@ -6802,7 +6802,7 @@ window.daliaGrammarLessons=[
           "He'd been studying for two hours before the exam."
         ],
         "wrong": [],
-        "why": "Предыдущий процесс."
+        "why": "Два часа учёбы предшествовали экзамену. Had been studying подчёркивает длительность процесса."
       }
     ]
   },
@@ -6812,7 +6812,7 @@ window.daliaGrammarLessons=[
     "category": "Глаголы",
     "title": "Modal deduction",
     "subtitle": "Must, might, can't: выводы",
-    "rule": "Must be — очень вероятный вывод по признакам, might/may/could be — возможность, can't be — уверенность, что это невозможно. He must be tired — должно быть, он устал. Это не приказ и не обязанность.",
+    "rule": "Must be — очень вероятный вывод по признакам, might/may/could be — возможность, can't be — уверенность, что это невозможно. He must be tired — должно быть, он устал. Это не приказ и не обязанность. Степень уверенности выражается словами, а не фиксированными процентами. Сравни She must be home (сильный вывод) и She might be home (возможность).",
     "note": "Mustn't обычно означает запрет, а can't be — отрицательный вывод. Для предположений о прошлом используется have + V3: must have left. Can't be — вывод о невозможности, а не абсолютное доказательство. В некоторых контекстах встречается must not в значении отрицательного предположения.",
     "table": [
       [
@@ -6853,7 +6853,7 @@ window.daliaGrammarLessons=[
           "mustn't",
           "can't"
         ],
-        "why": "Must выражает уверенный вывод."
+        "why": "Must выражает сильный вывод по признакам, а не обязанность совершить действие."
       },
       {
         "prompt": "It ___ be true. (возможно; выбери модальный глагол)",
@@ -6866,7 +6866,7 @@ window.daliaGrammarLessons=[
           "mustn't",
           "can't"
         ],
-        "why": "Might/may/could выражают возможность."
+        "why": "Might, may и could выражают возможность: говорящий допускает такой вариант, но не уверен."
       },
       {
         "prompt": "That ___ be him; he's abroad. (невозможно)",
@@ -6878,7 +6878,7 @@ window.daliaGrammarLessons=[
           "must",
           "should"
         ],
-        "why": "Can't выражает невозможность."
+        "why": "Can't в этой модели означает, что говорящий считает предположение невозможным, а не запрещает действие."
       },
       {
         "prompt": "She must ___ busy.",
@@ -6889,7 +6889,7 @@ window.daliaGrammarLessons=[
           "is",
           "been"
         ],
-        "why": "После modal начальная форма."
+        "why": "После модального глагола используется начальная форма be, а не is или to be."
       },
       {
         "prompt": "He might have ___. (leave)",
@@ -6900,7 +6900,7 @@ window.daliaGrammarLessons=[
           "leave",
           "leaving"
         ],
-        "why": "Предположение о прошлом: V3."
+        "why": "Must/might/could have + третья форма относится к предположению о прошлом; leave → left."
       },
       {
         "type": "translate",
@@ -6909,7 +6909,7 @@ window.daliaGrammarLessons=[
           "She must be tired."
         ],
         "wrong": [],
-        "why": "Must be — вывод."
+        "why": "Must be tired — вывод о состоянии сейчас по признакам, а не требование устать."
       },
       {
         "type": "correct",
@@ -6919,7 +6919,7 @@ window.daliaGrammarLessons=[
           "He might be home."
         ],
         "wrong": [],
-        "why": "После might — be."
+        "why": "Might выражает возможность, затем нужна начальная форма be: возможно, он дома."
       },
       {
         "type": "order",
@@ -6935,7 +6935,7 @@ window.daliaGrammarLessons=[
           "a",
           "mistake"
         ],
-        "why": "Could выражает возможность."
+        "why": "Could be означает «это может быть ошибкой». Говорящий не утверждает это как факт."
       },
       {
         "type": "rewrite",
@@ -6944,7 +6944,7 @@ window.daliaGrammarLessons=[
           "She might be busy."
         ],
         "wrong": [],
-        "why": "Might be заменяет perhaps."
+        "why": "Perhaps she is busy и She might be busy выражают возможность; might ставится перед be."
       },
       {
         "type": "translate",
@@ -6956,7 +6956,7 @@ window.daliaGrammarLessons=[
           "He cannot be home."
         ],
         "wrong": [],
-        "why": "Can't be — отрицательный вывод."
+        "why": "Can't be at home означает сильный отрицательный вывод о текущем местоположении."
       }
     ]
   },
@@ -6966,7 +6966,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Wish / if only",
     "subtitle": "Желание изменить реальность",
-    "rule": "I wish I knew — жаль, что я не знаю; форма Past показывает нереальное настоящее. I wish I had studied — жаль, что не учился; Past Perfect относится к прошлому. I wish you would stop — желание, чтобы поведение изменилось.",
+    "rule": "I wish I knew — жаль, что я не знаю; форма Past показывает нереальное настоящее. I wish I had studied — жаль, что не учился; Past Perfect относится к прошлому. I wish you would stop — желание, чтобы поведение изменилось. If only выражает более сильное сожаление или желание: If only I had more time. Для желания иметь способность употребляется could: I wish I could swim.",
     "note": "Для реальной надежды используй hope: I hope she comes. Wish с would часто выражает желание изменения или недовольство; для своего состояния обычно wish + Past. Для нереального настоящего с be часто используют were, а was распространено в менее формальной речи: I wish I were/was there.",
     "table": [
       [
@@ -7007,7 +7007,7 @@ window.daliaGrammarLessons=[
           "know",
           "had known"
         ],
-        "why": "Past обозначает нереальное настоящее."
+        "why": "Knew — форма Past Simple, но после wish показывает нереальное настоящее: сейчас говорящий не знает."
       },
       {
         "prompt": "I wish I had ___ earlier. (leave)",
@@ -7018,7 +7018,7 @@ window.daliaGrammarLessons=[
           "leave",
           "leaving"
         ],
-        "why": "Сожаление о прошлом."
+        "why": "Had уже стоит перед пропуском. Нужна третья форма leave — left: had left. После wish это выражает сожаление о том, что говорящий не ушёл раньше."
       },
       {
         "prompt": "I wish it ___ stop raining. (хочу изменения)",
@@ -7029,7 +7029,7 @@ window.daliaGrammarLessons=[
           "will",
           "has"
         ],
-        "why": "Would выражает желаемое изменение."
+        "why": "Wish + would здесь показывает желание изменения поведения или ситуации."
       },
       {
         "prompt": "If only she ___ here now. (be)",
@@ -7041,7 +7041,7 @@ window.daliaGrammarLessons=[
           "is",
           "had been"
         ],
-        "why": "Нереальное настоящее."
+        "why": "Were — традиционная форма be для нереальной ситуации; was также встречается в менее формальной речи."
       },
       {
         "prompt": "I wish I ___ more time now. (have)",
@@ -7052,7 +7052,7 @@ window.daliaGrammarLessons=[
           "have",
           "had had"
         ],
-        "why": "Past для настоящего желания."
+        "why": "Had — прошедшая форма have, но после wish обозначает желание иметь что-то сейчас."
       },
       {
         "type": "translate",
@@ -7061,7 +7061,7 @@ window.daliaGrammarLessons=[
           "I wish I knew the answer."
         ],
         "wrong": [],
-        "why": "Нереальное настоящее."
+        "why": "Говорящий сейчас не знает ответ, поэтому wish + knew, а не Past Perfect."
       },
       {
         "type": "correct",
@@ -7070,7 +7070,7 @@ window.daliaGrammarLessons=[
           "I wish I knew the answer."
         ],
         "wrong": [],
-        "why": "После wish для настоящего — Past."
+        "why": "Know меняется на knew после wish, поскольку речь о нереальном настоящем, а не о прошлом знании."
       },
       {
         "type": "order",
@@ -7086,7 +7086,7 @@ window.daliaGrammarLessons=[
           "had",
           "listened"
         ],
-        "why": "Сожаление о прошлом."
+        "why": "Говорящий сожалеет о прошлом. Had listened обозначает альтернативное прошлое."
       },
       {
         "type": "rewrite",
@@ -7096,7 +7096,7 @@ window.daliaGrammarLessons=[
           "I wish I'd studied."
         ],
         "wrong": [],
-        "why": "Past Perfect для сожаления."
+        "why": "Had studied после wish показывает сожаление о том, что учёба в прошлом не состоялась или была недостаточной."
       },
       {
         "type": "translate",
@@ -7106,7 +7106,7 @@ window.daliaGrammarLessons=[
           "If only I had more time."
         ],
         "wrong": [],
-        "why": "Нереальное настоящее."
+        "why": "If only усиливает желание. Had обозначает отсутствие желаемого количества времени сейчас."
       }
     ]
   },
@@ -7116,7 +7116,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Have / get something done",
     "subtitle": "Услуга: кто-то делает за тебя",
-    "rule": "I had my hair cut — мне подстригли волосы. Have/get + объект + V3 показывает, что действие выполняет другой человек по твоей просьбе или что с объектом что-то случилось. I cut my hair — я сам подстригся.",
+    "rule": "I had my hair cut — мне подстригли волосы. Have/get + объект + V3 показывает, что действие выполняет другой человек по твоей просьбе или что с объектом что-то случилось. I cut my own hair — я сам подстриг себе волосы. Сравни I repaired my car (ремонтировал сам), I had my car repaired (организовал ремонт), I had a mechanic repair my car (назван исполнитель).",
     "note": "Have someone do something — попросить конкретного человека сделать что-то; get someone to do something — уговорить или организовать. Это не та же конструкция, что have something done. Необязательно речь об услуге: I had my phone stolen — у меня украли телефон, без моего желания.",
     "table": [
       [
@@ -7157,7 +7157,7 @@ window.daliaGrammarLessons=[
           "cutting",
           "cuts"
         ],
-        "why": "Объект + V3."
+        "why": "После объекта hair используется третья форма cut: стрижку выполняет другой человек."
       },
       {
         "prompt": "She got her phone ___. (fix)",
@@ -7168,7 +7168,7 @@ window.daliaGrammarLessons=[
           "fix",
           "fixing"
         ],
-        "why": "Get something done."
+        "why": "Get + объект + V3 показывает организованное действие над объектом; fixed описывает полученный ремонт."
       },
       {
         "prompt": "We will ___ the car repaired. (have)",
@@ -7179,7 +7179,7 @@ window.daliaGrammarLessons=[
           "had",
           "having"
         ],
-        "why": "После will начальная форма."
+        "why": "После will используется начальная форма have; далее идут объект и V3."
       },
       {
         "prompt": "He had someone ___ it. (repair)",
@@ -7190,7 +7190,7 @@ window.daliaGrammarLessons=[
           "to repair",
           "repaired"
         ],
-        "why": "Have someone + V1."
+        "why": "В have someone do something исполнитель указан перед начальной формой repair без to."
       },
       {
         "prompt": "I got him ___ help.",
@@ -7201,7 +7201,7 @@ window.daliaGrammarLessons=[
           "for",
           "at"
         ],
-        "why": "Get someone to do."
+        "why": "В get someone to do something после исполнителя ставится to + начальная форма глагола."
       },
       {
         "type": "translate",
@@ -7210,7 +7210,7 @@ window.daliaGrammarLessons=[
           "I had my hair cut."
         ],
         "wrong": [],
-        "why": "Had + объект + V3."
+        "why": "Had my hair cut означает, что говорящему подстригли волосы; cut — третья форма после объекта."
       },
       {
         "type": "correct",
@@ -7219,7 +7219,7 @@ window.daliaGrammarLessons=[
           "She had her car repaired."
         ],
         "wrong": [],
-        "why": "Repair → repaired."
+        "why": "Car — объект ремонта; repaired — третья форма repair. Она организовала ремонт, не обязательно сделала его сама."
       },
       {
         "type": "order",
@@ -7235,7 +7235,7 @@ window.daliaGrammarLessons=[
           "phone",
           "fixed"
         ],
-        "why": "Ремонт выполняет другой человек."
+        "why": "Got my phone fixed сообщает, что удалось организовать ремонт телефона."
       },
       {
         "type": "rewrite",
@@ -7244,7 +7244,7 @@ window.daliaGrammarLessons=[
           "I had my car repaired."
         ],
         "wrong": [],
-        "why": "Акцент на полученной услуге."
+        "why": "Had my car repaired выделяет полученную услугу, а не самостоятельное выполнение ремонта."
       },
       {
         "type": "translate",
@@ -7253,7 +7253,7 @@ window.daliaGrammarLessons=[
           "We had our windows cleaned."
         ],
         "wrong": [],
-        "why": "Had + windows + cleaned."
+        "why": "Windows — объект действия. Had + windows + cleaned означает, что окна помыли по заказу или просьбе."
       }
     ]
   },
@@ -7263,7 +7263,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Participle clauses",
     "subtitle": "Обороты с -ing и V3",
-    "rule": "Вместо отдельного придаточного можно использовать оборот: Walking home, I saw Tom — идя домой, я увидел Тома. -ing обычно выражает активное действие, V3 — пассивное: Written in 1900, the book is still popular.",
+    "rule": "Вместо отдельного придаточного можно использовать оборот: Walking home, I saw Tom — идя домой, я увидел Тома. -ing обычно выражает активное действие, V3 — пассивное: Written in 1900, the book is still popular. Having + V3 явно отмечает более раннее действие: Having finished the report, she left. У обычного -ing-оборота временная связь зависит от контекста.",
     "note": "В обычных оборотах без собственного подлежащего его подразумеваемое подлежащее совпадает с подлежащим главной части. Это относится и к пассивным оборотам. Walking home, the rain started — ошибка: дождь не шёл домой. Перефразируй: While I was walking home, it started to rain.",
     "table": [
       [
@@ -7285,12 +7285,12 @@ window.daliaGrammarLessons=[
     "examples": [
       [
         "Feeling tired, she went home.",
-        "Почувствовав усталость, она ушла домой.",
+        "Чувствуя усталость, она пошла домой.",
         "She испытывает состояние и уходит."
       ],
       [
         "Written in simple English, the guide is easy to read.",
-        "Написанное простым английским, руководство легко читать.",
+        "Руководство написано простым английским, поэтому его легко читать.",
         "Пассивный оборот относится к guide."
       ]
     ],
@@ -7304,7 +7304,7 @@ window.daliaGrammarLessons=[
           "Felt",
           "Feel"
         ],
-        "why": "Активный оборот."
+        "why": "Feeling tired относится к подлежащему главной части: человек сам чувствует усталость. Поэтому нужен активный оборот с -ing, а не пассивная форма."
       },
       {
         "prompt": "___ in 1900, the house is old. (build)",
@@ -7415,7 +7415,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Reduced relative clauses",
     "subtitle": "Сокращённые придаточные с who/which",
-    "rule": "The man who is standing there → the man standing there. The book that was written in 1900 → the book written in 1900. Убираем относительное местоимение и соответствующую форму be, если смысл сохраняется. Активные обороты обычно используют -ing, пассивные — V3.",
+    "rule": "The man who is standing there → the man standing there. The book that was written in 1900 → the book written in 1900. Убираем относительное местоимение и соответствующую форму be, если смысл сохраняется. Активные обороты обычно используют -ing, пассивные — V3. Проверяй, что оборот относится именно к соседнему существительному: the documents sent yesterday — документы, отправленные вчера; sent не является здесь главным сказуемым.",
     "note": "Не сокращай механически любое придаточное. The man who called me yesterday не всегда равно the man calling me yesterday: меняется смысл действия. Проверяй время и значение. Не путай сокращённую форму с полным предложением: The man standing there is my uncle, но The man is standing there — самостоятельное утверждение.",
     "table": [
       [
@@ -7456,7 +7456,7 @@ window.daliaGrammarLessons=[
           "stood",
           "stands"
         ],
-        "why": "Активный сокращённый оборот."
+        "why": "Standing заменяет who is standing и уточняет человека, который сам стоит."
       },
       {
         "prompt": "The book ___ in 1900 is rare. (write)",
@@ -7467,7 +7467,7 @@ window.daliaGrammarLessons=[
           "writing",
           "wrote"
         ],
-        "why": "Пассивный оборот."
+        "why": "Written заменяет that was written: книгу написали, поэтому оборот пассивный."
       },
       {
         "prompt": "The people ___ outside are waiting. (sit)",
@@ -7478,7 +7478,7 @@ window.daliaGrammarLessons=[
           "sat",
           "sit"
         ],
-        "why": "People who are sitting."
+        "why": "Sitting заменяет who are sitting и относится к people — они сами сидят."
       },
       {
         "prompt": "The goods ___ yesterday arrived. (send)",
@@ -7489,7 +7489,7 @@ window.daliaGrammarLessons=[
           "sending",
           "send"
         ],
-        "why": "Goods that were sent."
+        "why": "Sent заменяет that were sent: товары отправили, поэтому нужна третья форма."
       },
       {
         "prompt": "The woman ___ next to me smiled. (sit, сокращённо)",
@@ -7500,7 +7500,7 @@ window.daliaGrammarLessons=[
           "sits",
           "was sitting"
         ],
-        "why": "Сокращённая форма -ing."
+        "why": "Sitting уточняет woman и заменяет who was sitting или who is sitting в зависимости от контекста."
       },
       {
         "type": "translate",
@@ -7510,7 +7510,7 @@ window.daliaGrammarLessons=[
           "the people waiting outside"
         ],
         "wrong": [],
-        "why": "Активный оборот waiting."
+        "why": "Waiting заменяет who are waiting: речь о людях, которые сами ждут снаружи."
       },
       {
         "type": "correct",
@@ -7519,7 +7519,7 @@ window.daliaGrammarLessons=[
           "The letter written yesterday arrived."
         ],
         "wrong": [],
-        "why": "Пассивная форма written."
+        "why": "Written yesterday уточняет letter и означает that was written yesterday. Arrived остаётся главным глаголом."
       },
       {
         "type": "order",
@@ -7537,7 +7537,7 @@ window.daliaGrammarLessons=[
           "my",
           "uncle"
         ],
-        "why": "Standing уточняет man."
+        "why": "Standing there заменяет who is standing there. Главное сказуемое предложения — is my uncle."
       },
       {
         "type": "rewrite",
@@ -7546,7 +7546,7 @@ window.daliaGrammarLessons=[
           "The woman sitting here is my aunt."
         ],
         "wrong": [],
-        "why": "Убираем who is."
+        "why": "Sitting here заменяет who is sitting here; затем is my aunt сообщает, кто эта женщина."
       },
       {
         "type": "translate",
@@ -7556,7 +7556,7 @@ window.daliaGrammarLessons=[
           "the house built in 1900"
         ],
         "wrong": [],
-        "why": "Built — пассивный оборот."
+        "why": "Built in 1900 заменяет that was built in 1900: дом построили, поэтому пассивная третья форма."
       }
     ]
   },
@@ -7566,7 +7566,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Inversion",
     "subtitle": "Обратный порядок слов для акцента",
-    "rule": "В формальном или выразительном английском отрицательные и ограничительные обороты в начале предложения часто меняют порядок слов. I have never seen this → Never have I seen this. Вспомогательный глагол ставится перед подлежащим, хотя предложение не становится вопросом. Это позволяет выделить never, rarely, only then и подобные обороты.",
+    "rule": "В формальном или выразительном английском отрицательные и ограничительные обороты в начале предложения часто меняют порядок слов. I have never seen this → Never have I seen this. Вспомогательный глагол ставится перед подлежащим, хотя предложение не становится вопросом. Это позволяет выделить never, rarely, only then и подобные обороты. Если оборот Not until ... вынесен вперёд, инверсия возникает в главной части: Not until I got home did I notice the mistake. В части I got home порядок обычный.",
     "table": [
       [
         "Never",
@@ -7720,7 +7720,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Hedging & modal perfect",
     "subtitle": "Осторожные выводы и предположения о прошлом",
-    "rule": "Не каждое предположение стоит выдавать за факт. В научной, деловой и обычной речи may/might/could, seems to и it appears that показывают степень уверенности. Для предположений о прошлом используется модальный глагол + have + V3: might have forgotten — возможно, забыл; must have forgotten — должно быть, забыл.",
+    "rule": "Не каждое предположение стоит выдавать за факт. В научной, деловой и обычной речи may/might/could, seems to и it appears that показывают степень уверенности. Для предположений о прошлом используется модальный глагол + have + V3: might have forgotten — возможно, забыл; must have forgotten — должно быть, забыл. Сравни The results prove X и The results may suggest X. Второй вариант ограничивает силу вывода, если доказательств недостаточно. Не усиливай предположение до факта.",
     "table": [
       [
         "may / might + V1",
@@ -7871,7 +7871,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Mandative subjunctive",
     "subtitle": "Требования и рекомендации",
-    "rule": "После suggest, recommend, insist, demand в значении требования можно использовать that + обычную форму глагола для всех лиц: I suggest that he go. В британском английском также обычен should: I suggest that he should go.",
+    "rule": "После suggest, recommend, insist, demand в значении требования можно использовать that + обычную форму глагола для всех лиц: I suggest that he go. В британском английском также обычен should: I suggest that he should go. Эта модель называется mandative subjunctive: форма не меняется даже с he/she/it, а отрицание строится через not + V1: They requested that he not leave.",
     "note": "He go здесь не ошибка: это особая форма для предложения или требования. Но insist может означать утверждение факта: She insisted that she was right — она настаивала, что права.",
     "table": [
       [
@@ -7912,7 +7912,7 @@ window.daliaGrammarLessons=[
           "leaves",
           "left"
         ],
-        "why": "Начальная форма после рекомендации."
+        "why": "После рекомендации в модели that + V1 используется leave без -s, даже с he/she/it."
       },
       {
         "prompt": "It is vital that she ___ informed. (subjunctive)",
@@ -7923,7 +7923,7 @@ window.daliaGrammarLessons=[
           "is",
           "was"
         ],
-        "why": "Be в неизменяемой форме."
+        "why": "В mandative subjunctive глагол be сохраняет начальную форму независимо от подлежащего."
       },
       {
         "prompt": "They demanded that he ___. (resign, subjunctive)",
@@ -7934,7 +7934,7 @@ window.daliaGrammarLessons=[
           "resigns",
           "resigned"
         ],
-        "why": "Форма требования."
+        "why": "Demand выражает требование. После that в этой модели нужен resign без окончания -s."
       },
       {
         "prompt": "I recommend that she should ___. (wait)",
@@ -7945,7 +7945,7 @@ window.daliaGrammarLessons=[
           "waits",
           "waited"
         ],
-        "why": "После should V1."
+        "why": "После should ставится начальная форма wait; это вариант выражения рекомендации или требования."
       },
       {
         "prompt": "It is important that he ___ late. (отрицательный subjunctive)",
@@ -7956,7 +7956,7 @@ window.daliaGrammarLessons=[
           "doesn't be",
           "isn't"
         ],
-        "why": "В отрицательном subjunctive ставим not перед начальной формой be."
+        "why": "В отрицательной форме mandative subjunctive not стоит перед начальной формой be, без do/does."
       },
       {
         "type": "translate",
@@ -7966,7 +7966,7 @@ window.daliaGrammarLessons=[
           "I suggest he leave."
         ],
         "wrong": [],
-        "why": "Начальная форма leave."
+        "why": "Suggest выражает предложение: that he leave — форма без -s, несмотря на he."
       },
       {
         "type": "correct",
@@ -7975,7 +7975,7 @@ window.daliaGrammarLessons=[
           "They demanded that he resign."
         ],
         "wrong": [],
-        "why": "Без -s."
+        "why": "Demanded выражает требование. В придаточной части he resign остаётся в начальной форме."
       },
       {
         "type": "order",
@@ -7993,7 +7993,7 @@ window.daliaGrammarLessons=[
           "be",
           "present"
         ],
-        "why": "Be не меняется по лицам."
+        "why": "После it is essential that ... в этой модели everyone сочетается с be, а не is."
       },
       {
         "type": "rewrite",
@@ -8002,7 +8002,7 @@ window.daliaGrammarLessons=[
           "I recommend that she wait."
         ],
         "wrong": [],
-        "why": "Wait в начальной форме."
+        "why": "Recommend вводит рекомендацию; she wait — начальная форма wait без -s."
       },
       {
         "type": "translate",
@@ -8012,7 +8012,7 @@ window.daliaGrammarLessons=[
           "It's essential that he be here."
         ],
         "wrong": [],
-        "why": "Be в mandative subjunctive."
+        "why": "Be здесь не описывает факт, а выражает необходимое состояние после it is essential that."
       }
     ]
   },
@@ -8022,7 +8022,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Conditional inversion",
     "subtitle": "Условия без if",
-    "rule": "В формальном стиле некоторые if-условия можно выразить инверсией: If I had known → Had I known; If I were you → Were I you; If you should need help → Should you need help. Это сокращает ввод условия и звучит официальнее.",
+    "rule": "В формальном стиле некоторые if-условия можно выразить инверсией: If I had known → Had I known; If I were you → Were I you; If you should need help → Should you need help. Это сокращает ввод условия и звучит официальнее. Сохраняй время и форму результата при преобразовании. Had I known соответствует If I had known; Were he to resign соответствует If he were to resign.",
     "note": "Не применяй инверсию к любому if. If it rains нельзя превращать в Rains it. Используй конструкции с had, were или should. В отрицании not обычно после подлежащего: Had I not known.",
     "table": [
       [
@@ -8063,7 +8063,7 @@ window.daliaGrammarLessons=[
           "Have",
           "Did"
         ],
-        "why": "Had заменяет if + had."
+        "why": "If I had known преобразуется в Had I known: убираем if и переносим had перед I. Known остаётся третьей формой."
       },
       {
         "prompt": "___ I you, I would wait.",
@@ -8173,7 +8173,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Ellipsis and substitution",
     "subtitle": "Как не повторять слова",
-    "rule": "В английском часто опускают то, что уже понятно: I can swim and she can too. Во второй части swim опущено после can, потому что действие уже известно. Do so заменяет действие, one/ones — повторяемое исчисляемое существительное. Это делает речь естественнее.",
+    "rule": "В английском часто опускают то, что уже понятно: I can swim and she can too. Во второй части swim опущено после can, потому что действие уже известно. Do so заменяет действие, one/ones — повторяемое исчисляемое существительное. Это делает речь естественнее. Сравни She likes tea and I do too — do заменяет like tea. В She can swim and I can too остаётся модальный глагол can, а swim опускается.",
     "note": "Выбирай заместитель по структуре. One/ones заменяет предмет, не вещество в общем смысле; so может заменять содержание мысли: I think so. Не оставляй пропуск, если смысл неясен. После отрицания «тоже не» обычно either, а не too: I can't swim either.",
     "table": [
       [
@@ -8214,7 +8214,7 @@ window.daliaGrammarLessons=[
           "ones",
           "it"
         ],
-        "why": "One заменяет исчисляемое в единственном."
+        "why": "One заменяет уже названное исчисляемое существительное в единственном числе, чтобы не повторять его."
       },
       {
         "prompt": "I like the blue ___. (несколько туфель)",
@@ -8225,7 +8225,7 @@ window.daliaGrammarLessons=[
           "one",
           "it"
         ],
-        "why": "Ones заменяет множественное."
+        "why": "Ones заменяет ранее названное существительное во множественном числе."
       },
       {
         "prompt": "He promised to help and did ___. (это)",
@@ -8236,7 +8236,7 @@ window.daliaGrammarLessons=[
           "such",
           "one"
         ],
-        "why": "Do so заменяет действие."
+        "why": "Do so заменяет уже известное действие; do показывает нужное время или форму."
       },
       {
         "prompt": "She can swim and I can ___. (тоже)",
@@ -8247,7 +8247,7 @@ window.daliaGrammarLessons=[
           "either",
           "neither"
         ],
-        "why": "Too в утвердительной части."
+        "why": "Too означает «тоже» в утвердительной части; само действие можно не повторять после помощника."
       },
       {
         "prompt": "Will it rain? I think ___. (думаю, да)",
@@ -8258,7 +8258,7 @@ window.daliaGrammarLessons=[
           "one",
           "it"
         ],
-        "why": "Think so заменяет содержание мысли."
+        "why": "So после think заменяет содержание предыдущего утверждения, а не отдельный предмет."
       },
       {
         "type": "translate",
@@ -8267,7 +8267,7 @@ window.daliaGrammarLessons=[
           "I prefer the red one."
         ],
         "wrong": [],
-        "why": "One заменяет shirt."
+        "why": "One заменяет shirt: the red one означает красную рубашку."
       },
       {
         "type": "correct",
@@ -8276,7 +8276,7 @@ window.daliaGrammarLessons=[
           "I prefer the blue ones."
         ],
         "wrong": [],
-        "why": "Множественное — ones."
+        "why": "Ones заменяет ранее названные предметы во множественном числе."
       },
       {
         "type": "order",
@@ -8294,7 +8294,7 @@ window.daliaGrammarLessons=[
           "can",
           "too"
         ],
-        "why": "Can заменяет повторяющееся действие."
+        "why": "Во второй части can остаётся, а swim опускается, поскольку действие уже понятно."
       },
       {
         "type": "rewrite",
@@ -8303,7 +8303,7 @@ window.daliaGrammarLessons=[
           "He promised to call, and he did so."
         ],
         "wrong": [],
-        "why": "Did so заменяет called."
+        "why": "Did so заменяет действие call в прошедшем времени: он действительно позвонил."
       },
       {
         "type": "translate",
@@ -8312,7 +8312,7 @@ window.daliaGrammarLessons=[
           "I think so."
         ],
         "wrong": [],
-        "why": "So заменяет содержание ответа."
+        "why": "So заменяет содержание мысли или ответа: I think so — думаю, что это так."
       }
     ]
   },
@@ -8322,7 +8322,7 @@ window.daliaGrammarLessons=[
     "category": "Глаголы",
     "title": "Emphatic do",
     "subtitle": "Как подчеркнуть, что это правда",
-    "rule": "Do, does и did можно добавить в утвердительное предложение для акцента: I do understand — я действительно понимаю. She does care — ей действительно не всё равно. Did подчёркивает факт прошлого: I did call you.",
+    "rule": "Do, does и did можно добавить в утвердительное предложение для акцента: I do understand — я действительно понимаю. She does care — ей действительно не всё равно. Did подчёркивает факт прошлого: I did call you. Эта конструкция уместна, когда опровергаешь сомнение или усиливаешь утверждение: You didn't call! — I did call. В нейтральном сообщении дополнительное do не обязательно.",
     "note": "После emphatic do/does/did основной глагол в начальной форме. С be и обычными модальными глаголами акцент обычно передаётся ударением: I AM ready, а не I do am ready.",
     "table": [
       [
@@ -8363,7 +8363,7 @@ window.daliaGrammarLessons=[
           "does",
           "did"
         ],
-        "why": "Do усиливает I understand."
+        "why": "Do добавляет смысловое ударение к утверждению I understand: я действительно понимаю."
       },
       {
         "prompt": "She ___ care. (эмфаза, настоящее)",
@@ -8374,7 +8374,7 @@ window.daliaGrammarLessons=[
           "do",
           "did"
         ],
-        "why": "С she — does."
+        "why": "В Present Simple с she усилительная форма — does; основной глагол остаётся без -s."
       },
       {
         "prompt": "I ___ call you yesterday. (эмфаза)",
@@ -8385,7 +8385,7 @@ window.daliaGrammarLessons=[
           "do",
           "does"
         ],
-        "why": "Yesterday — прошедшее."
+        "why": "Yesterday задаёт прошлое, поэтому для усиления нужен did, а не do/does."
       },
       {
         "prompt": "He does ___. (agree)",
@@ -8396,7 +8396,7 @@ window.daliaGrammarLessons=[
           "agrees",
           "agreed"
         ],
-        "why": "После does V1."
+        "why": "Does уже показывает лицо и число; agree после него используется без -s."
       },
       {
         "prompt": "They did ___. (try)",
@@ -8407,7 +8407,7 @@ window.daliaGrammarLessons=[
           "tried",
           "trying"
         ],
-        "why": "После did начальная форма."
+        "why": "Did уже показывает прошлое, поэтому после него начальная форма try, а не tried."
       },
       {
         "type": "translate",
@@ -8416,7 +8416,7 @@ window.daliaGrammarLessons=[
           "I do understand."
         ],
         "wrong": [],
-        "why": "Do подчёркивает утверждение."
+        "why": "Do усиливает утверждение I understand: говорящий действительно понимает, возможно, вопреки сомнениям."
       },
       {
         "type": "correct",
@@ -8425,7 +8425,7 @@ window.daliaGrammarLessons=[
           "She does care."
         ],
         "wrong": [],
-        "why": "После does нет -s."
+        "why": "Does подчёркивает, что ей действительно не всё равно; care остаётся без -s."
       },
       {
         "type": "order",
@@ -8442,7 +8442,7 @@ window.daliaGrammarLessons=[
           "me",
           "yesterday"
         ],
-        "why": "Did выделяет факт звонка."
+        "why": "Did подчёркивает, что звонок в прошлом действительно состоялся; call остаётся начальной формой."
       },
       {
         "type": "rewrite",
@@ -8451,7 +8451,7 @@ window.daliaGrammarLessons=[
           "I did tell you."
         ],
         "wrong": [],
-        "why": "Did + tell."
+        "why": "Did усиливает факт прошлого; tell употребляется в начальной форме, не told."
       },
       {
         "type": "translate",
@@ -8460,7 +8460,7 @@ window.daliaGrammarLessons=[
           "She does agree."
         ],
         "wrong": [],
-        "why": "Does + agree."
+        "why": "Does усиливает согласие и показывает третье лицо; agree без окончания -s."
       }
     ]
   },
@@ -8470,7 +8470,7 @@ window.daliaGrammarLessons=[
     "category": "Существительные",
     "title": "Nominalisation",
     "subtitle": "Как превратить действие в понятие",
-    "rule": "В формальной речи действие иногда выражают существительным: The company decided → the company's decision. Это помогает связывать идеи и строить компактные сообщения: the increase in prices — рост цен. Но не нужно превращать каждый глагол в существительное.",
+    "rule": "В формальной речи действие иногда выражают существительным: The company decided → the company's decision. Это помогает связывать идеи и строить компактные сообщения: the increase in prices — рост цен. Но не нужно превращать каждый глагол в существительное. При переходе к существительному проверь артикль, предлог и того, кто выполнял действие: They rejected the proposal → their rejection of the proposal. Не теряй важную информацию об исполнителе.",
     "note": "У существительного меняется окружение: decide to leave → decision to leave; approve the plan → approval of the plan. Избегай тяжёлых цепочек существительных, если простой глагол яснее.",
     "table": [
       [
@@ -8622,7 +8622,7 @@ window.daliaGrammarLessons=[
     "category": "Артикли",
     "title": "Articles: general vs specific",
     "subtitle": "Общее понятие или конкретный случай",
-    "rule": "Life is short — жизнь вообще; the life of a doctor — конкретизированная жизнь. Work, education, society и другие абстрактные понятия часто употребляются без артикля в общем смысле, но получают the, когда контекст выделяет конкретный случай.",
+    "rule": "Life is short — жизнь вообще; the life of a doctor — конкретизированная жизнь. Work, education, society и другие абстрактные понятия часто употребляются без артикля в общем смысле, но получают the, когда контекст выделяет конкретный случай. Само наличие уточнения не всегда автоматически требует the: a book about history всё ещё может быть любой книгой об истории. Важно, может ли слушатель определить конкретный объект.",
     "note": "Некоторые учреждения имеют устойчивые формы: go to school — учиться, go to the school — идти в здание школы. Выбор зависит от смысла и регионального варианта; например, in hospital характерно для британского английского.",
     "table": [
       [
@@ -8650,7 +8650,7 @@ window.daliaGrammarLessons=[
       [
         "The knowledge he gained helped him.",
         "Полученные им знания помогли ему.",
-        "Уточнение выделяет конкретные знания."
+        "He gained уточняет, какие именно знания имеются в виду. The показывает, что говорящий имеет в виду определённый набор знаний."
       ]
     ],
     "questions": [
@@ -8663,7 +8663,7 @@ window.daliaGrammarLessons=[
           "A",
           "The"
         ],
-        "why": "Knowledge в общем смысле."
+        "why": "Knowledge обозначает знания вообще, поэтому в этом контексте артикль не нужен."
       },
       {
         "prompt": "___ knowledge she gained was valuable.",
@@ -8674,7 +8674,7 @@ window.daliaGrammarLessons=[
           "A",
           "An"
         ],
-        "why": "Конкретные знания."
+        "why": "The выделяет конкретные знания, о которых говорится в уточнении."
       },
       {
         "prompt": "Children go to ___ school to learn. (устойчивое выражение «ходить в школу» как ученик)",
@@ -8685,7 +8685,7 @@ window.daliaGrammarLessons=[
           "an",
           "the"
         ],
-        "why": "School как учреждение для учёбы."
+        "why": "Go to school без артикля означает посещать школу для учёбы, а не просто идти к зданию."
       },
       {
         "prompt": "She went to ___ school to meet her son's teacher. (конкретная, известная школа)",
@@ -8696,7 +8696,7 @@ window.daliaGrammarLessons=[
           "—",
           "an"
         ],
-        "why": "Речь о конкретной школе."
+        "why": "The school обозначает конкретное место или здание, которое можно определить из контекста."
       },
       {
         "prompt": "___ life is short. (жизнь вообще)",
@@ -8707,7 +8707,7 @@ window.daliaGrammarLessons=[
           "The",
           "A"
         ],
-        "why": "Общее понятие."
+        "why": "Абстрактное понятие употреблено в общем смысле, поэтому нулевой артикль."
       },
       {
         "type": "translate",
@@ -8717,7 +8717,7 @@ window.daliaGrammarLessons=[
           "Education matters."
         ],
         "wrong": [],
-        "why": "Общее понятие без артикля."
+        "why": "Education означает образование как общее явление, а не определённую программу или опыт."
       },
       {
         "type": "correct",
@@ -8727,7 +8727,7 @@ window.daliaGrammarLessons=[
           "Knowledge is important."
         ],
         "wrong": [],
-        "why": "Без артикля в общем смысле."
+        "why": "Knowledge относится к знаниям в целом, поэтому добавлять the не нужно."
       },
       {
         "type": "order",
@@ -8746,7 +8746,7 @@ window.daliaGrammarLessons=[
           "be",
           "stressful"
         ],
-        "why": "Уточнённое понятие life."
+        "why": "The life of a doctor — выделенный тип жизни; a doctor означает представителя профессии."
       },
       {
         "type": "rewrite",
@@ -8755,7 +8755,7 @@ window.daliaGrammarLessons=[
           "The education she received matters."
         ],
         "wrong": [],
-        "why": "The выделяет конкретный случай."
+        "why": "The education she received обозначает именно полученное ею образование, а не образование вообще."
       },
       {
         "type": "translate",
@@ -8764,7 +8764,7 @@ window.daliaGrammarLessons=[
           "Life is short."
         ],
         "wrong": [],
-        "why": "Общее понятие."
+        "why": "Life здесь означает жизнь как общее понятие, а не чью-то конкретную жизнь."
       }
     ]
   },
@@ -8774,7 +8774,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Discourse markers",
     "subtitle": "Логические связи в тексте",
-    "rule": "However вводит контраст, therefore — следствие, moreover — добавление, nevertheless — неожиданный контраст, otherwise — альтернативное последствие. Они помогают читателю понять логику между высказываниями.",
+    "rule": "However вводит контраст, therefore — следствие, moreover — добавление, nevertheless — неожиданный контраст, otherwise — альтернативное последствие. Они помогают читателю понять логику между высказываниями. However и nevertheless часто допускают разные оттенки и позиции. Therefore обозначает вывод или следствие, а otherwise — результат при невыполнении условия: Leave now; otherwise, you'll be late.",
     "note": "However не соединяет два самостоятельных предложения одной запятой в формальном письме. Поставь точку или точку с запятой: It was late; however, we stayed.",
     "table": [
       [
@@ -8815,7 +8815,7 @@ window.daliaGrammarLessons=[
           "Therefore",
           "Moreover"
         ],
-        "why": "Контраст с ожидаемым результатом."
+        "why": "Nevertheless показывает, что произошло нечто вопреки ожидаемому результату."
       },
       {
         "prompt": "He was ill; ___, he stayed home. (поэтому)",
@@ -8826,7 +8826,7 @@ window.daliaGrammarLessons=[
           "however",
           "moreover"
         ],
-        "why": "Следствие."
+        "why": "Therefore вводит следствие или вывод из предыдущей информации."
       },
       {
         "prompt": "It is cheap. ___, it is reliable. (кроме того)",
@@ -8837,7 +8837,7 @@ window.daliaGrammarLessons=[
           "However",
           "Otherwise"
         ],
-        "why": "Добавление довода."
+        "why": "Moreover добавляет ещё один аргумент или факт в поддержку предыдущего."
       },
       {
         "prompt": "Hurry up; ___, we'll be late. (иначе)",
@@ -8848,7 +8848,7 @@ window.daliaGrammarLessons=[
           "moreover",
           "therefore"
         ],
-        "why": "Альтернативное последствие."
+        "why": "Otherwise означает «иначе»: показывает, что произойдёт при невыполнении условия."
       },
       {
         "prompt": "It was late; ___, we stayed. (однако)",
@@ -8859,7 +8859,7 @@ window.daliaGrammarLessons=[
           "therefore",
           "moreover"
         ],
-        "why": "Контраст."
+        "why": "However вводит контраст между двумя мыслями, а не результат предыдущей."
       },
       {
         "type": "translate",
@@ -8871,7 +8871,7 @@ window.daliaGrammarLessons=[
           "He was ill. Therefore, he stayed at home."
         ],
         "wrong": [],
-        "why": "Therefore — следствие."
+        "why": "Therefore связывает болезнь с её следствием — он остался дома. Точка с запятой разделяет самостоятельные части."
       },
       {
         "type": "correct",
@@ -8881,7 +8881,7 @@ window.daliaGrammarLessons=[
           "It was late. However, we stayed."
         ],
         "wrong": [],
-        "why": "Два самостоятельных предложения."
+        "why": "Обе части могут быть самостоятельными предложениями. However не заменяет союз and/but, поэтому нужна точка или точка с запятой, а после however здесь ставится запятая."
       },
       {
         "type": "order",
@@ -8899,7 +8899,7 @@ window.daliaGrammarLessons=[
           "the",
           "task"
         ],
-        "why": "Nevertheless выражает контраст."
+        "why": "Nevertheless подчёркивает, что задание закончили вопреки трудностям."
       },
       {
         "type": "rewrite",
@@ -8911,7 +8911,7 @@ window.daliaGrammarLessons=[
           "Hurry up. Otherwise, we will be late."
         ],
         "wrong": [],
-        "why": "Otherwise — иначе."
+        "why": "Otherwise показывает последствие, если не поторопиться. Точка с запятой разделяет две самостоятельные части."
       },
       {
         "type": "translate",
@@ -8922,7 +8922,7 @@ window.daliaGrammarLessons=[
           "The task was difficult; nevertheless, we finished it."
         ],
         "wrong": [],
-        "why": "Контраст с ожиданием."
+        "why": "Nevertheless противопоставляет реальный результат ожиданию: задача была трудной, но её всё равно закончили."
       }
     ]
   },
@@ -8932,7 +8932,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Advanced subject–verb agreement",
     "subtitle": "Согласование в сложных конструкциях",
-    "rule": "Глагол согласуется с главным словом подлежащего, а не с ближайшим существительным: The quality of the products is high. A number of people are — несколько людей; the number of people is — число людей. Некоторые собирательные существительные допускают варианты.",
+    "rule": "Глагол согласуется с главным словом подлежащего, а не с ближайшим существительным: The quality of the products is high. A number of people are — несколько людей; the number of people is — число людей. Некоторые собирательные существительные допускают варианты. Согласование зависит от грамматической структуры и иногда смысла: Ten years is a long time — период как единое целое. В The list of names is long число names не определяет форму is.",
     "note": "В британском английском team is и team are могут различаться по смыслу: группа как целое или её участники. В американском английском чаще единственное. Не делай из регионального варианта универсальную ошибку. Each of + множественное существительное обычно требует единственного глагола в формальном стандартном английском.",
     "table": [
       [
@@ -8973,7 +8973,7 @@ window.daliaGrammarLessons=[
           "are",
           "be"
         ],
-        "why": "Главное слово quality."
+        "why": "Главное слово подлежащего — quality в единственном числе, а не products. Поэтому is."
       },
       {
         "prompt": "A number of students ___ absent.",
@@ -8984,7 +8984,7 @@ window.daliaGrammarLessons=[
           "is",
           "be"
         ],
-        "why": "A number of + plural."
+        "why": "A number of означает «несколько» и согласуется с множественным существительным: are."
       },
       {
         "prompt": "The number of students ___ rising.",
@@ -8995,7 +8995,7 @@ window.daliaGrammarLessons=[
           "are",
           "be"
         ],
-        "why": "Главное слово number."
+        "why": "The number of означает «число». Главное слово number единственного числа, поэтому is."
       },
       {
         "prompt": "The list of names ___ long.",
@@ -9006,7 +9006,7 @@ window.daliaGrammarLessons=[
           "are",
           "be"
         ],
-        "why": "List в единственном."
+        "why": "List — список, один объект. Names внутри уточняющего оборота не меняет согласование."
       },
       {
         "prompt": "Each of the answers ___ correct. (формальный стандарт)",
@@ -9017,7 +9017,7 @@ window.daliaGrammarLessons=[
           "are",
           "be"
         ],
-        "why": "Each — каждый в отдельности."
+        "why": "Each подчёркивает каждого по отдельности; в стандартной формальной речи требуется is."
       },
       {
         "type": "translate",
@@ -9028,7 +9028,7 @@ window.daliaGrammarLessons=[
           "The number of students is growing."
         ],
         "wrong": [],
-        "why": "Number — главное слово."
+        "why": "The number означает одно числовое значение, поэтому is rising, даже если students во множественном числе."
       },
       {
         "type": "correct",
@@ -9037,7 +9037,7 @@ window.daliaGrammarLessons=[
           "The list of names is long."
         ],
         "wrong": [],
-        "why": "List требует is."
+        "why": "Главное слово list стоит в единственном числе, поэтому is, а не are."
       },
       {
         "type": "order",
@@ -9054,7 +9054,7 @@ window.daliaGrammarLessons=[
           "are",
           "waiting"
         ],
-        "why": "A number of относится к нескольким людям."
+        "why": "A number of people означает несколько людей, поэтому are waiting."
       },
       {
         "type": "rewrite",
@@ -9063,7 +9063,7 @@ window.daliaGrammarLessons=[
           "A number of students are absent."
         ],
         "wrong": [],
-        "why": "Множественное согласование."
+        "why": "A number of students означает нескольких студентов, поэтому are absent."
       },
       {
         "type": "translate",
@@ -9072,7 +9072,7 @@ window.daliaGrammarLessons=[
           "Each of the answers is correct."
         ],
         "wrong": [],
-        "why": "Each требует is."
+        "why": "Each of the answers относится к каждому ответу отдельно; is — стандартное согласование."
       }
     ]
   },
@@ -9082,7 +9082,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Cleft sentences",
     "subtitle": "Как выделить главное в предложении",
-    "rule": "Когда важно подчеркнуть конкретную часть сообщения, можно разделить предложение на две части. Jane called me → It was Jane who called me. Акцент падает на Jane: именно она звонила. What I need is time выделяет то, что необходимо. Такая структура особенно полезна для противопоставления или уточнения.",
+    "rule": "Когда важно подчеркнуть конкретную часть сообщения, можно разделить предложение на две части. Jane called me → It was Jane who called me. Акцент падает на Jane: именно она звонила. What I need is time выделяет то, что необходимо. Такая структура особенно полезна для противопоставления или уточнения. Обычное Jane called me сообщает факт; It was Jane who called me выделяет, кто именно звонил. What I need is time выделяет нужный предмет или понятие после is.",
     "table": [
       [
         "It-cleft",
@@ -9229,7 +9229,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Concession & formal contrast",
     "subtitle": "Как сказать «хотя» и «несмотря на»",
-    "rule": "Чтобы выразить «хотя» или «несмотря на», смотри на то, что стоит дальше. Although/even though + полноценное предложение: although it rained. Despite/in spite of + существительное или -ing: despite the rain. В формальной речи albeit значит «хотя и», notwithstanding — «несмотря на».",
+    "rule": "Чтобы выразить «хотя» или «несмотря на», смотри на то, что стоит дальше. Основная модель: although/even though + полноценное предложение: although it rained. Despite/in spite of + существительное или -ing: despite the rain. В формальной речи albeit значит «хотя и», notwithstanding — «несмотря на». Even though обычно подчёркивает контраст с реальным фактом; even if — условие, независимо от того, случится ли оно. Сравни Even though it rained, we went и Even if it rains, we'll go.",
     "table": [
       [
         "although + предложение",
@@ -9252,7 +9252,7 @@ window.daliaGrammarLessons=[
         "невзирая на"
       ]
     ],
-    "note": "Despite of — ошибка: despite the rain или in spite of the rain. Не соединяй although и but для одной и той же связи: Although it rained, we went. Если после despite нужно целое предложение, используй despite the fact that.",
+    "note": "Despite of — ошибка: despite the rain или in spite of the rain. Не соединяй although и but для одной и той же связи: Although it rained, we went. Если после despite нужно целое предложение, используй despite the fact that. В формальном стиле возможен сокращённый оборот с although: although tired, she continued.",
     "examples": [
       [
         "Despite being tired, she continued.",
@@ -9275,7 +9275,7 @@ window.daliaGrammarLessons=[
           "Although",
           "Even though"
         ],
-        "why": "The heavy rain — именная группа, не целое предложение. Подходит despite; although требует подлежащее и глагол."
+        "why": "The heavy rain — группа с существительным, а не предложение с подлежащим и сказуемым. В этом задании подходит despite; с although можно было бы сказать Although it was raining heavily."
       },
       {
         "prompt": "Although she ___ tired, she continued.",
@@ -9286,7 +9286,7 @@ window.daliaGrammarLessons=[
           "being",
           "been"
         ],
-        "why": "Although вводит целое предложение. She was tired содержит подлежащее и глагол."
+        "why": "После Although в полной модели нужна часть she was tired: she — подлежащее, was — глагол, tired — состояние."
       },
       {
         "prompt": "Although the evidence was limited, the researchers drew a conclusion. → Начни с Despite и используй the fact that.",
@@ -9389,7 +9389,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Fronting and information focus",
     "subtitle": "Как вынести важную информацию вперёд",
-    "rule": "В обычном предложении объект стоит после глагола, но в выразительной речи его можно вынести в начало: This I cannot accept — вот этого я принять не могу. Fronting помогает выделить тему, создать контраст или связать предложение с предыдущим.",
+    "rule": "В обычном предложении объект стоит после глагола, но в выразительной речи его можно вынести в начало: This I cannot accept — вот этого я принять не могу. Fronting помогает выделить тему, создать контраст или связать предложение с предыдущим. Вынесенный объект уже занимает свою позицию в структуре: This book I haven't read (не добавляй повторное it в конце в этой модели). Локативная инверсия особенно характерна для описательного стиля.",
     "note": "Не всякое вынесение вызывает инверсию. This I cannot accept сохраняет порядок I cannot; Never have I seen this требует инверсии из-за отрицательного наречия. В формальной нейтральной речи не злоупотребляй fronting. В инверсии после обстоятельства места обычно употребляется полный именной субъект, а не местоимение: On the hill stood a castle, но There it stood.",
     "table": [
       [
@@ -9537,7 +9537,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Extraposition and anticipatory it",
     "subtitle": "Формальное it и длинное подлежащее",
-    "rule": "Когда подлежащее — длинная часть с that или to, английский часто ставит формальное it в начало, а смысловую часть — в конец: It is surprising that he left. Сравни That he left is surprising — грамматически возможно, но часто тяжелее. Похожая структура с объектом: I find it difficult to concentrate.",
+    "rule": "Когда подлежащее — длинная часть с that или to, английский часто ставит формальное it в начало, а смысловую часть — в конец: It is surprising that he left. Сравни That he left is surprising — грамматически возможно, но часто тяжелее. Похожая структура с объектом: I find it difficult to concentrate. Сравни It is important to listen (смысловое подлежащее — to listen) и I consider it important to listen (формальный объект it). It не переводится как «это» автоматически.",
     "note": "It здесь не обозначает конкретный предмет. Не смешивай с cleft: It was John who called выделяет John, а It is clear that John called оценивает сам факт звонка.",
     "table": [
       [
@@ -9578,7 +9578,7 @@ window.daliaGrammarLessons=[
           "There",
           "That"
         ],
-        "why": "Формальное подлежащее it."
+        "why": "It занимает грамматическое место подлежащего, а смысловая часть с that или to следует дальше."
       },
       {
         "prompt": "I find ___ hard to concentrate.",
@@ -9589,7 +9589,7 @@ window.daliaGrammarLessons=[
           "there",
           "that"
         ],
-        "why": "Формальный объект it."
+        "why": "It занимает место объекта перед характеристикой; настоящий смысл объекта выражен последующей частью."
       },
       {
         "prompt": "To persuade him to change his mind is difficult. → Перенеси длинное подлежащее в конец, начни с It is difficult.",
@@ -9598,7 +9598,7 @@ window.daliaGrammarLessons=[
           "It's difficult to persuade him to change his mind."
         ],
         "wrong": [],
-        "why": "Формальное it занимает позицию подлежащего; инфинитивный оборот переносится в конец.",
+        "why": "Вместо длинного инфинитивного подлежащего ставим it в начало, а to persuade him ... переносим после difficult.",
         "type": "rewrite"
       },
       {
@@ -9610,7 +9610,7 @@ window.daliaGrammarLessons=[
           "what",
           "which"
         ],
-        "why": "That вводит смысловую часть."
+        "why": "That вводит часть, которая выражает оцениваемый факт. It в начале лишь занимает позицию подлежащего."
       },
       {
         "prompt": "We consider ___ essential to act now.",
@@ -9621,7 +9621,7 @@ window.daliaGrammarLessons=[
           "there",
           "what"
         ],
-        "why": "Формальный объект перед essential."
+        "why": "It занимает место объекта перед essential, а смысловая часть следует дальше."
       },
       {
         "type": "translate",
@@ -9633,7 +9633,7 @@ window.daliaGrammarLessons=[
           "It's clear he left."
         ],
         "wrong": [],
-        "why": "It — формальное подлежащее."
+        "why": "It — формальное подлежащее; оцениваемый факт выражает that he left."
       },
       {
         "type": "correct",
@@ -9642,7 +9642,7 @@ window.daliaGrammarLessons=[
           "I find it difficult to concentrate."
         ],
         "wrong": [],
-        "why": "It занимает место формального объекта."
+        "why": "It занимает место объекта при find, а to concentrate называет действие, которое трудно выполнять."
       },
       {
         "type": "order",
@@ -9658,7 +9658,7 @@ window.daliaGrammarLessons=[
           "to",
           "explain"
         ],
-        "why": "Длинная смысловая часть следует после hard."
+        "why": "It занимает позицию подлежащего, а действие to explain следует после hard."
       },
       {
         "type": "rewrite",
@@ -9668,7 +9668,7 @@ window.daliaGrammarLessons=[
           "It's surprising that she left."
         ],
         "wrong": [],
-        "why": "That-clause переносится в конец."
+        "why": "That she left — оцениваемый факт. It занимает начальную позицию подлежащего."
       },
       {
         "type": "translate",
@@ -9678,7 +9678,7 @@ window.daliaGrammarLessons=[
           "I find it hard to concentrate."
         ],
         "wrong": [],
-        "why": "Формальный объект it."
+        "why": "В модели find it difficult to do формальный объект it стоит перед difficult; действие выражено инфинитивом."
       }
     ]
   },
@@ -9688,7 +9688,7 @@ window.daliaGrammarLessons=[
     "category": "Глаголы",
     "title": "Perfect non-finite forms",
     "subtitle": "Инфинитив и -ing для более раннего действия",
-    "rule": "To have + V3 показывает действие, произошедшее раньше момента, о котором говорится: He seems to have left — похоже, он уже ушёл. Having + V3 тоже обозначает более раннее действие: Having finished the report, she left. В пассивном варианте появляется been: to have been informed, having been informed.",
+    "rule": "To have + V3 показывает действие, произошедшее раньше момента, о котором говорится: He seems to have left — похоже, он уже ушёл. Having + V3 тоже обозначает более раннее действие: Having finished the report, she left. В пассивном варианте появляется been: to have been informed, having been informed. В активной форме исполнитель совершает действие: to have informed; в пассивной — сам получает информацию: to have been informed. Having been informed также указывает на предшествующее пассивное действие.",
     "note": "Сравни He seems to be working — похоже, работает сейчас, и He seems to have worked — похоже, уже работал. Такие формы не всегда означают завершённость относительно настоящего: точка отсчёта зависит от главного глагола.",
     "table": [
       [
@@ -9729,7 +9729,7 @@ window.daliaGrammarLessons=[
           "leave",
           "leaving"
         ],
-        "why": "Perfect infinitive + V3."
+        "why": "После to have нужна третья форма left; уход относится к моменту раньше вывода."
       },
       {
         "prompt": "Having ___ the report, she left. (finish)",
@@ -9740,7 +9740,7 @@ window.daliaGrammarLessons=[
           "finish",
           "finishing"
         ],
-        "why": "Having + V3."
+        "why": "Having + V3 обозначает действие, произошедшее прежде главного действия; finish → finished."
       },
       {
         "prompt": "He claims to have been ___. (inform)",
@@ -9751,7 +9751,7 @@ window.daliaGrammarLessons=[
           "inform",
           "informing"
         ],
-        "why": "Perfect passive."
+        "why": "To have been + V3 — более раннее пассивное действие: кто-то сообщил информацию человеку."
       },
       {
         "prompt": "It appears that she forgot the appointment. → Начни с She appears, используй perfect infinitive.",
@@ -9759,7 +9759,7 @@ window.daliaGrammarLessons=[
           "She appears to have forgotten the appointment."
         ],
         "wrong": [],
-        "why": "To have forgotten обозначает событие раньше момента, в который делается вывод.",
+        "why": "To have forgotten обозначает забывание до момента, в который делается вывод. Это не обычный инфинитив to forget.",
         "type": "rewrite"
       },
       {
@@ -9771,7 +9771,7 @@ window.daliaGrammarLessons=[
           "brief",
           "briefing"
         ],
-        "why": "Having been + V3."
+        "why": "Having been + V3 выражает более раннее действие над подлежащим: его проинструктировали."
       },
       {
         "type": "translate",
@@ -9781,7 +9781,7 @@ window.daliaGrammarLessons=[
           "He seems to have already left."
         ],
         "wrong": [],
-        "why": "Perfect infinitive — более раннее действие."
+        "why": "To have left показывает, что предполагаемый уход предшествует моменту вывода."
       },
       {
         "type": "correct",
@@ -9790,7 +9790,7 @@ window.daliaGrammarLessons=[
           "She seems to have gone home."
         ],
         "wrong": [],
-        "why": "После have нужна V3 gone."
+        "why": "После to have нужна третья форма gone, а не went, потому что используется perfect infinitive."
       },
       {
         "type": "order",
@@ -9807,7 +9807,7 @@ window.daliaGrammarLessons=[
           "been",
           "informed"
         ],
-        "why": "Perfect passive infinitive."
+        "why": "To have been informed — пассивный perfect infinitive: ему сообщили раньше момента утверждения."
       },
       {
         "type": "rewrite",
@@ -9816,7 +9816,7 @@ window.daliaGrammarLessons=[
           "Having finished the report, she left."
         ],
         "wrong": [],
-        "why": "Having finished — более раннее действие."
+        "why": "Having finished подчёркивает, что отчёт был завершён до её ухода; оба действия выполняет she."
       },
       {
         "type": "translate",
@@ -9826,7 +9826,7 @@ window.daliaGrammarLessons=[
           "Having finished the work he went home."
         ],
         "wrong": [],
-        "why": "Оборот относится к he."
+        "why": "Having finished относится к he: он сначала закончил работу, затем ушёл."
       }
     ]
   },
@@ -9836,7 +9836,7 @@ window.daliaGrammarLessons=[
     "category": "Прилагательные",
     "title": "Correlative and advanced comparison",
     "subtitle": "Чем больше, тем лучше и другие сравнения",
-    "rule": "The more you practise, the easier it becomes — чем больше практикуешься, тем легче становится. Два сравнительных оборота выражают связь изменений. No sooner... than описывает событие, сразу после которого произошло другое. No more than и not more than могут обозначать верхний предел; первое также часто подчёркивает, что количество невелико.",
+    "rule": "The more you practise, the easier it becomes — чем больше практикуешься, тем легче становится. Два сравнительных оборота выражают связь изменений. No sooner... than описывает событие, сразу после которого произошло другое. Not more than five означает «не более пяти»; no more than five также может обозначать предел, но часто подчёркивает малое количество — «всего пять». В формальной конструкции No sooner had ... than ... вспомогательный had ставится перед подлежащим из-за вынесенного No sooner. Не заменяй than на when в этой модели.",
     "note": "Не убирай the перед обеими сравнительными частями в конструкции the more..., the better. Это не обычный артикль перед существительным. В зависимости от контекста сокращённая форма тоже возможна: The sooner, the better.",
     "table": [
       [
@@ -9847,7 +9847,7 @@ window.daliaGrammarLessons=[
       [
         "полная форма",
         "The harder you work, the better you get.",
-        "чем усерднее, тем лучше"
+        "чем усерднее работаешь, тем лучше у тебя получается"
       ],
       [
         "no sooner... than",
@@ -9882,7 +9882,7 @@ window.daliaGrammarLessons=[
           "A",
           "An"
         ],
-        "why": "Перед сравнительной частью нужен the."
+        "why": "В конструкции «чем ..., тем ...» перед каждой сравнительной частью нужен the, даже без существительного."
       },
       {
         "prompt": "The harder you work, the ___ you get. (good)",
@@ -9893,7 +9893,7 @@ window.daliaGrammarLessons=[
           "best",
           "good"
         ],
-        "why": "Сравнительная форма better."
+        "why": "Better — сравнительная форма good. Вторая часть показывает, как меняется результат."
       },
       {
         "prompt": "The ___ we leave, the better. (soon)",
@@ -9904,7 +9904,7 @@ window.daliaGrammarLessons=[
           "soon",
           "soonest"
         ],
-        "why": "Сравнительная форма sooner."
+        "why": "Sooner — сравнительная форма soon, используемая в первой части взаимосвязанного сравнения."
       },
       {
         "prompt": "The more you practise, the ___ it becomes. (easy)",
@@ -9915,7 +9915,7 @@ window.daliaGrammarLessons=[
           "easy",
           "easiest"
         ],
-        "why": "Связь двух сравнительных степеней."
+        "why": "Easier — сравнительная форма easy; вторая часть показывает результат увеличения практики."
       },
       {
         "prompt": "She arrived and immediately afterwards it started raining. → Начни с No sooner, сохрани последовательность событий.",
@@ -9924,7 +9924,7 @@ window.daliaGrammarLessons=[
           "No sooner had she arrived than it started to rain."
         ],
         "wrong": [],
-        "why": "После No sooner в начале нужна инверсия had she arrived; следующее событие вводится than.",
+        "why": "No sooner в начале вызывает инверсию had she arrived; следующее событие вводится than.",
         "type": "rewrite"
       },
       {
@@ -9935,7 +9935,7 @@ window.daliaGrammarLessons=[
           "The more the better."
         ],
         "wrong": [],
-        "why": "Две сравнительные части."
+        "why": "В обеих сокращённых сравнительных частях нужен the: чем больше, тем лучше."
       },
       {
         "type": "correct",
@@ -9944,7 +9944,7 @@ window.daliaGrammarLessons=[
           "The more you read, the better you write."
         ],
         "wrong": [],
-        "why": "Нужен the во второй части."
+        "why": "Перед better во второй части также нужен the; обе части образуют единую модель зависимости."
       },
       {
         "type": "order",
@@ -9959,7 +9959,7 @@ window.daliaGrammarLessons=[
           "the",
           "better"
         ],
-        "why": "Сокращённое сравнение."
+        "why": "The sooner, the better — сокращённая модель «чем скорее, тем лучше», где оба the обязательны."
       },
       {
         "type": "rewrite",
@@ -9968,7 +9968,7 @@ window.daliaGrammarLessons=[
           "The longer we wait, the harder it becomes."
         ],
         "wrong": [],
-        "why": "Коррелятивное сравнение."
+        "why": "The longer we wait описывает изменение условия, the harder it becomes — соответствующее изменение результата."
       },
       {
         "type": "translate",
@@ -9978,7 +9978,7 @@ window.daliaGrammarLessons=[
           "The sooner we leave the better."
         ],
         "wrong": [],
-        "why": "The + сравнительная форма в обеих частях."
+        "why": "The sooner и the better образуют две связанные сравнительные части: чем раньше уйдём, тем лучше."
       }
     ]
   }
