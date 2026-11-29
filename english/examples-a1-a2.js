@@ -948,7 +948,7 @@ window.daliaEnglishExamples={
       "en": "Please write your name here.",
       "ru": "Пожалуйста, напиши здесь своё имя.",
       "accepted": [
-        "Please put your name here."
+        "Write your name here, please."
       ]
     },
     {
@@ -978,7 +978,7 @@ window.daliaEnglishExamples={
       "en": "Please listen to me.",
       "ru": "Пожалуйста, послушай меня.",
       "accepted": [
-        "Please hear me out."
+        "Listen to me, please."
       ]
     },
     {
@@ -1178,7 +1178,7 @@ window.daliaEnglishExamples={
       "en": "I am hungry after school.",
       "ru": "Я голоден после школы.",
       "accepted": [
-        "I'm hungry after school."
+        "After school, I am hungry."
       ]
     },
     {
@@ -1267,10 +1267,10 @@ window.daliaEnglishExamples={
   ],
   "agree": [
     {
-      "en": "I agree with you.",
-      "ru": "Я согласен с тобой.",
+      "en": "I agree with your plan.",
+      "ru": "Я согласен с твоим планом.",
       "accepted": [
-        "I am in agreement with you."
+        "I am in agreement with your plan."
       ]
     },
     {
@@ -1359,10 +1359,10 @@ window.daliaEnglishExamples={
   ],
   "busy": [
     {
-      "en": "I am busy this afternoon.",
-      "ru": "Я занят сегодня после обеда.",
+      "en": "I am busy until six.",
+      "ru": "Я занят до шести.",
       "accepted": [
-        "I'm busy this afternoon."
+        "I'm busy until six o'clock."
       ]
     },
     {
@@ -1431,7 +1431,7 @@ window.daliaEnglishExamples={
       "en": "Our bags are similar.",
       "ru": "Наши сумки похожи.",
       "accepted": [
-        "Our bags are much alike."
+        "Our bags are alike."
       ]
     },
     {
