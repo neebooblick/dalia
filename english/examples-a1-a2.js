@@ -1563,5 +1563,1638 @@ window.daliaEnglishExamples={
         "We need to discover the answer."
       ]
     }
+  ],
+  "table": [
+    {
+      "en": "We eat at the table.",
+      "ru": "Мы едим за столом.",
+      "accepted": [
+        "We have our meals at the table."
+      ]
+    },
+    {
+      "en": "We need a bigger table.",
+      "ru": "Нам нужен стол побольше.",
+      "accepted": [
+        "We need a larger table."
+      ]
+    },
+    {
+      "en": "There is a book under the table.",
+      "ru": "Под столом лежит книга.",
+      "accepted": [
+        "A book is under the table."
+      ]
+    }
+  ],
+  "chair": [
+    {
+      "en": "This chair is very old.",
+      "ru": "Этот стул очень старый.",
+      "accepted": [
+        "This is a very old chair."
+      ]
+    },
+    {
+      "en": "Put the chair by the window.",
+      "ru": "Поставь стул у окна.",
+      "accepted": [
+        "Put the chair next to the window."
+      ]
+    },
+    {
+      "en": "Is that chair free?",
+      "ru": "Тот стул свободен?",
+      "accepted": [
+        "Is that chair available?"
+      ]
+    }
+  ],
+  "door": [
+    {
+      "en": "Please knock on the door.",
+      "ru": "Пожалуйста, постучи в дверь.",
+      "accepted": [
+        "Knock on the door, please."
+      ]
+    },
+    {
+      "en": "There is a cat by the door.",
+      "ru": "У двери сидит кошка.",
+      "accepted": [
+        "A cat is by the door."
+      ]
+    },
+    {
+      "en": "The door is very heavy.",
+      "ru": "Дверь очень тяжёлая.",
+      "accepted": [
+        "It is a very heavy door."
+      ]
+    }
+  ],
+  "window": [
+    {
+      "en": "Please shut the window.",
+      "ru": "Пожалуйста, закрой окно.",
+      "accepted": [
+        "Please close the window."
+      ]
+    },
+    {
+      "en": "I can see the park from my window.",
+      "ru": "Из своего окна я вижу парк.",
+      "accepted": [
+        "From my window, I can see the park."
+      ]
+    },
+    {
+      "en": "The window is dirty.",
+      "ru": "Окно грязное.",
+      "accepted": [
+        "It is a dirty window."
+      ]
+    }
+  ],
+  "room": [
+    {
+      "en": "There is a desk in my room.",
+      "ru": "В моей комнате есть письменный стол.",
+      "accepted": [
+        "My room has a desk."
+      ]
+    },
+    {
+      "en": "We need a room for two people.",
+      "ru": "Нам нужна комната на двоих.",
+      "accepted": [
+        "We need a room for two."
+      ]
+    },
+    {
+      "en": "This room is too cold.",
+      "ru": "В этой комнате слишком холодно.",
+      "accepted": [
+        "It is too cold in this room."
+      ]
+    }
+  ],
+  "house": [
+    {
+      "en": "Our house is near the school.",
+      "ru": "Наш дом рядом со школой.",
+      "accepted": [
+        "Our house is close to the school."
+      ]
+    },
+    {
+      "en": "The house has three bedrooms.",
+      "ru": "В доме три спальни.",
+      "accepted": [
+        "There are three bedrooms in the house."
+      ]
+    },
+    {
+      "en": "I can see your house from here.",
+      "ru": "Отсюда я вижу твой дом.",
+      "accepted": [
+        "From here, I can see your house."
+      ]
+    }
+  ],
+  "car": [
+    {
+      "en": "We go to the beach by car.",
+      "ru": "Мы ездим на пляж на машине.",
+      "accepted": [
+        "We drive to the beach."
+      ]
+    },
+    {
+      "en": "His car is very small.",
+      "ru": "У него очень маленькая машина.",
+      "accepted": [
+        "He has a very small car."
+      ]
+    },
+    {
+      "en": "Please wait for me in the car.",
+      "ru": "Пожалуйста, подожди меня в машине.",
+      "accepted": [
+        "Wait for me in the car, please."
+      ]
+    }
+  ],
+  "bus": [
+    {
+      "en": "I take the bus to work.",
+      "ru": "Я езжу на работу на автобусе.",
+      "accepted": [
+        "I go to work by bus."
+      ]
+    },
+    {
+      "en": "This bus goes to the station.",
+      "ru": "Этот автобус идёт до станции.",
+      "accepted": [
+        "This bus takes you to the station."
+      ]
+    },
+    {
+      "en": "There is a bus at eight.",
+      "ru": "В восемь есть автобус.",
+      "accepted": [
+        "There is a bus at eight o'clock."
+      ]
+    }
+  ],
+  "train": [
+    {
+      "en": "Our train leaves at nine.",
+      "ru": "Наш поезд отправляется в девять.",
+      "accepted": [
+        "Our train leaves at nine o'clock."
+      ]
+    },
+    {
+      "en": "I go to work by train.",
+      "ru": "Я езжу на работу на поезде.",
+      "accepted": [
+        "I take the train to work."
+      ]
+    },
+    {
+      "en": "We are waiting for the train.",
+      "ru": "Мы ждём поезд.",
+      "accepted": [
+        "We're waiting for the train."
+      ]
+    }
+  ],
+  "city": [
+    {
+      "en": "This city has many parks.",
+      "ru": "В этом городе много парков.",
+      "accepted": [
+        "There are many parks in this city."
+      ]
+    },
+    {
+      "en": "We live in a big city.",
+      "ru": "Мы живём в большом городе.",
+      "accepted": [
+        "We live in a large city."
+      ]
+    },
+    {
+      "en": "The city is quiet at night.",
+      "ru": "Ночью в городе тихо.",
+      "accepted": [
+        "At night, it is quiet in the city."
+      ]
+    }
+  ],
+  "street": [
+    {
+      "en": "Our street is very quiet.",
+      "ru": "На нашей улице очень тихо.",
+      "accepted": [
+        "We live on a very quiet street."
+      ]
+    },
+    {
+      "en": "Do not play in the street.",
+      "ru": "Не играй на улице (на дороге).",
+      "accepted": [
+        "Don't play in the street."
+      ]
+    },
+    {
+      "en": "There is a shop across the street.",
+      "ru": "Через дорогу есть магазин.",
+      "accepted": [
+        "There is a store across the street."
+      ]
+    }
+  ],
+  "shop": [
+    {
+      "en": "The shop opens at ten.",
+      "ru": "Магазин открывается в десять.",
+      "accepted": [
+        "The store opens at ten o'clock."
+      ]
+    },
+    {
+      "en": "I work in a small shop.",
+      "ru": "Я работаю в маленьком магазине.",
+      "accepted": [
+        "I work in a little shop."
+      ]
+    },
+    {
+      "en": "There is a shop near our hotel.",
+      "ru": "Рядом с нашим отелем есть магазин.",
+      "accepted": [
+        "There is a store near our hotel."
+      ]
+    }
+  ],
+  "phone": [
+    {
+      "en": "My phone is in my bag.",
+      "ru": "Мой телефон в сумке.",
+      "accepted": [
+        "I have my phone in my bag."
+      ]
+    },
+    {
+      "en": "Can I use your phone?",
+      "ru": "Можно воспользоваться твоим телефоном?",
+      "accepted": [
+        "May I use your phone?"
+      ]
+    },
+    {
+      "en": "I need a new phone.",
+      "ru": "Мне нужен новый телефон.",
+      "accepted": [
+        "I need a new telephone."
+      ]
+    }
+  ],
+  "computer": [
+    {
+      "en": "My computer is on the desk.",
+      "ru": "Мой компьютер на письменном столе.",
+      "accepted": [
+        "The computer on the desk is mine."
+      ]
+    },
+    {
+      "en": "She works on a computer all day.",
+      "ru": "Она весь день работает за компьютером.",
+      "accepted": [
+        "All day, she works on a computer."
+      ]
+    },
+    {
+      "en": "This computer is very slow.",
+      "ru": "Этот компьютер очень медленный.",
+      "accepted": [
+        "This is a very slow computer."
+      ]
+    }
+  ],
+  "mother": [
+    {
+      "en": "My mother likes flowers.",
+      "ru": "Моя мама любит цветы.",
+      "accepted": [
+        "My mum likes flowers."
+      ]
+    },
+    {
+      "en": "Her mother works in a school.",
+      "ru": "Её мама работает в школе.",
+      "accepted": [
+        "Her mom works in a school."
+      ]
+    },
+    {
+      "en": "I call my mother every evening.",
+      "ru": "Я звоню маме каждый вечер.",
+      "accepted": [
+        "Every evening, I call my mother."
+      ]
+    }
+  ],
+  "father": [
+    {
+      "en": "My father makes breakfast on Sundays.",
+      "ru": "По воскресеньям мой папа готовит завтрак.",
+      "accepted": [
+        "On Sundays, my father makes breakfast."
+      ]
+    },
+    {
+      "en": "Her father is a teacher.",
+      "ru": "Её отец — учитель.",
+      "accepted": [
+        "Her dad is a teacher."
+      ]
+    },
+    {
+      "en": "I live with my father.",
+      "ru": "Я живу с отцом.",
+      "accepted": [
+        "I live with my dad."
+      ]
+    }
+  ],
+  "sister": [
+    {
+      "en": "My sister is older than me.",
+      "ru": "Моя сестра старше меня.",
+      "accepted": [
+        "My sister is older than I am."
+      ]
+    },
+    {
+      "en": "I share a room with my sister.",
+      "ru": "Я живу в одной комнате с сестрой.",
+      "accepted": [
+        "My sister and I share a room."
+      ]
+    },
+    {
+      "en": "His sister lives in London.",
+      "ru": "Его сестра живёт в Лондоне.",
+      "accepted": [
+        "In London, his sister lives."
+      ]
+    }
+  ],
+  "brother": [
+    {
+      "en": "My brother likes football.",
+      "ru": "Мой брат любит футбол.",
+      "accepted": [
+        "My brother enjoys football."
+      ]
+    },
+    {
+      "en": "Her brother works at a café.",
+      "ru": "Её брат работает в кафе.",
+      "accepted": [
+        "Her brother works in a café."
+      ]
+    },
+    {
+      "en": "I play games with my brother.",
+      "ru": "Я играю в игры с братом.",
+      "accepted": [
+        "My brother and I play games together."
+      ]
+    }
+  ],
+  "child": [
+    {
+      "en": "The child wants some water.",
+      "ru": "Ребёнок хочет воды.",
+      "accepted": [
+        "The child would like some water."
+      ]
+    },
+    {
+      "en": "A child is playing in the park.",
+      "ru": "Ребёнок играет в парке.",
+      "accepted": [
+        "There is a child playing in the park."
+      ]
+    },
+    {
+      "en": "Each child has a book.",
+      "ru": "У каждого ребёнка есть книга.",
+      "accepted": [
+        "Every child has a book."
+      ]
+    }
+  ],
+  "dog": [
+    {
+      "en": "Our dog sleeps by the door.",
+      "ru": "Наша собака спит у двери.",
+      "accepted": [
+        "Our dog sleeps next to the door."
+      ]
+    },
+    {
+      "en": "He takes his dog to the park.",
+      "ru": "Он водит собаку в парк.",
+      "accepted": [
+        "He brings his dog to the park."
+      ]
+    },
+    {
+      "en": "Is that your dog?",
+      "ru": "Это твоя собака?",
+      "accepted": [
+        "Does that dog belong to you?"
+      ]
+    }
+  ],
+  "cat": [
+    {
+      "en": "The cat is under the bed.",
+      "ru": "Кошка под кроватью.",
+      "accepted": [
+        "The cat is underneath the bed."
+      ]
+    },
+    {
+      "en": "My cat likes to sleep in the sun.",
+      "ru": "Моя кошка любит спать на солнце.",
+      "accepted": [
+        "My cat enjoys sleeping in the sun."
+      ]
+    },
+    {
+      "en": "There is a cat in the garden.",
+      "ru": "В саду кошка.",
+      "accepted": [
+        "A cat is in the garden."
+      ]
+    }
+  ],
+  "apple": [
+    {
+      "en": "I cut an apple in half.",
+      "ru": "Я разрезаю яблоко пополам.",
+      "accepted": [
+        "I cut an apple into two halves."
+      ]
+    },
+    {
+      "en": "This apple is very sweet.",
+      "ru": "Это яблоко очень сладкое.",
+      "accepted": [
+        "It is a very sweet apple."
+      ]
+    },
+    {
+      "en": "Would you like an apple?",
+      "ru": "Хочешь яблоко?",
+      "accepted": [
+        "Do you want an apple?"
+      ]
+    }
+  ],
+  "bread": [
+    {
+      "en": "We buy bread every morning.",
+      "ru": "Мы покупаем хлеб каждое утро.",
+      "accepted": [
+        "Every morning, we buy bread."
+      ]
+    },
+    {
+      "en": "There is no bread left.",
+      "ru": "Хлеба не осталось.",
+      "accepted": [
+        "We have no bread left."
+      ]
+    },
+    {
+      "en": "I eat bread with cheese.",
+      "ru": "Я ем хлеб с сыром.",
+      "accepted": [
+        "I have bread with cheese."
+      ]
+    }
+  ],
+  "milk": [
+    {
+      "en": "There is milk in the fridge.",
+      "ru": "В холодильнике есть молоко.",
+      "accepted": [
+        "There is milk in the refrigerator."
+      ]
+    },
+    {
+      "en": "I put milk in my coffee.",
+      "ru": "Я добавляю молоко в кофе.",
+      "accepted": [
+        "I add milk to my coffee."
+      ]
+    },
+    {
+      "en": "Do you need some milk?",
+      "ru": "Тебе нужно немного молока?",
+      "accepted": [
+        "Do you need any milk?"
+      ]
+    }
+  ],
+  "coffee": [
+    {
+      "en": "I have coffee after lunch.",
+      "ru": "Я пью кофе после обеда.",
+      "accepted": [
+        "I drink coffee after lunch."
+      ]
+    },
+    {
+      "en": "This coffee is cold.",
+      "ru": "Этот кофе холодный.",
+      "accepted": [
+        "The coffee is cold."
+      ]
+    },
+    {
+      "en": "Can I have a cup of coffee?",
+      "ru": "Можно мне чашку кофе?",
+      "accepted": [
+        "May I have a cup of coffee?"
+      ]
+    }
+  ],
+  "tea": [
+    {
+      "en": "She drinks tea with lemon.",
+      "ru": "Она пьёт чай с лимоном.",
+      "accepted": [
+        "She has tea with lemon."
+      ]
+    },
+    {
+      "en": "We drink tea after dinner.",
+      "ru": "Мы пьём чай после ужина.",
+      "accepted": [
+        "After dinner, we drink tea."
+      ]
+    },
+    {
+      "en": "We buy tea at the market.",
+      "ru": "Мы покупаем чай на рынке.",
+      "accepted": [
+        "At the market, we buy tea."
+      ]
+    }
+  ],
+  "rice": [
+    {
+      "en": "There is rice in the cupboard.",
+      "ru": "В шкафу есть рис.",
+      "accepted": [
+        "There is some rice in the cupboard."
+      ]
+    },
+    {
+      "en": "She cooks rice every day.",
+      "ru": "Она готовит рис каждый день.",
+      "accepted": [
+        "Every day, she cooks rice."
+      ]
+    },
+    {
+      "en": "I like rice with vegetables.",
+      "ru": "Мне нравится рис с овощами.",
+      "accepted": [
+        "I enjoy rice with vegetables."
+      ]
+    }
+  ],
+  "egg": [
+    {
+      "en": "Crack an egg into the bowl.",
+      "ru": "Разбей яйцо в миску.",
+      "accepted": [
+        "Break an egg into the bowl."
+      ]
+    },
+    {
+      "en": "This egg is still warm.",
+      "ru": "Это яйцо всё ещё тёплое.",
+      "accepted": [
+        "The egg is still warm."
+      ]
+    },
+    {
+      "en": "I eat an egg for breakfast.",
+      "ru": "Я ем яйцо на завтрак.",
+      "accepted": [
+        "For breakfast, I eat an egg."
+      ]
+    }
+  ],
+  "day": [
+    {
+      "en": "I work every day.",
+      "ru": "Я работаю каждый день.",
+      "accepted": [
+        "Every day, I work."
+      ]
+    },
+    {
+      "en": "It was a sunny day.",
+      "ru": "Это был солнечный день.",
+      "accepted": [
+        "The day was sunny."
+      ]
+    },
+    {
+      "en": "We spent the whole day at home.",
+      "ru": "Мы провели весь день дома.",
+      "accepted": [
+        "We spent all day at home."
+      ]
+    }
+  ],
+  "night": [
+    {
+      "en": "I sleep well at night.",
+      "ru": "Я хорошо сплю ночью.",
+      "accepted": [
+        "At night, I sleep well."
+      ]
+    },
+    {
+      "en": "It was a quiet night.",
+      "ru": "Это была тихая ночь.",
+      "accepted": [
+        "The night was quiet."
+      ]
+    },
+    {
+      "en": "She works at night.",
+      "ru": "Она работает ночью.",
+      "accepted": [
+        "At night, she works."
+      ]
+    }
+  ],
+  "week": [
+    {
+      "en": "I have a test this week.",
+      "ru": "На этой неделе у меня контрольная.",
+      "accepted": [
+        "This week, I have a test."
+      ]
+    },
+    {
+      "en": "We go there once a week.",
+      "ru": "Мы ходим туда раз в неделю.",
+      "accepted": [
+        "We go there one time a week."
+      ]
+    },
+    {
+      "en": "The holiday lasts a week.",
+      "ru": "Отпуск длится неделю.",
+      "accepted": [
+        "The holiday is one week long."
+      ]
+    }
+  ],
+  "year": [
+    {
+      "en": "She visits us every year.",
+      "ru": "Она навещает нас каждый год.",
+      "accepted": [
+        "Every year, she visits us."
+      ]
+    },
+    {
+      "en": "He is a year older than me.",
+      "ru": "Он на год старше меня.",
+      "accepted": [
+        "He is one year older than me."
+      ]
+    },
+    {
+      "en": "We moved here last year.",
+      "ru": "Мы переехали сюда в прошлом году.",
+      "accepted": [
+        "Last year, we moved here."
+      ]
+    }
+  ],
+  "time": [
+    {
+      "en": "I have no time today.",
+      "ru": "У меня сегодня нет времени.",
+      "accepted": [
+        "Today, I have no time."
+      ]
+    },
+    {
+      "en": "It is time to go home.",
+      "ru": "Пора идти домой.",
+      "accepted": [
+        "It's time to go home."
+      ]
+    },
+    {
+      "en": "We had a good time at the party.",
+      "ru": "Мы хорошо провели время на вечеринке.",
+      "accepted": [
+        "We enjoyed ourselves at the party."
+      ]
+    }
+  ],
+  "good": [
+    {
+      "en": "She is good at maths.",
+      "ru": "Она хорошо разбирается в математике.",
+      "accepted": [
+        "She's good at math."
+      ]
+    },
+    {
+      "en": "The soup tastes good.",
+      "ru": "Суп вкусный.",
+      "accepted": [
+        "The soup tastes nice."
+      ]
+    },
+    {
+      "en": "You did a good job.",
+      "ru": "Ты хорошо справился.",
+      "accepted": [
+        "You did well."
+      ]
+    }
+  ],
+  "bad": [
+    {
+      "en": "I had a bad dream.",
+      "ru": "Мне приснился плохой сон.",
+      "accepted": [
+        "I had an unpleasant dream."
+      ]
+    },
+    {
+      "en": "This milk smells bad.",
+      "ru": "Это молоко плохо пахнет.",
+      "accepted": [
+        "The milk has a bad smell."
+      ]
+    },
+    {
+      "en": "He is in a bad mood.",
+      "ru": "Он в плохом настроении.",
+      "accepted": [
+        "He's in a bad mood."
+      ]
+    }
+  ],
+  "new": [
+    {
+      "en": "We have a new teacher.",
+      "ru": "У нас новый учитель.",
+      "accepted": [
+        "Our teacher is new."
+      ]
+    },
+    {
+      "en": "This phone is new.",
+      "ru": "Этот телефон новый.",
+      "accepted": [
+        "It is a new phone."
+      ]
+    },
+    {
+      "en": "She wants a new bike.",
+      "ru": "Она хочет новый велосипед.",
+      "accepted": [
+        "She would like a new bike."
+      ]
+    }
+  ],
+  "old": [
+    {
+      "en": "My grandfather is very old.",
+      "ru": "Мой дедушка очень старый.",
+      "accepted": [
+        "My grandpa is very old."
+      ]
+    },
+    {
+      "en": "How old are you?",
+      "ru": "Сколько тебе лет?",
+      "accepted": [
+        "What is your age?"
+      ]
+    },
+    {
+      "en": "I found an old photo.",
+      "ru": "Я нашёл старую фотографию.",
+      "accepted": [
+        "I found an old photograph."
+      ]
+    }
+  ],
+  "easy": [
+    {
+      "en": "This book is easy to read.",
+      "ru": "Эту книгу легко читать.",
+      "accepted": [
+        "It is easy to read this book."
+      ]
+    },
+    {
+      "en": "The first question was easy.",
+      "ru": "Первый вопрос был лёгким.",
+      "accepted": [
+        "The first question was simple."
+      ]
+    },
+    {
+      "en": "It is easy to make this soup.",
+      "ru": "Этот суп легко приготовить.",
+      "accepted": [
+        "This soup is easy to make."
+      ]
+    }
+  ],
+  "hard": [
+    {
+      "en": "This bread is hard.",
+      "ru": "Этот хлеб твёрдый.",
+      "accepted": [
+        "The bread is hard."
+      ]
+    },
+    {
+      "en": "She works hard at school.",
+      "ru": "Она усердно учится в школе.",
+      "accepted": [
+        "She studies hard at school."
+      ]
+    },
+    {
+      "en": "It is hard to get up early.",
+      "ru": "Трудно вставать рано.",
+      "accepted": [
+        "Getting up early is hard."
+      ]
+    }
+  ],
+  "fast": [
+    {
+      "en": "He runs very fast.",
+      "ru": "Он бегает очень быстро.",
+      "accepted": [
+        "He runs very quickly."
+      ]
+    },
+    {
+      "en": "This is a fast train.",
+      "ru": "Это скорый поезд.",
+      "accepted": [
+        "This train is fast."
+      ]
+    },
+    {
+      "en": "Do not drive so fast.",
+      "ru": "Не езди так быстро.",
+      "accepted": [
+        "Don't drive so fast."
+      ]
+    }
+  ],
+  "slow": [
+    {
+      "en": "My computer is slow.",
+      "ru": "Мой компьютер медленный.",
+      "accepted": [
+        "My computer works slowly."
+      ]
+    },
+    {
+      "en": "The music is slow and quiet.",
+      "ru": "Музыка медленная и тихая.",
+      "accepted": [
+        "The music is quiet and slow."
+      ]
+    },
+    {
+      "en": "The car is very slow.",
+      "ru": "Машина очень медленная.",
+      "accepted": [
+        "It is a very slow car."
+      ]
+    }
+  ],
+  "clean": [
+    {
+      "en": "Please clean your room.",
+      "ru": "Пожалуйста, убери свою комнату.",
+      "accepted": [
+        "Clean your room, please."
+      ]
+    },
+    {
+      "en": "I need a clean shirt.",
+      "ru": "Мне нужна чистая рубашка.",
+      "accepted": [
+        "I need a shirt that is clean."
+      ]
+    },
+    {
+      "en": "The kitchen is clean now.",
+      "ru": "Кухня теперь чистая.",
+      "accepted": [
+        "Now the kitchen is clean."
+      ]
+    }
+  ],
+  "dirty": [
+    {
+      "en": "Your hands are dirty.",
+      "ru": "У тебя грязные руки.",
+      "accepted": [
+        "You have dirty hands."
+      ]
+    },
+    {
+      "en": "There is a dirty plate on the table.",
+      "ru": "На столе грязная тарелка.",
+      "accepted": [
+        "A dirty plate is on the table."
+      ]
+    },
+    {
+      "en": "My bag is dirty.",
+      "ru": "Моя сумка грязная.",
+      "accepted": [
+        "My bag isn't clean."
+      ]
+    }
+  ],
+  "come": [
+    {
+      "en": "Can you come to my party?",
+      "ru": "Ты можешь прийти на мою вечеринку?",
+      "accepted": [
+        "Are you able to come to my party?"
+      ]
+    },
+    {
+      "en": "Please come home before dark.",
+      "ru": "Пожалуйста, приходи домой до темноты.",
+      "accepted": [
+        "Come home before dark, please."
+      ]
+    },
+    {
+      "en": "They come here every Sunday.",
+      "ru": "Они приходят сюда каждое воскресенье.",
+      "accepted": [
+        "Every Sunday, they come here."
+      ]
+    }
+  ],
+  "go": [
+    {
+      "en": "We go to the park after lunch.",
+      "ru": "Мы ходим в парк после обеда.",
+      "accepted": [
+        "After lunch, we go to the park."
+      ]
+    },
+    {
+      "en": "I need to go home now.",
+      "ru": "Мне нужно идти домой сейчас.",
+      "accepted": [
+        "I have to go home now."
+      ]
+    },
+    {
+      "en": "Can we go by bus?",
+      "ru": "Мы можем поехать на автобусе?",
+      "accepted": [
+        "Can we take the bus?"
+      ]
+    }
+  ],
+  "see": [
+    {
+      "en": "I can see the moon tonight.",
+      "ru": "Сегодня вечером я вижу луну.",
+      "accepted": [
+        "Tonight, I can see the moon."
+      ]
+    },
+    {
+      "en": "We often see our neighbours.",
+      "ru": "Мы часто видим наших соседей.",
+      "accepted": [
+        "We see our neighbours often."
+      ]
+    },
+    {
+      "en": "I want to see that film.",
+      "ru": "Я хочу посмотреть тот фильм.",
+      "accepted": [
+        "I want to watch that film."
+      ]
+    }
+  ],
+  "help": [
+    {
+      "en": "I need help with this question.",
+      "ru": "Мне нужна помощь с этим вопросом.",
+      "accepted": [
+        "I need some help with this question."
+      ]
+    },
+    {
+      "en": "Please help your sister.",
+      "ru": "Пожалуйста, помоги сестре.",
+      "accepted": [
+        "Help your sister, please."
+      ]
+    },
+    {
+      "en": "We help our parents at home.",
+      "ru": "Мы помогаем родителям дома.",
+      "accepted": [
+        "At home, we help our parents."
+      ]
+    }
+  ],
+  "play": [
+    {
+      "en": "The children play in the garden.",
+      "ru": "Дети играют в саду.",
+      "accepted": [
+        "In the garden, the children play."
+      ]
+    },
+    {
+      "en": "Can you play the piano?",
+      "ru": "Ты умеешь играть на пианино?",
+      "accepted": [
+        "Are you able to play the piano?"
+      ]
+    },
+    {
+      "en": "I want to see a play tonight.",
+      "ru": "Я хочу посмотреть пьесу сегодня вечером.",
+      "accepted": [
+        "Tonight, I want to see a play."
+      ]
+    }
+  ],
+  "live": [
+    {
+      "en": "They live near the sea.",
+      "ru": "Они живут у моря.",
+      "accepted": [
+        "They live close to the sea."
+      ]
+    },
+    {
+      "en": "Where does your sister live?",
+      "ru": "Где живёт твоя сестра?",
+      "accepted": [
+        "Where is your sister's home?"
+      ]
+    },
+    {
+      "en": "I live with my parents.",
+      "ru": "Я живу с родителями.",
+      "accepted": [
+        "I live with my mother and father."
+      ]
+    }
+  ],
+  "ask": [
+    {
+      "en": "Can I ask a question?",
+      "ru": "Можно задать вопрос?",
+      "accepted": [
+        "May I ask a question?"
+      ]
+    },
+    {
+      "en": "Please ask him for help.",
+      "ru": "Пожалуйста, попроси его о помощи.",
+      "accepted": [
+        "Ask him for help, please."
+      ]
+    },
+    {
+      "en": "I want to ask you something.",
+      "ru": "Я хочу кое-что у тебя спросить.",
+      "accepted": [
+        "I'd like to ask you something."
+      ]
+    }
+  ],
+  "use": [
+    {
+      "en": "I use this cup every day.",
+      "ru": "Я пользуюсь этой чашкой каждый день.",
+      "accepted": [
+        "Every day, I use this cup."
+      ]
+    },
+    {
+      "en": "Can I use your pen?",
+      "ru": "Можно воспользоваться твоей ручкой?",
+      "accepted": [
+        "May I use your pen?"
+      ]
+    },
+    {
+      "en": "Please use the other door.",
+      "ru": "Пожалуйста, воспользуйся другой дверью.",
+      "accepted": [
+        "Use the other door, please."
+      ]
+    }
+  ],
+  "understand": [
+    {
+      "en": "I understand the question.",
+      "ru": "Я понимаю вопрос.",
+      "accepted": [
+        "I know what the question means."
+      ]
+    },
+    {
+      "en": "Do you understand this word?",
+      "ru": "Ты понимаешь это слово?",
+      "accepted": [
+        "Do you know what this word means?"
+      ]
+    },
+    {
+      "en": "She does not understand English.",
+      "ru": "Она не понимает английский.",
+      "accepted": [
+        "She doesn't understand English."
+      ]
+    }
+  ],
+  "red": [
+    {
+      "en": "The red bus stops here.",
+      "ru": "Красный автобус останавливается здесь.",
+      "accepted": [
+        "The red bus stops at this place."
+      ]
+    },
+    {
+      "en": "I want a red apple.",
+      "ru": "Я хочу красное яблоко.",
+      "accepted": [
+        "I'd like a red apple."
+      ]
+    },
+    {
+      "en": "Her coat is red.",
+      "ru": "Её пальто красное.",
+      "accepted": [
+        "She has a red coat."
+      ]
+    }
+  ],
+  "blue": [
+    {
+      "en": "He has blue eyes.",
+      "ru": "У него голубые глаза.",
+      "accepted": [
+        "His eyes are blue."
+      ]
+    },
+    {
+      "en": "I need a blue pen.",
+      "ru": "Мне нужна синяя ручка.",
+      "accepted": [
+        "I need a pen with blue ink."
+      ]
+    },
+    {
+      "en": "The blue bag is mine.",
+      "ru": "Синяя сумка моя.",
+      "accepted": [
+        "The blue bag belongs to me."
+      ]
+    }
+  ],
+  "green": [
+    {
+      "en": "The trees are green in summer.",
+      "ru": "Летом деревья зелёные.",
+      "accepted": [
+        "In summer, the trees are green."
+      ]
+    },
+    {
+      "en": "She is wearing a green dress.",
+      "ru": "Она носит зелёное платье.",
+      "accepted": [
+        "She has a green dress on."
+      ]
+    },
+    {
+      "en": "I want the green one.",
+      "ru": "Я хочу зелёный.",
+      "accepted": [
+        "I'd like the green one."
+      ]
+    }
+  ],
+  "white": [
+    {
+      "en": "All the walls are white.",
+      "ru": "Стены белые.",
+      "accepted": [
+        "The walls are all white."
+      ]
+    },
+    {
+      "en": "I have a white cat.",
+      "ru": "У меня белая кошка.",
+      "accepted": [
+        "My cat is white."
+      ]
+    },
+    {
+      "en": "He needs a white shirt.",
+      "ru": "Ему нужна белая рубашка.",
+      "accepted": [
+        "He needs a shirt that is white."
+      ]
+    }
+  ],
+  "black": [
+    {
+      "en": "I have a black coat.",
+      "ru": "У меня чёрное пальто.",
+      "accepted": [
+        "My coat is black."
+      ]
+    },
+    {
+      "en": "The black bag is hers.",
+      "ru": "Чёрная сумка её.",
+      "accepted": [
+        "The black bag belongs to her."
+      ]
+    },
+    {
+      "en": "He drinks black coffee.",
+      "ru": "Он пьёт чёрный кофе.",
+      "accepted": [
+        "He has his coffee without milk."
+      ]
+    }
+  ],
+  "yellow": [
+    {
+      "en": "She has a yellow bike.",
+      "ru": "У неё жёлтый велосипед.",
+      "accepted": [
+        "Her bike is yellow."
+      ]
+    },
+    {
+      "en": "The yellow flower is beautiful.",
+      "ru": "Жёлтый цветок красивый.",
+      "accepted": [
+        "It is a beautiful yellow flower."
+      ]
+    },
+    {
+      "en": "I like your yellow shirt.",
+      "ru": "Мне нравится твоя жёлтая рубашка.",
+      "accepted": [
+        "I like that yellow shirt of yours."
+      ]
+    }
+  ],
+  "orange": [
+    {
+      "en": "I have an orange for lunch.",
+      "ru": "Я ем апельсин на обед.",
+      "accepted": [
+        "For lunch, I have an orange."
+      ]
+    },
+    {
+      "en": "She is wearing an orange coat.",
+      "ru": "Она носит оранжевое пальто.",
+      "accepted": [
+        "She has an orange coat on."
+      ]
+    },
+    {
+      "en": "The sky is orange this evening.",
+      "ru": "Сегодня вечером небо оранжевое.",
+      "accepted": [
+        "This evening, the sky is orange."
+      ]
+    }
+  ],
+  "banana": [
+    {
+      "en": "He eats a banana at breakfast.",
+      "ru": "Он ест банан за завтраком.",
+      "accepted": [
+        "At breakfast, he eats a banana."
+      ]
+    },
+    {
+      "en": "This banana is not ripe.",
+      "ru": "Этот банан неспелый.",
+      "accepted": [
+        "This banana isn't ripe."
+      ]
+    },
+    {
+      "en": "Put a banana in your bag.",
+      "ru": "Положи банан в сумку.",
+      "accepted": [
+        "Put a banana into your bag."
+      ]
+    }
+  ],
+  "potato": [
+    {
+      "en": "Cut the potato into small pieces.",
+      "ru": "Нарежь картофелину на маленькие кусочки.",
+      "accepted": [
+        "Cut the potato into little pieces."
+      ]
+    },
+    {
+      "en": "This potato is still hot.",
+      "ru": "Эта картофелина ещё горячая.",
+      "accepted": [
+        "The potato is still hot."
+      ]
+    },
+    {
+      "en": "I need a potato for the soup.",
+      "ru": "Мне нужна картофелина для супа.",
+      "accepted": [
+        "For the soup, I need a potato."
+      ]
+    }
+  ],
+  "tomato": [
+    {
+      "en": "I put a tomato in my salad.",
+      "ru": "Я кладу помидор в салат.",
+      "accepted": [
+        "I add a tomato to my salad."
+      ]
+    },
+    {
+      "en": "This tomato is very red.",
+      "ru": "Этот помидор очень красный.",
+      "accepted": [
+        "It is a very red tomato."
+      ]
+    },
+    {
+      "en": "Wash the tomato first.",
+      "ru": "Сначала помой помидор.",
+      "accepted": [
+        "First, wash the tomato."
+      ]
+    }
+  ],
+  "cheese": [
+    {
+      "en": "I want a sandwich with cheese.",
+      "ru": "Я хочу бутерброд с сыром.",
+      "accepted": [
+        "I'd like a cheese sandwich."
+      ]
+    },
+    {
+      "en": "There is cheese in the fridge.",
+      "ru": "В холодильнике есть сыр.",
+      "accepted": [
+        "There is some cheese in the refrigerator."
+      ]
+    },
+    {
+      "en": "She does not eat cheese.",
+      "ru": "Она не ест сыр.",
+      "accepted": [
+        "She doesn't eat cheese."
+      ]
+    }
+  ],
+  "chicken": [
+    {
+      "en": "I cook chicken for my family.",
+      "ru": "Я готовлю курицу для своей семьи.",
+      "accepted": [
+        "For my family, I cook chicken."
+      ]
+    },
+    {
+      "en": "There is a chicken in the garden.",
+      "ru": "В саду курица.",
+      "accepted": [
+        "A chicken is in the garden."
+      ]
+    },
+    {
+      "en": "He wants a chicken sandwich.",
+      "ru": "Он хочет сэндвич с курицей.",
+      "accepted": [
+        "He would like a chicken sandwich."
+      ]
+    }
+  ],
+  "fish": [
+    {
+      "en": "There is a fish in the water.",
+      "ru": "В воде рыба.",
+      "accepted": [
+        "A fish is in the water."
+      ]
+    },
+    {
+      "en": "She does not eat fish.",
+      "ru": "Она не ест рыбу.",
+      "accepted": [
+        "She doesn't eat fish."
+      ]
+    },
+    {
+      "en": "We cook fish with rice.",
+      "ru": "Мы готовим рыбу с рисом.",
+      "accepted": [
+        "We prepare fish with rice."
+      ]
+    }
+  ],
+  "meat": [
+    {
+      "en": "He eats meat every day.",
+      "ru": "Он ест мясо каждый день.",
+      "accepted": [
+        "Every day, he eats meat."
+      ]
+    },
+    {
+      "en": "This soup has no meat.",
+      "ru": "В этом супе нет мяса.",
+      "accepted": [
+        "There is no meat in this soup."
+      ]
+    },
+    {
+      "en": "I buy meat at the market.",
+      "ru": "Я покупаю мясо на рынке.",
+      "accepted": [
+        "At the market, I buy meat."
+      ]
+    }
+  ],
+  "salt": [
+    {
+      "en": "This soup needs more salt.",
+      "ru": "В этот суп нужно больше соли.",
+      "accepted": [
+        "More salt is needed in this soup."
+      ]
+    },
+    {
+      "en": "There is no salt on the table.",
+      "ru": "На столе нет соли.",
+      "accepted": [
+        "There isn't any salt on the table."
+      ]
+    },
+    {
+      "en": "I cook with very little salt.",
+      "ru": "Я готовлю с очень небольшим количеством соли.",
+      "accepted": [
+        "I use very little salt when I cook."
+      ]
+    }
+  ],
+  "sugar": [
+    {
+      "en": "I drink coffee without sugar.",
+      "ru": "Я пью кофе без сахара.",
+      "accepted": [
+        "I have my coffee without sugar."
+      ]
+    },
+    {
+      "en": "There is sugar in this cake.",
+      "ru": "В этом пироге есть сахар.",
+      "accepted": [
+        "This cake contains sugar."
+      ]
+    },
+    {
+      "en": "We need more sugar.",
+      "ru": "Нам нужно больше сахара.",
+      "accepted": [
+        "We need some more sugar."
+      ]
+    }
+  ],
+  "breakfast": [
+    {
+      "en": "I make breakfast for my children.",
+      "ru": "Я готовлю завтрак своим детям.",
+      "accepted": [
+        "I prepare breakfast for my children."
+      ]
+    },
+    {
+      "en": "What do you eat for breakfast?",
+      "ru": "Что ты ешь на завтрак?",
+      "accepted": [
+        "What do you have for breakfast?"
+      ]
+    },
+    {
+      "en": "I have breakfast at home.",
+      "ru": "Я завтракаю дома.",
+      "accepted": [
+        "I eat breakfast at home."
+      ]
+    }
+  ],
+  "lunch": [
+    {
+      "en": "I have lunch at school.",
+      "ru": "Я обедаю в школе.",
+      "accepted": [
+        "I eat lunch at school."
+      ]
+    },
+    {
+      "en": "We go home after lunch.",
+      "ru": "Мы идём домой после обеда.",
+      "accepted": [
+        "After lunch, we go home."
+      ]
+    },
+    {
+      "en": "She makes lunch for two people.",
+      "ru": "Она готовит обед на двоих.",
+      "accepted": [
+        "She prepares lunch for two."
+      ]
+    }
+  ],
+  "dinner": [
+    {
+      "en": "I cook dinner at six.",
+      "ru": "Я готовлю ужин в шесть.",
+      "accepted": [
+        "I make dinner at six o'clock."
+      ]
+    },
+    {
+      "en": "We have dinner together.",
+      "ru": "Мы ужинаем вместе.",
+      "accepted": [
+        "We eat dinner together."
+      ]
+    },
+    {
+      "en": "Can you stay for dinner?",
+      "ru": "Можешь остаться на ужин?",
+      "accepted": [
+        "Are you able to stay for dinner?"
+      ]
+    }
   ]
 };
