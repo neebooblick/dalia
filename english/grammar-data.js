@@ -4957,7 +4957,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Ты когда-нибудь бывал в Лондоне? (Present Perfect, ever, visit или be to)",
+        "prompt": "Ты когда-нибудь бывал в Лондоне? (Present Perfect, ever; собери из данных слов)",
         "answers": [
           "Have you ever visited London?"
         ],
@@ -6977,7 +6977,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Возможно, это ошибка. (may, might или could + be)",
+        "prompt": "Возможно, это ошибка. (собери из данных слов)",
         "answers": [
           "It could be a mistake."
         ],
@@ -7277,7 +7277,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Мне отремонтировали телефон. (Past Simple, have/get something done, fix или repair)",
+        "prompt": "Мне отремонтировали телефон. (Past Simple, get something done)",
         "answers": [
           "I got my phone fixed."
         ],
@@ -7886,7 +7886,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Результаты могут указывать на тенденцию. (may/might/could, indicate или suggest)",
+        "prompt": "Результаты могут указывать на тенденцию. (собери из данных слов)",
         "answers": [
           "The results may indicate a trend."
         ],
@@ -8911,7 +8911,7 @@ window.daliaGrammarLessons=[
       {
         "wrong": [],
         "type": "correct",
-        "prompt": "The sample was small, therefore the results should be interpreted with caution. → Исправь только пунктуацию, сохрани therefore.",
+        "prompt": "The sample was small, therefore the results should be interpreted with caution. → Исправь пунктуацию, сохрани therefore.",
         "answers": [
           "The sample was small; therefore, the results should be interpreted with caution.",
           "The sample was small. Therefore, the results should be interpreted with caution."
@@ -9345,7 +9345,7 @@ window.daliaGrammarLessons=[
           "Despite",
           "Even though"
         ],
-        "prompt": "___ the proposal may fail, we should consider it anyway. (даже если — гипотетическое условие)",
+        "prompt": "___ the proposal fails, we will learn something from the attempt. (даже если — гипотетическое условие)",
         "answers": [
           "Even if"
         ],
