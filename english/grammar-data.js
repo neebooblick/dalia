@@ -369,15 +369,16 @@ window.daliaGrammarLessons=[
         "why": "Engineer — исчисляемое название профессии в единственном числе. Оно начинается с гласного звука, поэтому в нейтральном представлении профессии нужно an."
       },
       {
-        "prompt": "He studies at ___ university.",
+        "prompt": "He studies at ___ university. (один из университетов, не конкретный известный собеседнику)",
         "answers": [
           "a"
         ],
         "wrong": [
           "an",
+          "the",
           "—"
         ],
-        "why": "University начинается со звука «й», а не с гласного звука. Поэтому a university."
+        "why": "University начинается со звука «й», а не с гласного звука. В контексте «один из университетов» нужен неопределённый артикль a."
       },
       {
         "prompt": "I saw a dog. ___ dog was black. (та же собака)",
@@ -891,7 +892,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "translate",
-        "prompt": "Я живу в Лондоне.",
+        "prompt": "Я живу в Лондоне. (обычно, это моё место жительства)",
         "answers": [
           "I live in London."
         ],
@@ -2598,7 +2599,7 @@ window.daliaGrammarLessons=[
         "why": "В нейтральном отрицании о наличии молока используется any."
       },
       {
-        "prompt": "Would you like ___ tea?",
+        "prompt": "Would you like ___ tea? (вежливо предлагаешь чай)",
         "answers": [
           "some"
         ],
@@ -3858,15 +3859,13 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "translate",
-        "prompt": "Она пошла в школу. (Past Simple, go или walk)",
+        "prompt": "Она пошла в школу как ученица, а не в конкретное здание. (Past Simple, go или walk)",
         "answers": [
           "She went to school.",
-          "She walked to school.",
-          "She went to the school.",
-          "She walked to the school."
+          "She walked to school."
         ],
         "wrong": [],
-        "why": "To обозначает направление."
+        "why": "Когда речь о том, что она учится в школе, используем устойчивое сочетание go to school без the. С the school обычно говорят о конкретном здании."
       },
       {
         "type": "correct",
