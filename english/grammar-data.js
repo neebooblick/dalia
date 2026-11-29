@@ -100,7 +100,9 @@ window.daliaGrammarLessons=[
         "prompt": "Я дома.",
         "answers": [
           "I am at home.",
-          "I'm at home."
+          "I'm at home.",
+          "I am home.",
+          "I'm home."
         ],
         "wrong": [],
         "why": "С I нужна форма am."
@@ -200,7 +202,7 @@ window.daliaGrammarLessons=[
     ],
     "questions": [
       {
-        "prompt": "She ___ English every day.",
+        "prompt": "She ___ English every day. (study)",
         "answers": [
           "studies"
         ],
@@ -233,7 +235,7 @@ window.daliaGrammarLessons=[
         "why": "Это вопрос о постоянной работе. С you помощник do, а work остаётся в обычной форме."
       },
       {
-        "prompt": "My brother ___ to school by bus.",
+        "prompt": "My brother ___ to school by bus. (go)",
         "answers": [
           "goes"
         ],
@@ -587,7 +589,8 @@ window.daliaGrammarLessons=[
         "prompt": "Это моя сумка.",
         "answers": [
           "This is my bag.",
-          "This is my handbag."
+          "This is my handbag.",
+          "This is my purse."
         ],
         "wrong": [],
         "why": "My ставится перед названием предмета."
@@ -758,7 +761,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Коробки пустые.",
+        "prompt": "Коробки пустые. (boxes, be; речь об определённых коробках)",
         "answers": [
           "The boxes are empty."
         ],
@@ -906,7 +909,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Мы встречаемся в понедельник.",
+        "prompt": "Мы встречаемся в понедельник. (Present Simple, meet)",
         "answers": [
           "We meet on Monday.",
           "On Monday we meet."
@@ -933,7 +936,8 @@ window.daliaGrammarLessons=[
         "type": "translate",
         "prompt": "Ключи на столе.",
         "answers": [
-          "The keys are on the table."
+          "The keys are on the table.",
+          "The keys are on the desk."
         ],
         "wrong": [],
         "why": "On обозначает поверхность."
@@ -1035,7 +1039,8 @@ window.daliaGrammarLessons=[
         "prompt": "В комнате есть кот.",
         "answers": [
           "There is a cat in the room.",
-          "There's a cat in the room."
+          "There's a cat in the room.",
+          "In the room there is a cat."
         ],
         "wrong": [],
         "why": "There is сообщает о наличии одного кота."
@@ -1077,7 +1082,8 @@ window.daliaGrammarLessons=[
         "type": "translate",
         "prompt": "На столе три книги.",
         "answers": [
-          "There are three books on the table."
+          "There are three books on the table.",
+          "On the table there are three books."
         ],
         "wrong": [],
         "why": "There are сообщает о нескольких предметах."
@@ -1134,7 +1140,7 @@ window.daliaGrammarLessons=[
         "why": "Look! обращает внимание на действие сейчас. С it используем is + raining."
       },
       {
-        "prompt": "I am ___ a book now.",
+        "prompt": "I am ___ a book now. (read)",
         "answers": [
           "reading"
         ],
@@ -1201,7 +1207,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Они смотрят телевизор.",
+        "prompt": "Они сейчас смотрят телевизор. (Present Continuous, watch TV)",
         "answers": [
           "They are watching TV."
         ],
@@ -1586,9 +1592,10 @@ window.daliaGrammarLessons=[
         "why": "Команда начинается с начальной формы."
       },
       {
-        "prompt": "___ touch the glass.",
+        "prompt": "___ touch the glass. (запрет)",
         "answers": [
-          "Don't"
+          "Don't",
+          "Do not"
         ],
         "wrong": [
           "Doesn't",
@@ -1608,7 +1615,7 @@ window.daliaGrammarLessons=[
         "why": "После let's обычная форма."
       },
       {
-        "prompt": "Please ___ down.",
+        "prompt": "Please ___ down. (sit)",
         "answers": [
           "sit"
         ],
@@ -1655,7 +1662,9 @@ window.daliaGrammarLessons=[
           "Please turn off the light.",
           "Turn off the light please.",
           "Please turn the light off.",
-          "Turn the light off please."
+          "Turn the light off please.",
+          "Turn off the light, please.",
+          "Turn the light off, please."
         ],
         "wrong": [],
         "words": [
@@ -2042,7 +2051,7 @@ window.daliaGrammarLessons=[
         "why": "Yesterday — законченный момент в прошлом. У see особая прошедшая форма saw."
       },
       {
-        "prompt": "She didn't ___ to school.",
+        "prompt": "She didn't ___ to school. (go)",
         "answers": [
           "go"
         ],
@@ -2084,10 +2093,11 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "translate",
-        "prompt": "Я видел её вчера.",
+        "prompt": "Я видел её вчера. (see, Past Simple)",
         "answers": [
           "I saw her yesterday.",
-          "Yesterday I saw her."
+          "Yesterday I saw her.",
+          "Yesterday, I saw her."
         ],
         "wrong": [],
         "why": "Yesterday — законченное прошлое, see → saw."
@@ -2134,7 +2144,9 @@ window.daliaGrammarLessons=[
           "We were at home yesterday.",
           "We were home yesterday.",
           "Yesterday we were at home.",
-          "Yesterday we were home."
+          "Yesterday we were home.",
+          "Yesterday, we were at home.",
+          "Yesterday, we were home."
         ],
         "wrong": [],
         "why": "С we прошедшая форма be — were."
@@ -2297,7 +2309,10 @@ window.daliaGrammarLessons=[
         "answers": [
           "I bought a book yesterday.",
           "I bought the book yesterday.",
-          "Yesterday I bought a book."
+          "Yesterday I bought a book.",
+          "Yesterday, I bought a book.",
+          "Yesterday, I bought the book.",
+          "Yesterday I bought the book."
         ],
         "wrong": [],
         "why": "Buy → bought в Past Simple."
@@ -2317,7 +2332,8 @@ window.daliaGrammarLessons=[
         "prompt": "Вчера она поехала на автобусе.",
         "answers": [
           "She took the bus yesterday.",
-          "Yesterday she took the bus."
+          "Yesterday she took the bus.",
+          "Yesterday, she took the bus."
         ],
         "wrong": [],
         "words": [
@@ -2765,7 +2781,9 @@ window.daliaGrammarLessons=[
         "prompt": "Этот дом больше того.",
         "answers": [
           "This house is bigger than that one.",
-          "This house is bigger than that house."
+          "This house is bigger than that house.",
+          "This house is larger than that one.",
+          "This house is larger than that house."
         ],
         "wrong": [],
         "why": "Big → bigger; than вводит второй объект."
@@ -2875,7 +2893,7 @@ window.daliaGrammarLessons=[
     ],
     "questions": [
       {
-        "prompt": "She can ___ very well.",
+        "prompt": "She can ___ very well. (sing)",
         "answers": [
           "sing"
         ],
@@ -2949,7 +2967,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Вам нельзя входить.",
+        "prompt": "Вам нельзя входить. (используй must)",
         "answers": [
           "You must not enter."
         ],
@@ -3061,7 +3079,7 @@ window.daliaGrammarLessons=[
         "why": "Вопрос о предпочтении в Present Simple с you начинается с do."
       },
       {
-        "prompt": "What did he ___?",
+        "prompt": "What did he ___? (say)",
         "answers": [
           "say"
         ],
@@ -3209,7 +3227,7 @@ window.daliaGrammarLessons=[
         "why": "They представились сами."
       },
       {
-        "prompt": "I did it ___.",
+        "prompt": "I did it ___. (самостоятельно, без помощи)",
         "answers": [
           "myself"
         ],
@@ -3473,7 +3491,7 @@ window.daliaGrammarLessons=[
     ],
     "questions": [
       {
-        "prompt": "I used to ___ here.",
+        "prompt": "I used to ___ here. (live)",
         "answers": [
           "live"
         ],
@@ -3517,7 +3535,7 @@ window.daliaGrammarLessons=[
         "why": "Used to + глагол."
       },
       {
-        "prompt": "They used to ___ friends.",
+        "prompt": "They used to ___ friends. (be)",
         "answers": [
           "be"
         ],
@@ -3547,7 +3565,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Раньше мы встречались каждую неделю.",
+        "prompt": "Раньше мы встречались каждую неделю. (used to, meet)",
         "answers": [
           "We used to meet every week.",
           "Every week we used to meet."
@@ -3684,7 +3702,12 @@ window.daliaGrammarLessons=[
           "I am cooking dinner now.",
           "I'm cooking dinner now.",
           "I am cooking dinner.",
-          "I'm cooking dinner."
+          "I'm cooking dinner.",
+          "I am cooking dinner right now.",
+          "I am making dinner now.",
+          "I am preparing dinner now.",
+          "I am making dinner.",
+          "I am preparing dinner."
         ],
         "wrong": [],
         "why": "Now и смысл предложения показывают, что готовка идёт сейчас: am + cooking."
@@ -3704,7 +3727,8 @@ window.daliaGrammarLessons=[
         "answers": [
           "He often plays tennis.",
           "Often he plays tennis.",
-          "He plays tennis often."
+          "He plays tennis often.",
+          "Often, he plays tennis."
         ],
         "wrong": [],
         "words": [
@@ -3834,10 +3858,12 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "translate",
-        "prompt": "Она пошла в школу.",
+        "prompt": "Она пошла в школу. (Past Simple, go или walk)",
         "answers": [
           "She went to school.",
-          "She walked to school."
+          "She walked to school.",
+          "She went to the school.",
+          "She walked to the school."
         ],
         "wrong": [],
         "why": "To обозначает направление."
@@ -3853,7 +3879,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Мы шли вдоль реки.",
+        "prompt": "Мы шли вдоль реки. (walk, along)",
         "answers": [
           "We walked along the river."
         ],
@@ -3985,7 +4011,9 @@ window.daliaGrammarLessons=[
           "I have already finished the work.",
           "I've already finished the work.",
           "I have already finished my work.",
-          "I've already finished my work."
+          "I've already finished my work.",
+          "I have finished the work already.",
+          "I have finished my work already."
         ],
         "wrong": [],
         "why": "Already и результат сейчас: have + finished."
@@ -4005,7 +4033,8 @@ window.daliaGrammarLessons=[
         "prompt": "Мы живём здесь с 2020 года.",
         "answers": [
           "We have lived here since 2020.",
-          "Since 2020 we have lived here."
+          "Since 2020 we have lived here.",
+          "Since 2020, we have lived here."
         ],
         "wrong": [],
         "words": [
@@ -4134,7 +4163,8 @@ window.daliaGrammarLessons=[
         "prompt": "Я спал, когда ты позвонил. (Past Continuous)",
         "answers": [
           "I was sleeping when you called.",
-          "When you called, I was sleeping."
+          "When you called, I was sleeping.",
+          "When you called I was sleeping."
         ],
         "wrong": [],
         "why": "Was sleeping показывает процесс; called — отдельное событие."
@@ -4153,7 +4183,8 @@ window.daliaGrammarLessons=[
         "prompt": "Она читала, когда я приехал.",
         "answers": [
           "She was reading when I arrived.",
-          "When I arrived, she was reading."
+          "When I arrived, she was reading.",
+          "When I arrived she was reading."
         ],
         "wrong": [],
         "words": [
@@ -4182,7 +4213,11 @@ window.daliaGrammarLessons=[
           "We were cooking dinner at eight yesterday.",
           "At eight yesterday we were cooking dinner.",
           "Yesterday at eight we were cooking dinner.",
-          "We were preparing dinner at eight yesterday."
+          "We were preparing dinner at eight yesterday.",
+          "At eight yesterday, we were cooking dinner.",
+          "Yesterday at eight, we were cooking dinner.",
+          "At eight yesterday, we were preparing dinner.",
+          "Yesterday at eight, we were preparing dinner."
         ],
         "wrong": [],
         "why": "Процесс в определённый момент прошлого: were cooking/preparing."
@@ -4286,7 +4321,9 @@ window.daliaGrammarLessons=[
           "If it rains tomorrow, I will stay home.",
           "If it rains tomorrow, I'll stay home.",
           "If it rains tomorrow, I will stay at home.",
-          "If it rains tomorrow, I'll stay at home."
+          "If it rains tomorrow, I'll stay at home.",
+          "I will stay home if it rains tomorrow.",
+          "I will stay at home if it rains tomorrow."
         ],
         "wrong": [],
         "why": "В условии Present Simple, в результате will."
@@ -4335,7 +4372,9 @@ window.daliaGrammarLessons=[
         "prompt": "Если нагревать лёд, он тает. (закономерность, используй if)",
         "answers": [
           "If you heat ice, it melts.",
-          "If ice is heated, it melts."
+          "If ice is heated, it melts.",
+          "Ice melts if you heat it.",
+          "Ice melts if it is heated."
         ],
         "wrong": [],
         "why": "Для общего факта обе части в Present Simple."
@@ -4461,7 +4500,8 @@ window.daliaGrammarLessons=[
         "prompt": "Комнату уберут завтра.",
         "answers": [
           "The room will be cleaned tomorrow.",
-          "Tomorrow the room will be cleaned."
+          "Tomorrow the room will be cleaned.",
+          "Tomorrow, the room will be cleaned."
         ],
         "wrong": [],
         "words": [
@@ -4545,7 +4585,7 @@ window.daliaGrammarLessons=[
         "why": "Enjoy требует форму -ing для следующего действия: enjoy reading."
       },
       {
-        "prompt": "She decided ___ home.",
+        "prompt": "She decided ___ home. (go)",
         "answers": [
           "to go"
         ],
@@ -4556,7 +4596,7 @@ window.daliaGrammarLessons=[
         "why": "После decide употребляем to + обычный глагол: decided to go."
       },
       {
-        "prompt": "He is interested in ___ English.",
+        "prompt": "He is interested in ___ English. (learn)",
         "answers": [
           "learning"
         ],
@@ -4567,7 +4607,7 @@ window.daliaGrammarLessons=[
         "why": "In — предлог; следующий глагол обычно получает -ing: learning."
       },
       {
-        "prompt": "They finished ___ dinner.",
+        "prompt": "They finished ___ dinner. (cook)",
         "answers": [
           "cooking"
         ],
@@ -4863,7 +4903,7 @@ window.daliaGrammarLessons=[
         "why": "Have/has + V3 для опыта."
       },
       {
-        "prompt": "We ___ here since 2020 and still live here.",
+        "prompt": "We ___ here since 2020 and still live here. (live, Present Perfect Simple)",
         "answers": [
           "have lived"
         ],
@@ -4900,7 +4940,8 @@ window.daliaGrammarLessons=[
         "prompt": "Я видел её вчера.",
         "answers": [
           "I saw her yesterday.",
-          "Yesterday I saw her."
+          "Yesterday I saw her.",
+          "Yesterday, I saw her."
         ],
         "wrong": [],
         "why": "Завершённое прошлое."
@@ -4916,7 +4957,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Ты когда-нибудь бывал в Лондоне?",
+        "prompt": "Ты когда-нибудь бывал в Лондоне? (Present Perfect, ever, visit или be to)",
         "answers": [
           "Have you ever visited London?"
         ],
@@ -5052,7 +5093,8 @@ window.daliaGrammarLessons=[
           "I will call when I arrive.",
           "I'll call when I arrive.",
           "When I arrive, I'll call.",
-          "When I arrive, I will call."
+          "When I arrive, I will call.",
+          "When I arrive I will call."
         ],
         "wrong": [],
         "why": "When + Present Simple."
@@ -5069,10 +5111,11 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Мы уйдём, когда она придёт.",
+        "prompt": "Мы уйдём, когда она придёт. (will, when)",
         "answers": [
           "We will leave when she arrives.",
-          "When she arrives we will leave."
+          "When she arrives we will leave.",
+          "When she arrives, we will leave."
         ],
         "wrong": [],
         "words": [
@@ -5092,7 +5135,8 @@ window.daliaGrammarLessons=[
           "I will text you as soon as I get home.",
           "I'll text you as soon as I get home.",
           "As soon as I get home, I'll text you.",
-          "As soon as I get home, I will text you."
+          "As soon as I get home, I will text you.",
+          "As soon as I get home I will text you."
         ],
         "wrong": [],
         "why": "После as soon as используем get."
@@ -5101,7 +5145,8 @@ window.daliaGrammarLessons=[
         "type": "translate",
         "prompt": "Подожди, пока он придёт.",
         "answers": [
-          "Wait until he comes."
+          "Wait until he comes.",
+          "Wait until he arrives."
         ],
         "wrong": [],
         "why": "Until + Present Simple."
@@ -5828,7 +5873,8 @@ window.daliaGrammarLessons=[
         "prompt": "Она закончила до моего приезда.",
         "answers": [
           "She had finished before I arrived.",
-          "Before I arrived, she had finished."
+          "Before I arrived, she had finished.",
+          "Before I arrived she had finished."
         ],
         "wrong": [],
         "words": [
@@ -5920,7 +5966,7 @@ window.daliaGrammarLessons=[
         "why": "При заданном сдвиге времени am/is меняется на was. Then задаёт прошлую точку отсчёта."
       },
       {
-        "prompt": "She told ___ that she was busy.",
+        "prompt": "She told ___ that she was busy. (мне)",
         "answers": [
           "me"
         ],
@@ -5931,7 +5977,7 @@ window.daliaGrammarLessons=[
         "why": "После told обычно указываем того, кому сказали: me, не I."
       },
       {
-        "prompt": "He asked where I ___. (сдвиг времени)",
+        "prompt": "He asked where I ___. (live, сдвиг времени)",
         "answers": [
           "lived"
         ],
@@ -5982,7 +6028,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Она сказала, что позвонит на следующий день.",
+        "prompt": "Она сказала, что позвонит на следующий день. (said, call, сдвиг времени)",
         "answers": [
           "She said she would call the next day."
         ],
@@ -6135,10 +6181,11 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Они работают весь день.",
+        "prompt": "Они работают весь день. (Present Perfect Continuous, all day)",
         "answers": [
           "They have been working all day.",
-          "All day they have been working."
+          "All day they have been working.",
+          "All day, they have been working."
         ],
         "wrong": [],
         "words": [
@@ -6271,7 +6318,8 @@ window.daliaGrammarLessons=[
           "If I had known, I would have helped.",
           "If I'd known, I'd have helped.",
           "If I had known, I'd have helped.",
-          "If I'd known, I would have helped."
+          "If I'd known, I would have helped.",
+          "I would have helped if I had known."
         ],
         "wrong": [],
         "why": "If + had known; результат would have helped."
@@ -6440,7 +6488,8 @@ window.daliaGrammarLessons=[
           "I will be working at eight tomorrow.",
           "I'll be working at eight tomorrow.",
           "At eight tomorrow I'll be working.",
-          "At eight tomorrow I will be working."
+          "At eight tomorrow I will be working.",
+          "At eight tomorrow, I will be working."
         ],
         "wrong": [],
         "why": "At eight tomorrow задаёт момент, когда работа будет идти: will be working, а не результат к восьми."
@@ -6457,7 +6506,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Мы будем ждать тебя.",
+        "prompt": "Мы будем ждать тебя. (Future Continuous, wait for)",
         "answers": [
           "We will be waiting for you."
         ],
@@ -6488,7 +6537,8 @@ window.daliaGrammarLessons=[
           "We will be flying this time tomorrow.",
           "We'll be flying this time tomorrow.",
           "This time tomorrow we'll be flying.",
-          "This time tomorrow we will be flying."
+          "This time tomorrow we will be flying.",
+          "This time tomorrow, we will be flying."
         ],
         "wrong": [],
         "why": "This time tomorrow — конкретный момент будущего, когда полёт будет в процессе: will be flying."
@@ -6595,7 +6645,8 @@ window.daliaGrammarLessons=[
           "I will have finished the report by Friday.",
           "I'll have finished the report by Friday.",
           "By Friday I'll have finished the report.",
-          "By Friday I will have finished the report."
+          "By Friday I will have finished the report.",
+          "By Friday, I will have finished the report."
         ],
         "wrong": [],
         "why": "By Friday — срок, к которому отчёт будет готов. Will have finished подчёркивает результат, а не процесс написания."
@@ -6612,10 +6663,11 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "К тому времени они уже уйдут.",
+        "prompt": "К тому времени они уже уйдут. (Future Perfect, leave, by then)",
         "answers": [
           "They will have left by then.",
-          "By then they will have left."
+          "By then they will have left.",
+          "By then, they will have left."
         ],
         "wrong": [],
         "words": [
@@ -6644,7 +6696,8 @@ window.daliaGrammarLessons=[
           "He will have left by then.",
           "He'll have left by then.",
           "By then he will have left.",
-          "By then he'll have left."
+          "By then he'll have left.",
+          "By then, he will have left."
         ],
         "wrong": [],
         "why": "К обозначенному будущему моменту он уже уйдёт: will have + left, третья форма leave."
@@ -6768,10 +6821,11 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Они ждали несколько часов.",
+        "prompt": "К тому моменту в прошлом они ждали уже несколько часов. (Past Perfect Continuous, wait; сам момент не называй)",
         "answers": [
           "They had been waiting for hours.",
-          "For hours they had been waiting."
+          "For hours they had been waiting.",
+          "For hours, they had been waiting."
         ],
         "wrong": [],
         "words": [
@@ -6923,7 +6977,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Возможно, это ошибка.",
+        "prompt": "Возможно, это ошибка. (may, might или could + be)",
         "answers": [
           "It could be a mistake."
         ],
@@ -7223,7 +7277,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Мне отремонтировали телефон.",
+        "prompt": "Мне отремонтировали телефон. (Past Simple, have/get something done, fix или repair)",
         "answers": [
           "I got my phone fixed."
         ],
@@ -7374,7 +7428,8 @@ window.daliaGrammarLessons=[
         "prompt": "Закончив работу, она ушла. Используй причастный оборот.",
         "answers": [
           "Having finished the work, she left.",
-          "She left having finished the work."
+          "She left having finished the work.",
+          "Having finished the work she left."
         ],
         "wrong": [],
         "words": [
@@ -7523,7 +7578,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Мужчина, стоящий там, — мой дядя.",
+        "prompt": "Мужчина, стоящий там, — мой дядя. (сокращённый оборот без who)",
         "answers": [
           "The man standing there is my uncle."
         ],
@@ -7648,12 +7703,15 @@ window.daliaGrammarLessons=[
         "why": "Not until вынесено в начало. В Past Simple ставим did перед they, arrive без окончания."
       },
       {
-        "prompt": "Never ___ we been so busy. (Present Perfect)",
-        "answers": [
-          "have"
+        "wrong": [
+          "had",
+          "were"
         ],
-        "wrong": [],
-        "why": "Never вызывает инверсию. Для Present Perfect с we помощник have стоит перед we."
+        "prompt": "Not until the report was published ___ we understand the scale of the problem. (Past Simple)",
+        "answers": [
+          "did"
+        ],
+        "why": "Инверсия относится к главной части we understand, а не к придаточной the report was published. Did перед we выражает Past Simple, understand остаётся в начальной форме."
       },
       {
         "type": "translate",
@@ -7791,15 +7849,13 @@ window.daliaGrammarLessons=[
         "why": "May делает вывод осторожным: связь возможна, но не утверждается как факт."
       },
       {
-        "prompt": "He had to ___ early. (уйти)",
+        "wrong": [],
+        "type": "rewrite",
+        "prompt": "The new policy causes the decline. → Сделай вывод осторожным: начни с The new policy и используй may contribute to вместо causes.",
         "answers": [
-          "leave"
+          "The new policy may contribute to the decline."
         ],
-        "wrong": [
-          "left",
-          "leaving"
-        ],
-        "why": "Had to описывает прошлую необходимость; после to начальная форма leave."
+        "why": "May ограничивает уверенность, а contribute to показывает возможный вклад, не утверждая, что политика — единственная причина снижения."
       },
       {
         "prompt": "It might have ___ a mistake. (be)",
@@ -7830,7 +7886,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Результаты могут указывать на тенденцию.",
+        "prompt": "Результаты могут указывать на тенденцию. (may/might/could, indicate или suggest)",
         "answers": [
           "The results may indicate a trend."
         ],
@@ -7937,15 +7993,15 @@ window.daliaGrammarLessons=[
         "why": "Demand выражает требование. После that в этой модели нужен resign без окончания -s."
       },
       {
-        "prompt": "I recommend that she should ___. (wait)",
-        "answers": [
-          "wait"
-        ],
         "wrong": [
-          "waits",
-          "waited"
+          "be",
+          "were"
         ],
-        "why": "После should ставится начальная форма wait; это вариант выражения рекомендации или требования."
+        "prompt": "She insisted that she ___ innocent. (be, Past Simple; она утверждала факт, а не требовала)",
+        "answers": [
+          "was"
+        ],
+        "why": "Insist здесь означает «настаивать, что это правда». Это утверждение о факте, а не требование, поэтому используется обычная прошедшая форма was, не mandative subjunctive."
       },
       {
         "prompt": "It is important that he ___ late. (отрицательный subjunctive)",
@@ -7979,7 +8035,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Важно, чтобы все присутствовали.",
+        "prompt": "Важно, чтобы все присутствовали. (mandative subjunctive, present)",
         "answers": [
           "It is essential that everyone be present."
         ],
@@ -8120,14 +8176,14 @@ window.daliaGrammarLessons=[
         "why": "Had I known заменяет if I had known."
       },
       {
-        "type": "correct",
-        "prompt": "Had I knew, I would have helped.",
-        "answers": [
-          "Had I known, I would have helped.",
-          "Had I known, I'd have helped."
-        ],
         "wrong": [],
-        "why": "После had — V3 known."
+        "type": "rewrite",
+        "prompt": "If the negotiations were to fail, we would have to reconsider our approach. → Убери if, начни с Were.",
+        "answers": [
+          "Were the negotiations to fail, we would have to reconsider our approach.",
+          "Were the negotiations to fail we would have to reconsider our approach."
+        ],
+        "why": "В формальном гипотетическом условии were переносится перед подлежащим the negotiations; to fail и результат с would сохраняются."
       },
       {
         "type": "order",
@@ -8270,19 +8326,23 @@ window.daliaGrammarLessons=[
         "why": "One заменяет shirt: the red one означает красную рубашку."
       },
       {
-        "type": "correct",
-        "prompt": "I prefer the blue one. (речь о нескольких туфлях)",
-        "answers": [
-          "I prefer the blue ones."
-        ],
         "wrong": [],
-        "why": "Ones заменяет ранее названные предметы во множественном числе."
+        "type": "correct",
+        "prompt": "She hasn't read the report, and I haven't too. (сохрани отрицание и повтор помощника have)",
+        "answers": [
+          "She hasn't read the report, and I haven't either.",
+          "She hasn't read the report and I haven't either.",
+          "She has not read the report, and I have not either.",
+          "She has not read the report and I have not either."
+        ],
+        "why": "В отрицательной параллельной части используется either, не too. Haven't сохраняет вспомогательный глагол Present Perfect, read the report опускается."
       },
       {
         "type": "order",
         "prompt": "Она умеет плавать, и я тоже.",
         "answers": [
-          "She can swim and I can too."
+          "She can swim and I can too.",
+          "She can swim, and I can too."
         ],
         "wrong": [],
         "words": [
@@ -8399,15 +8459,13 @@ window.daliaGrammarLessons=[
         "why": "Does уже показывает лицо и число; agree после него используется без -s."
       },
       {
-        "prompt": "They did ___. (try)",
+        "wrong": [],
+        "type": "rewrite",
+        "prompt": "You claim they ignored the warning, but they tried to respond. → Перепиши только часть they tried to respond, добавив усилительное did.",
         "answers": [
-          "try"
+          "They did try to respond."
         ],
-        "wrong": [
-          "tried",
-          "trying"
-        ],
-        "why": "Did уже показывает прошлое, поэтому после него начальная форма try, а не tried."
+        "why": "Did подчёркивает, что попытка действительно была, вопреки заявлению собеседника. После did употребляется try, а не tried."
       },
       {
         "type": "translate",
@@ -8429,7 +8487,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Он действительно звонил мне вчера.",
+        "prompt": "Он действительно звонил мне вчера. (emphatic did, call)",
         "answers": [
           "He did call me yesterday.",
           "Yesterday he did call me."
@@ -8568,17 +8626,17 @@ window.daliaGrammarLessons=[
         "why": "Decision to + V1."
       },
       {
-        "type": "correct",
-        "prompt": "The approve of the plan was delayed.",
-        "answers": [
-          "The approval of the plan was delayed."
-        ],
         "wrong": [],
-        "why": "Нужна форма существительного."
+        "type": "rewrite",
+        "prompt": "The committee rejected the proposal, which surprised us. → Начни с The committee's rejection, сохрани смысл второй части.",
+        "answers": [
+          "The committee's rejection of the proposal surprised us."
+        ],
+        "why": "Глагол rejected становится существительным rejection. Исполнитель выражается притяжательной формой committee's, объект — через of the proposal, а реакция остаётся в surprised us."
       },
       {
         "type": "order",
-        "prompt": "Расширение сети заняло годы.",
+        "prompt": "Расширение сети заняло годы. (используй существительное expansion)",
         "answers": [
           "The expansion of the network took years."
         ],
@@ -8699,15 +8757,15 @@ window.daliaGrammarLessons=[
         "why": "The school обозначает конкретное место или здание, которое можно определить из контекста."
       },
       {
-        "prompt": "___ life is short. (жизнь вообще)",
+        "wrong": [
+          "the",
+          "a"
+        ],
+        "prompt": "He was sent to ___ prison after the trial. (как заключённый, стандартное употребление)",
         "answers": [
           "—"
         ],
-        "wrong": [
-          "The",
-          "A"
-        ],
-        "why": "Абстрактное понятие употреблено в общем смысле, поэтому нулевой артикль."
+        "why": "To prison без артикля обозначает попадание в учреждение в качестве заключённого. The prison выделяло бы конкретную тюрьму как место."
       },
       {
         "type": "translate",
@@ -8851,15 +8909,14 @@ window.daliaGrammarLessons=[
         "why": "Otherwise означает «иначе»: показывает, что произойдёт при невыполнении условия."
       },
       {
-        "prompt": "It was late; ___, we stayed. (однако)",
+        "wrong": [],
+        "type": "correct",
+        "prompt": "The sample was small, therefore the results should be interpreted with caution. → Исправь только пунктуацию, сохрани therefore.",
         "answers": [
-          "however"
+          "The sample was small; therefore, the results should be interpreted with caution.",
+          "The sample was small. Therefore, the results should be interpreted with caution."
         ],
-        "wrong": [
-          "therefore",
-          "moreover"
-        ],
-        "why": "However вводит контраст между двумя мыслями, а не результат предыдущей."
+        "why": "Обе части самостоятельны, therefore не является сочинительным союзом. Точка или точка с запятой разделяет их; в этой позиции после therefore ставим запятую."
       },
       {
         "type": "translate",
@@ -8868,7 +8925,11 @@ window.daliaGrammarLessons=[
           "He was ill; therefore, he stayed home.",
           "He was ill. Therefore, he stayed home.",
           "He was ill; therefore, he stayed at home.",
-          "He was ill. Therefore, he stayed at home."
+          "He was ill. Therefore, he stayed at home.",
+          "He was sick; therefore, he stayed home.",
+          "He was sick; therefore, he stayed at home.",
+          "He was sick. Therefore, he stayed home.",
+          "He was sick. Therefore, he stayed at home."
         ],
         "wrong": [],
         "why": "Therefore связывает болезнь с её следствием — он остался дома. Точка с запятой разделяет самостоятельные части."
@@ -8919,7 +8980,8 @@ window.daliaGrammarLessons=[
         "answers": [
           "The task was difficult. Nevertheless, we finished it.",
           "The task was hard. Nevertheless, we finished it.",
-          "The task was difficult; nevertheless, we finished it."
+          "The task was difficult; nevertheless, we finished it.",
+          "The task was hard; nevertheless, we finished it."
         ],
         "wrong": [],
         "why": "Nevertheless противопоставляет реальный результат ожиданию: задача была трудной, но её всё равно закончили."
@@ -8998,15 +9060,15 @@ window.daliaGrammarLessons=[
         "why": "The number of означает «число». Главное слово number единственного числа, поэтому is."
       },
       {
-        "prompt": "The list of names ___ long.",
-        "answers": [
-          "is"
-        ],
         "wrong": [
-          "are",
-          "be"
+          "was",
+          "are"
         ],
-        "why": "List — список, один объект. Names внутри уточняющего оборота не меняет согласование."
+        "prompt": "Neither the manager nor the employees ___ available yesterday. (be, Past Simple, согласование с ближайшим подлежащим)",
+        "answers": [
+          "were"
+        ],
+        "why": "В конструкции neither ... nor при разных числах часто согласуют глагол с ближайшим подлежащим. Employees во множественном числе и yesterday задаёт прошлое: were."
       },
       {
         "prompt": "Each of the answers ___ correct. (формальный стандарт)",
@@ -9041,7 +9103,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Несколько людей ждут.",
+        "prompt": "Несколько людей ждут. (начни с A number of people)",
         "answers": [
           "A number of people are waiting."
         ],
@@ -9177,13 +9239,14 @@ window.daliaGrammarLessons=[
         "why": "It-cleft выделяет Jane."
       },
       {
-        "type": "correct",
-        "prompt": "It was yesterday who I heard the news.",
-        "answers": [
-          "It was yesterday that I heard the news."
-        ],
         "wrong": [],
-        "why": "Для выделения времени используется that."
+        "type": "rewrite",
+        "prompt": "I object to the lack of transparency, not to the cost. → Начни с What I object to, сохрани противопоставление.",
+        "answers": [
+          "What I object to is the lack of transparency, not the cost.",
+          "What I object to is the lack of transparency, not to the cost."
+        ],
+        "why": "What I object to задаёт тему, а после is стоит выделяемая причина возражения. Предлог to остаётся внутри what-части; противопоставление сохраняется."
       },
       {
         "type": "order",
@@ -9278,15 +9341,15 @@ window.daliaGrammarLessons=[
         "why": "The heavy rain — группа с существительным, а не предложение с подлежащим и сказуемым. В этом задании подходит despite; с although можно было бы сказать Although it was raining heavily."
       },
       {
-        "prompt": "Although she ___ tired, she continued.",
-        "answers": [
-          "was"
-        ],
         "wrong": [
-          "being",
-          "been"
+          "Despite",
+          "Even though"
         ],
-        "why": "После Although в полной модели нужна часть she was tired: she — подлежащее, was — глагол, tired — состояние."
+        "prompt": "___ the proposal may fail, we should consider it anyway. (даже если — гипотетическое условие)",
+        "answers": [
+          "Even if"
+        ],
+        "why": "Even if вводит возможное, ещё не установленное условие. Even though обычно подчёркивает уступку факту; despite не вводит здесь полноценное придаточное."
       },
       {
         "prompt": "Although the evidence was limited, the researchers drew a conclusion. → Начни с Despite и используй the fact that.",
@@ -9512,13 +9575,14 @@ window.daliaGrammarLessons=[
         "why": "Объект в начале выделен."
       },
       {
-        "type": "rewrite",
-        "prompt": "I can promise that much. → Начни с That much.",
-        "answers": [
-          "That much I can promise."
-        ],
         "wrong": [],
-        "why": "Fronting выделяет that much."
+        "type": "rewrite",
+        "prompt": "I will accept the first condition, but I will not accept the second. → Вынеси оба объекта вперёд; начни с The first condition, сохрани but и не повторяй accept во второй части.",
+        "answers": [
+          "The first condition I will accept, but the second I will not.",
+          "The first condition I will accept but the second I will not."
+        ],
+        "why": "Вынесение двух объектов создаёт контраст. Обычный порядок I will сохраняется; во второй части accept можно опустить, поскольку действие понятно."
       },
       {
         "type": "translate",
@@ -9661,14 +9725,13 @@ window.daliaGrammarLessons=[
         "why": "It занимает позицию подлежащего, а действие to explain следует после hard."
       },
       {
-        "type": "rewrite",
-        "prompt": "That she left is surprising. → Начни с It is surprising.",
-        "answers": [
-          "It is surprising that she left.",
-          "It's surprising that she left."
-        ],
         "wrong": [],
-        "why": "That she left — оцениваемый факт. It занимает начальную позицию подлежащего."
+        "type": "rewrite",
+        "prompt": "That the witnesses gave conflicting accounts is hardly surprising. → Начни с It is hardly surprising.",
+        "answers": [
+          "It is hardly surprising that the witnesses gave conflicting accounts."
+        ],
+        "why": "Формальное it занимает позицию подлежащего, а длинная that-часть следует после hardly surprising. Такая структура естественнее для длинного смыслового подлежащего."
       },
       {
         "type": "translate",
@@ -9763,15 +9826,15 @@ window.daliaGrammarLessons=[
         "type": "rewrite"
       },
       {
-        "prompt": "Having been ___, they began work. (brief)",
-        "answers": [
-          "briefed"
-        ],
         "wrong": [
-          "brief",
-          "briefing"
+          "warning",
+          "warn"
         ],
-        "why": "Having been + V3 выражает более раннее действие над подлежащим: его проинструктировали."
+        "prompt": "Having been ___ of the risks beforehand, they could make an informed decision. (warn)",
+        "answers": [
+          "warned"
+        ],
+        "why": "Having been + V3 выражает действие, которое совершили над подлежащим до основного события: сначала участников предупредили, затем они приняли решение."
       },
       {
         "type": "translate",
@@ -9794,7 +9857,7 @@ window.daliaGrammarLessons=[
       },
       {
         "type": "order",
-        "prompt": "Он утверждает, что его уже уведомили.",
+        "prompt": "Он утверждает, что его уже уведомили. (claim + perfect passive infinitive)",
         "answers": [
           "He claims to have been informed."
         ],
@@ -9907,15 +9970,15 @@ window.daliaGrammarLessons=[
         "why": "Sooner — сравнительная форма soon, используемая в первой части взаимосвязанного сравнения."
       },
       {
-        "prompt": "The more you practise, the ___ it becomes. (easy)",
-        "answers": [
-          "easier"
-        ],
         "wrong": [
-          "easy",
-          "easiest"
+          "least",
+          "more"
         ],
-        "why": "Easier — сравнительная форма easy; вторая часть показывает результат увеличения практики."
+        "prompt": "The less evidence there is, the ___ confident we should be in our conclusions. (вырази уменьшение уверенности)",
+        "answers": [
+          "less"
+        ],
+        "why": "Две сравнительные части связывают уменьшение количества доказательств и уменьшение уверенности. Less confident — сравнительная форма, least confident — превосходная."
       },
       {
         "prompt": "She arrived and immediately afterwards it started raining. → Начни с No sooner, сохрани последовательность событий.",
