@@ -6,7 +6,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "To be",
     "subtitle": "Глагол «быть»",
-    "rule": "По-русски мы говорим «я дома», «она врач», «мы друзья» — без глагола. В английском в таких предложениях нужен to be: I am at home, she is a doctor, we are friends. Выбирай форму по тому, о ком говоришь: I → am; he, she, it → is; you, we, they → are. Для состояния, профессии и местоположения используй be, но для обычного действия отдельное am/is/are не нужно: I work — я работаю. Вопрос с be не требует do.",
+    "rule": "В английском предложении о состоянии, профессии или месте обычно нужен глагол be, даже если по-русски мы его не произносим: I am at home — я дома; She is a doctor — она врач. Выбери форму по подлежащему: I → am; he/she/it → is; you/we/they → are. В вопросе поставь am/is/are перед подлежащим: Are you ready? Для обычного действия be не добавляй: I work, а не I am work.",
     "table": [
       [
         "I",
@@ -164,7 +164,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Present Simple",
     "subtitle": "Настоящее простое",
-    "rule": "Если говоришь о привычке, факте или том, что происходит регулярно, используй Present Simple. I work every day — я работаю каждый день, а не обязательно прямо сейчас. С he, she, it в обычном утвердительном предложении добавляй к глаголу -s или -es: she works. С I/you/we/they используй начальную форму глагола. С he/she/it окончание появляется только в утверждении. Это время также подходит для состояний: I know her — я её знаю.",
+    "rule": "Используй Present Simple для привычек, повторяющихся действий, фактов и состояний: I work every day; Water boils at 100°C; I know her. В утверждении с he/she/it добавь к глаголу -s или -es: she works, he goes. С остальными подлежащими оставь начальную форму. В вопросе и отрицании поставь do/does; после does основной глагол снова без -s: Does she work? She doesn't work.",
     "table": [
       [
         "Утверждение",
@@ -315,7 +315,7 @@ window.daliaGrammarLessons=[
     "category": "Артикли",
     "title": "A / an / the",
     "subtitle": "Артикли",
-    "rule": "В русском нет артиклей. A/an ставится перед исчисляемым существительным в единственном числе, когда слушателю не нужно определять, какой именно предмет имеется в виду: a book. The показывает, что слушатель может определить, о каком предмете речь: the book on the desk. С множественным числом и неисчисляемыми словами в общем смысле артикль часто не нужен. A/an также используется для профессий: an engineer. Сравни I like apples — мне нравятся яблоки вообще; I like the apples on this plate — мне нравятся конкретные яблоки на этой тарелке. Перед my, your, this артикль не ставится: my book, this book.",
+    "rule": "Перед одним исчисляемым предметом в единственном числе обычно нужен определитель. A/an — предмет не конкретный или названный впервые: a book, an apple; выбирай a/an по первому звуку. The — слушатель понимает, о каком именно предмете речь: I saw a dog. The dog was black. Когда говоришь о множестве или неисчисляемом понятии в целом, артикль часто не нужен: Books are useful; I like music. Перед my, this и другими определителями артикль не ставь.",
     "table": [
       [
         "a",
@@ -476,7 +476,7 @@ window.daliaGrammarLessons=[
     "category": "Местоимения",
     "title": "Личные и притяжательные",
     "subtitle": "I, me, my, mine — я, меня, мой",
-    "rule": "В английском форма зависит от роли слова. I — я (подлежащее), me — меня/мне (дополнение), my — мой перед названием предмета, mine — мой без повторения названия. Например: I like you; you like me; my bag; the bag is mine. У каждого лица свои формы. Подлежащее — тот, о ком говорится; дополнение — тот или то, на кого направлено действие. После предлога тоже нужна форма me/him/her/us/them: with me, for her.",
+    "rule": "Форма местоимения зависит от его роли. I/he/we — тот, кто выполняет действие; me/him/us — тот, на кого действие направлено или после предлога: She knows me; come with us. My/her/their ставь перед существительным: my bag. Mine/hers/theirs заменяет существительное целиком: The bag is mine. Сравни: She saw her (другую женщину) и She saw herself (себя).",
     "table": [
       [
         "I / me",
@@ -646,7 +646,7 @@ window.daliaGrammarLessons=[
     "category": "Существительные",
     "title": "Множественное число",
     "subtitle": "Books, boxes, children",
-    "rule": "Чтобы сказать «две книги», обычно добавь к английскому слову -s: two books. После sh, ch, s, x, z обычно нужно -es: boxes. Если слово заканчивается на согласную и y, меняем y на -ies: city → cities. После гласной + y обычно просто -s: toy → toys. У некоторых частых слов форма особая: child → children, man → men. У некоторых слов форма не меняется: one sheep, two sheep. Если предметов несколько, обычно меняется и форма be: one book is, two books are.",
+        "rule": "Чтобы назвать несколько предметов, обычно добавь -s: book → books. После s, x, z, ch и sh часто нужно -es: box → boxes. Если слово заканчивается на согласную + y, замени y на -ies: city → cities; после гласной + y просто добавь -s: toy → toys. Частые исключения нужно запомнить: child → children, man → men, sheep → sheep. С несколькими предметами обычно используй are: two books are.",
     "table": [
       [
         "book → books",
@@ -801,7 +801,7 @@ window.daliaGrammarLessons=[
     "category": "Предлоги",
     "title": "In / on / at",
     "subtitle": "Время и место",
-    "rule": "Русское «в» может переводиться по-разному. Для времени представь масштаб: at — точное время (at six), on — день (on Monday), in — большой период (in July). Для места: at — точка или место встречи, on — поверхность, in — внутри пространства. Для года и времени года тоже используй in: in 2026, in winter; для даты — on 5 May. С last, next, every в выражениях времени предлог обычно не нужен: next Monday.",
+    "rule": "Выбирай предлог по смыслу, а не переводом русского «в». Для времени: at — точный час (at six), on — день или дата (on Monday, on 5 May), in — месяц, год или длинный период (in April, in 2026, in winter). Для места: at — точка или место встречи, on — поверхность, in — внутри пространства: at the door, on the table, in the room. С next, last и every предлог времени обычно не нужен: next Monday.",
     "table": [
       [
         "at",
@@ -951,7 +951,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "There is / there are",
     "subtitle": "Наличие предметов",
-    "rule": "Если хочешь сообщить, что где-то что-то есть, начни с there is или there are. There is a café near here — здесь рядом есть кафе. Is используем для одного предмета или того, что обычно нельзя посчитать, are — для нескольких предметов. Для отрицания можно добавить not после is/are, а в вопросе переставить их перед there. Например: There isn't any milk. Are there any chairs?",
+    "rule": "Начинай с there is/are, когда сообщаешь, что где-то что-то есть или появляется: There is a café nearby. Используй is с одним предметом и неисчисляемым словом, are — с несколькими: There is some water; There are two chairs. Для вопроса переставь is/are перед there: Is there a café? Для отрицания добавь not после формы be: There aren't any chairs.",
     "table": [
       [
         "Единственное",
@@ -1097,7 +1097,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Present Continuous",
     "subtitle": "Настоящее длительное",
-    "rule": "Если действие происходит прямо сейчас или временно продолжается в этот период, используй am/is/are + глагол с -ing. I read every day — привычка. I am reading now — читаю сейчас. Не забудь обе части конструкции: am и reading. Окончание -ing иногда меняет написание: make → making (убираем конечную e), run → running (удваиваем n), study → studying. В вопросе am/is/are идёт перед подлежащим.",
+    "rule": "Используй Present Continuous, когда действие идёт сейчас или ситуация временная: I am reading now; She is staying with friends this week. Собери форму из be + глагол с -ing: I am working, he is working, they are working. В вопросе перенеси am/is/are перед подлежащим; для отрицания добавь not после be. Не используй обычно Continuous с глаголами состояния вроде know: I know, не I am knowing.",
     "table": [
       [
         "Утверждение",
@@ -1251,7 +1251,7 @@ window.daliaGrammarLessons=[
     "category": "Местоимения",
     "title": "This / that / these / those",
     "subtitle": "Этот, тот, эти, те",
-    "rule": "Если показываешь на один предмет рядом, скажи this; на один дальше — that. Для нескольких предметов рядом — these, дальше — those. В русском расстояние тоже различается: «этот» и «тот». Эти слова могут стоять перед существительным (this phone) или заменять его (This is mine). Расстояние может быть не только физическим: that idea — та идея, о которой уже говорили.",
+    "rule": "Сначала определи число и расстояние: this — один предмет рядом, that — один подальше; these — несколько рядом, those — несколько подальше. Перед существительным они согласуются с ним: this book, those books. Если слово заменяет предмет, за ним часто идёт be: This is mine; Those are mine. Расстояние может быть и в разговоре: that idea — уже упомянутая идея.",
     "note": "Не соединяй this с множественным числом: this books — ошибка. Говори these books. Когда this/that сами обозначают один предмет, в Present Simple с be используются is; с these/those, обозначающими несколько предметов, — are.",
     "table": [
       [
@@ -1398,7 +1398,7 @@ window.daliaGrammarLessons=[
     "category": "Существительные",
     "title": "Possessive ’s",
     "subtitle": "Как сказать «книга Анны»",
-    "rule": "Чтобы показать, кому что принадлежит, часто добавляем 's к владельцу: Anna's book — книга Анны. У обычного множественного числа на -s ставим только апостроф: the students' books. Апостроф относится к владельцу, а не к предмету: Anna's books — несколько книг одной Анны; the girls' book — одна книга нескольких девочек.",
+    "rule": "Чтобы показать владельца, поставь апостроф у его имени, а потом назови предмет: Anna's book — книга Анны. У одного владельца добавляется 's; у обычного множественного числа, которое уже заканчивается на -s, — только апостроф: the girl's bag, the girls' bags. У неправильного множественного числа без -s добавляется 's: children's toys. Апостроф относится к владельцу, а не к вещи.",
     "note": "Не путай 's принадлежности с сокращением is. Anna's bag — сумка Анны, Anna's tired — Анна устала. Children не заканчивается на s, поэтому children's toys. Если владелец — один человек, имя которого заканчивается на s, обычно допустимо James's, а в некоторых стилях James'.",
     "table": [
       [
@@ -1549,7 +1549,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Imperatives",
     "subtitle": "Просьбы и инструкции",
-    "rule": "Когда даёшь инструкцию или просьбу, начинай с обычной формы глагола: Open the door. Подлежащее you обычно не пишут. Для запрета добавь Don't: Don't touch it. Please делает просьбу вежливее. Форма команды одинакова, обращаешься ли ты к одному человеку или к группе. Для отрицания с be тоже нужен don't: Don't be late.",
+    "rule": "Чтобы попросить или дать инструкцию, начни с начальной формы глагола; слово you обычно не нужно: Open the door. Для запрета поставь Don't перед глаголом: Don't touch it; перед be тоже: Don't be late. Please смягчает просьбу. Если предлагаешь сделать что-то вместе, используй Let's + начальная форма: Let's go.",
     "note": "Не добавляй to в начало обычной команды: To sit down — не повелительное предложение. Для совместного предложения можно Let's go — давай пойдём.",
     "table": [
       [
@@ -1705,7 +1705,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Always / usually / never",
     "subtitle": "Как часто что-то происходит",
-    "rule": "Наречия частоты показывают привычки: always — всегда, usually — обычно, often — часто, sometimes — иногда, never — никогда. Обычно они стоят перед обычным глаголом, но после am/is/are: I often read, she is often late. Если есть модальный или вспомогательный глагол, наречие частоты обычно стоит после первого помощника: I can often help; I have never seen it.",
+    "rule": "Наречия частоты показывают, как часто что-то происходит: always — всегда, usually — обычно, often — часто, sometimes — иногда, never — никогда. Перед обычным глаголом ставь наречие обычно перед ним: I often read. После be ставь его после глагола: She is often late. Если уже есть вспомогательный или модальный глагол, наречие обычно идёт после первого помощника: I have never seen it; I can often help. Never уже выражает отрицание, поэтому не добавляй don't.",
     "note": "Never уже содержит отрицание: I never smoke, а не I don't never smoke в стандартном английском. Sometimes может стоять и в начале предложения. Often и usually также могут стоять в начале или в других естественных позициях, в зависимости от акцента.",
     "table": [
       [
@@ -1856,7 +1856,7 @@ window.daliaGrammarLessons=[
     "category": "Существительные",
     "title": "Countable / uncountable",
     "subtitle": "Что можно посчитать",
-    "rule": "Book можно посчитать: one book, two books. Water, rice, information обычно считаются массой или общим понятием, поэтому не говорят two waters в нейтральном значении. Чтобы посчитать порции, назови единицу: two glasses of water. С исчисляемым существительным в единственном числе обычно нужен a/an, the или другое определяющее слово: a chair, my chair. С неисчисляемым нельзя использовать a/an в его обычном неисчисляемом значении: some advice.",
+    "rule": "С исчисляемыми предметами можно поставить число и форму множественного числа: one book, two books. Неисчисляемые слова называют вещество или понятие целиком: water, rice, information; в обычном значении перед ними не ставят число и a/an. Чтобы посчитать порции, добавь единицу: two glasses of water, a piece of advice. С одним исчисляемым предметом обычно нужен определитель: a chair, the chair или my chair.",
     "note": "Advice и information в английском обычно неисчисляемые, хотя по-русски «советы» и «сведения» могут считаться. Используй a piece of advice, some information. В кафе two waters может означать две порции или бутылки воды; это особый контекст, а не основное правило.",
     "table": [
       [
@@ -2008,7 +2008,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Past Simple",
     "subtitle": "Прошедшее простое",
-    "rule": "Когда рассказываешь о том, что произошло в законченном прошлом, используй Past Simple. I worked yesterday — я вчера работал. К обычным глаголам добавляем -ed, а неправильные меняют форму: go → went, see → saw. Для to be используются was и were. Прошедшее состояние тоже может быть выражено Past Simple: I was tired. Для обычного глагола используй did только в вопросе и отрицании; в утверждении ставь V2.",
+    "rule": "Используй Past Simple для действия или состояния, которое произошло и завершилось в прошлом: I worked yesterday; I was tired. У правильных глаголов обычно добавь -ed, неправильные запомни в форме V2: work → worked, go → went. В вопросе и отрицании поставь did/didn't, а смысловой глагол верни в начальную форму: Did you go? I didn't go. У be отдельные формы was/were: Was she there?",
     "table": [
       [
         "Утверждение",
@@ -2160,7 +2160,7 @@ window.daliaGrammarLessons=[
     "category": "Глаголы",
     "title": "Неправильные глаголы",
     "subtitle": "V1, V2, V3",
-    "rule": "У неправильных глаголов нужно запоминать три формы. V1 — обычная форма (go), V2 — действие в законченном прошлом (went), V3 — форма для Perfect или пассивных конструкций (gone). Лучше запоминать их в предложениях, а не только списком. Третья форма сама по себе не означает конкретное время: I have written, I had written, the letter was written. Время определяется всей конструкцией.",
+    "rule": "У неправильного глагола три формы: V1 — начальная (go), V2 — для законченного прошлого (went), V3 — после have/has/had и в пассиве (gone). Пример: I go every day; I went yesterday; I have gone home. V3 сама по себе не задаёт время: его показывает вся конструкция. Запоминай форму вместе с коротким предложением, чтобы понимать, где она нужна.",
     "table": [
       [
         "go",
@@ -2373,7 +2373,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Will / going to",
     "subtitle": "Будущее",
-    "rule": "О будущем можно сказать по-разному. Will часто используют для обещания, решения прямо сейчас или прогноза. Be going to — когда план уже есть или видны признаки будущего события. Present Continuous подходит для конкретных договорённостей: I'm meeting Tom at six. Задай себе вопрос: решаю сейчас, уже намеревался или договорился о конкретной встрече? Например: I'll call him (решение); I'm going to call him (намерение); I'm meeting him at six (договорённость).",
+    "rule": "Для будущего выбери конструкцию по смыслу. Will часто передаёт решение прямо сейчас, обещание или прогноз: I'll help you. Be going to — уже существующий план или заметный признак: I'm going to study; Look at the clouds — it's going to rain. Present Continuous часто используют для уже согласованной встречи: I'm meeting Tom at six. После will ставь начальную форму; перед going to нужен am/is/are.",
     "table": [
       [
         "will + V1",
@@ -2523,7 +2523,7 @@ window.daliaGrammarLessons=[
     "category": "Существительные",
     "title": "Much / many / some / any",
     "subtitle": "Количество",
-    "rule": "Сначала реши, можно ли посчитать предметы по одному. Books можно: many books, a few books. Water обычно нельзя: much water, a little water. Some означает некоторое количество, any часто встречается в вопросах и отрицаниях. A lot of подходит и для книг, и для воды. A few friends — несколько друзей; few friends — мало друзей. A little time — немного времени; little time — времени мало. Артикль a здесь меняет смысл.",
+    "rule": "Сначала определи, можно ли посчитать слово по одному. С исчисляемыми во множественном числе используй many/a few; с неисчисляемыми — much/a little: many books, a little time. Some часто обозначает некоторое количество и подходит для предложений угощения; any часто встречается в вопросах и отрицаниях: Would you like some tea? I don't have any tea. A few/a little — немного, обычно достаточно; few/little — мало, этого может не хватать. A lot of подходит к обоим типам.",
     "table": [
       [
         "many",
@@ -2683,7 +2683,7 @@ window.daliaGrammarLessons=[
     "category": "Прилагательные",
     "title": "Степени сравнения",
     "subtitle": "Bigger, more useful, the best",
-    "rule": "Если сравниваешь два предмета, нужна форма «больше/интереснее»: bigger, more interesting. Если выделяешь один среди группы — форма «самый»: the biggest, the most interesting. Короткие прилагательные часто получают -er/-est, длинные — more/most. У некоторых двусложных прилагательных возможны обе модели; не выбирай окончание только по числу букв. Частая модель: happy → happier → happiest, big → bigger → biggest. Для равенства используй as + прилагательное в обычной форме + as: as tall as me.",
+    "rule": "Для сравнения двух предметов используй сравнительную форму + than: bigger than, more useful than. Чтобы сказать, что предмет выделяется среди группы, используй the + превосходную форму: the biggest, the most useful. Короткие прилагательные часто получают -er/-est, длинные — more/most; есть исключения: good → better → the best. Равенство выражается схемой as + прилагательное + as: as tall as me. Не соединяй две модели: more bigger неверно.",
     "table": [
       [
         "small",
@@ -2846,7 +2846,7 @@ window.daliaGrammarLessons=[
     "category": "Глаголы",
     "title": "Can / must / should / have to",
     "subtitle": "Модальные глаголы",
-    "rule": "Can — умею или могу; should — стоит сделать; must — обязательно нужно; have to — приходится или необходимо. Эти слова показывают отношение к действию, а не само действие. Например, I can swim — я умею плавать; I should swim — мне стоит поплавать. Can/should/must не меняются по лицам, а вопрос обычно строится без do: Can she swim? Have to — отдельная конструкция, поэтому Does she have to work?",
+    "rule": "Can, must и should ставятся перед начальной формой глагола без to и не меняются с he/she/it: She can swim; He should rest. Can — умение или возможность, should — совет, must — сильная необходимость или запрет с mustn't. Have to устроено иначе: перед ним be не нужен, но форма меняется: she has to work; в вопросе нужен do/does: Does she have to work? Don't have to значит «не обязательно», а mustn't — «нельзя».",
     "table": [
       [
         "can + V1",
@@ -3009,7 +3009,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Порядок слов и вопросы",
     "subtitle": "Subject + verb + object",
-    "rule": "В обычном английском предложении сначала ставим того, кто действует, затем действие, затем объект: She likes music. В русском порядок гибче. В вопросе часто нужен помощник перед человеком: Does she like music? Если спрашиваем где, когда или что, это слово идёт первым. С be и модальными глаголами не нужен отдельный do: Is she ready? Can she swim? Если вопросительное слово является объектом, помощник обычно нужен: Who did you call?",
+    "rule": "В обычном утверждении порядок чаще всего такой: кто? + действие + что/кого?: She likes music. В вопросе с обычным глаголом поставь do/does/did перед подлежащим, а глагол оставь в начальной форме: Does she like music? Вопросительное слово ставь в начало: Where does she live? С be и модальными глаголами отдельный do не нужен: Is she ready? Can she swim? Если who само выполняет действие, do часто не нужен: Who called?",
     "table": [
       [
         "Утверждение",
@@ -3157,7 +3157,7 @@ window.daliaGrammarLessons=[
     "category": "Местоимения",
     "title": "Reflexive pronouns",
     "subtitle": "Myself, yourself, themselves",
-    "rule": "Когда действие возвращается к тому, кто его делает, используй myself, yourself, himself, herself, itself, ourselves, yourselves, themselves. She hurt herself — она поранилась. Эти формы также подчёркивают, что человек сделал что-то сам. Сравни She saw her (она увидела другую женщину) и She saw herself (она увидела себя). By myself означает «самостоятельно» или «в одиночестве», в зависимости от контекста.",
+    "rule": "Используй myself/herself/themselves, когда действие направлено на того же человека, который его выполняет: She hurt herself — она поранилась. Форма зависит от подлежащего: I → myself, he → himself, we → ourselves. Эти же слова могут подчеркнуть, что человек сделал что-то сам: I made it myself. После by myself значение обычно «самостоятельно» или «в одиночестве»; точный смысл даёт контекст.",
     "note": "Не говори I enjoyed me, если имеешь в виду себя: I enjoyed myself. Но для обычных действий вроде wash или dress возвратное местоимение часто не нужно.",
     "table": [
       [
@@ -3308,7 +3308,7 @@ window.daliaGrammarLessons=[
     "category": "Прилагательные",
     "title": "Too / enough",
     "subtitle": "Слишком или достаточно",
-    "rule": "Too означает «слишком»: too cold — слишком холодно. Enough означает «достаточно». После прилагательного enough ставится сзади: warm enough. Перед существительным — спереди: enough money. Для результата используй too + прилагательное + to + глагол: too tired to work; прилагательное + enough + to + глагол: old enough to drive.",
+    "rule": "Too означает «больше, чем нужно» и обычно несёт отрицательный смысл: too cold to swim — слишком холодно, чтобы плавать. Enough означает «достаточно»: после прилагательного оно стоит после него (warm enough), перед существительным — перед ним (enough time). Для действия используй схемы too + прилагательное + to do и прилагательное + enough + to do: too tired to work; old enough to drive.",
     "note": "Very cold — просто очень холодно, too cold — холоднее, чем нужно. Не переставляй enough перед прилагательным: old enough, а не enough old.",
     "table": [
       [
@@ -3459,7 +3459,7 @@ window.daliaGrammarLessons=[
     "category": "Глаголы",
     "title": "Used to",
     "subtitle": "Привычки в прошлом",
-    "rule": "Used to + начальная форма описывает прежнюю привычку или состояние, которого теперь обычно нет. I used to live here — раньше я жил здесь. Это не просто разовое событие. Сравни I used to work late — раньше я работал допоздна, и I'm used to working late — я привык работать допоздна. Во второй конструкции to — предлог, после него нужен -ing или существительное.",
+    "rule": "Used to + начальная форма описывает прежнюю привычку или состояние, которых сейчас обычно уже нет: I used to live here. Это не одно отдельное событие. В вопросах и отрицаниях с did используй use to: Did you use to live here? I didn't use to live here. Не путай с be used to — «быть привычным»: I'm used to working late; после этого to ставится существительное или -ing.",
     "note": "В стандартной учебной письменной речи после did/didn't используй use to: Did you use to live here? В реальной речи встречается и did used to, но для экзамена лучше use to. Не путай с be used to — быть привыкшим: I'm used to working late.",
     "table": [
       [
@@ -3609,7 +3609,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Present Simple vs Continuous",
     "subtitle": "Привычка или процесс сейчас",
-    "rule": "Present Simple описывает привычку или факт: I work here. Present Continuous описывает действие сейчас или временную ситуацию: I'm working from home this week. Выбирай по смыслу, а не только по слову now. Сравни She lives in London (обычное место жительства) и She's living with friends this month (временное жильё). Оба предложения могут описывать настоящее.",
+    "rule": "Оба времени говорят о настоящем, но отвечают на разные вопросы. Present Simple описывает привычку или обычный факт: She lives in London. Present Continuous показывает действие сейчас или временную ситуацию: She's living with friends this month. Выбирай по смыслу, а не только по слову now. С глаголами состояния, например know и want, обычно используй Simple: I know the answer.",
     "note": "Глаголы состояния вроде know, want, believe обычно идут в Simple. Некоторые глаголы меняют смысл: I think you're right — мнение, I'm thinking about it — процесс размышления.",
     "table": [
       [
@@ -3770,7 +3770,7 @@ window.daliaGrammarLessons=[
     "category": "Предлоги",
     "title": "To / into / out of / across",
     "subtitle": "Предлоги движения",
-    "rule": "To показывает направление к месту, into — движение внутрь, out of — наружу, across — с одной стороны на другую, through — сквозь пространство. I walked to the park — я пешком пошёл в парк; I walked into the room — вошёл в комнату. Across the street — через улицу с одной стороны на другую; along the street — вдоль улицы; through the tunnel — через внутреннее пространство туннеля.",
+    "rule": "Выбирай предлог по направлению движения: to — к месту или до него (walk to the park), into — внутрь (walk into a room), out of — изнутри наружу (get out of a car), across — с одной стороны на другую (walk across the street), through — сквозь пространство (go through a tunnel), along — вдоль (walk along a river). С home после go обычно не нужен to: go home.",
     "note": "С home после go обычно нет to: go home. In и on чаще обозначают положение, into и onto подчёркивают движение, хотя в реальной речи варианты иногда пересекаются.",
     "table": [
       [
@@ -3919,7 +3919,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Present Perfect",
     "subtitle": "Настоящее совершенное",
-    "rule": "Present Perfect связывает прошлое с настоящим. I lost my keys yesterday — рассказываю о вчерашнем событии. I have lost my keys — важно, что ключей сейчас нет. Это время также подходит для жизненного опыта без указания завершённого момента и ситуаций, которые продолжаются до сих пор. Формула have/has + третья форма глагола. В американском английском в некоторых ситуациях с недавним результатом также употребляется Past Simple. Вопрос образуется перестановкой have/has: Have you seen it? Отрицание — have/has + not + V3. Been to обычно означает опыт посещения, gone to часто подразумевает, что человек ушёл и ещё не вернулся.",
+    "rule": "Present Perfect строится как have/has + V3 и связывает прошлое с настоящим. Используй его, когда важен нынешний результат (I've lost my keys — сейчас их нет), жизненный опыт без точной даты (Have you ever been there?) или ситуация, которая продолжается до сих пор (I've lived here for five years). Если называешь завершённый момент прошлого — yesterday, last year — обычно нужен Past Simple. Been to чаще говорит об опыте посещения, gone to — что человек ушёл и ещё не вернулся.",
     "table": [
       [
         "Утверждение",
@@ -4073,7 +4073,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Past Continuous",
     "subtitle": "Прошедшее длительное",
-    "rule": "Представь кадр из прошлого: в тот момент действие уже шло. Для такого фона нужен Past Continuous: was/were + -ing. I was cooking when you called — готовка уже происходила, когда раздался звонок. Сам звонок — отдельное событие в Past Simple. Два одновременных процесса тоже могут быть в Past Continuous: I was cooking while she was studying. When и while сами по себе не определяют время.",
+    "rule": "Past Continuous показывает, что действие уже шло в конкретный момент прошлого. Форма: was/were + глагол с -ing: I was cooking at eight. Часто это «фон», на котором произошло короткое событие в Past Simple: I was cooking when you called. Два параллельных процесса тоже могут быть в Continuous: I was cooking while she was studying. Слова when и while сами по себе не выбирают время — смотри, что именно хочешь показать.",
     "table": [
       [
         "Утверждение",
@@ -4229,7 +4229,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Zero / First / Second Conditional",
     "subtitle": "Условные предложения",
-    "rule": "Если в условии говорится о законе или привычном результате — Zero: If you heat ice, it melts. Если речь о возможном будущем — First: If it rains, I'll stay home. Если воображаешь маловероятное или нереальное сейчас или в будущем — Second: If I had more time, I would travel. Past в Second показывает дистанцию от реальности, а не обязательно прошлое. Сравни If I have time, I'll help (помощь реально возможна) и If I had time, I'd help (говорящий представляет условие как нереальное или менее вероятное).",
+    "rule": "Выбери условную модель по тому, насколько ситуация реальна. Zero: закономерность — If you heat ice, it melts. First: возможное будущее — If it rains, I'll stay home; после if обычно Present Simple, не will. Second: воображаемая или маловероятная ситуация сейчас/в будущем — If I had time, I'd travel. Past в этой модели показывает дистанцию от реальности, а не прошедшее время.",
     "table": [
       [
         "0",
@@ -4386,7 +4386,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Passive Voice",
     "subtitle": "Пассивный залог",
-    "rule": "Когда важнее предмет, с которым что-то сделали, а не тот, кто это сделал, используй пассивный залог. Someone built the bridge — кто-то построил мост. The bridge was built — мост построили. По-русски часто переводим без указания исполнителя. Формула: be в нужном времени + V3. Объект активного предложения становится подлежащим пассивного. Сравни They clean the room every day и The room is cleaned every day. Не все глаголы допускают пассивный залог.",
+    "rule": "Используй пассив, когда важнее то, что произошло с предметом, чем исполнитель: Someone built the bridge → The bridge was built. Сделай предмет подлежащим и поставь be в нужном времени + V3: is cleaned, was built, will be sent. Чтобы назвать исполнителя, добавь by: The letter was written by Ana. Не каждый глагол допускает пассив; например, у arrive обычно нет прямого объекта.",
     "table": [
       [
         "Present Simple",
@@ -4540,7 +4540,7 @@ window.daliaGrammarLessons=[
     "category": "Глаголы",
     "title": "Gerund / infinitive",
     "subtitle": "Когда использовать -ing, а когда to",
-    "rule": "Когда после одного глагола идёт другой, английский не всегда строит его одинаково. Enjoy reading — люблю читать, want to read — хочу читать. Выбор часто зависит от первого слова: enjoy, avoid, finish требуют -ing; want, decide, hope — to + начальная форма. После предлога обычно ставим -ing. Полезно учить первое слово сразу с моделью: enjoy doing, decide to do, be interested in doing. Например, remember to lock the door — не забыть запереть дверь, remember locking the door — помнить, как запирал её.",
+    "rule": "После одного глагола следующий может иметь форму -ing или to + начальная форма — это часто зависит от первого глагола. После enjoy/avoid обычно -ing: enjoy reading; после want/decide — to do: want to read. После предлога ставь -ing: interested in learning. Иногда форма меняет смысл: stop smoking — бросить курить; stop to smoke — остановиться, чтобы покурить. Учись запоминать глагол вместе с его моделью.",
     "table": [
       [
         "enjoy / avoid / finish",
@@ -4686,7 +4686,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Relative clauses",
     "subtitle": "Как соединять предложения через «который»",
-    "rule": "Вместо двух отдельных предложений можно связать их через «который»: The man who lives here is a doctor. Who — для людей, which — для вещей, that — для людей и вещей, когда уточняем, о ком или о чём речь. Whose означает «чей». Если относительное местоимение само выполняет действие, опустить его нельзя: the man who called me. Если действие выполняет другое подлежащее, возможно the man I called.",
+    "rule": "Relative clause добавляет информацию о человеке или предмете: The man who lives here is a doctor. Who относится к людям, which — к предметам, that часто подходит для уточняющей информации о тех и других; whose означает «чей». Если местоимение само выполняет действие, его нельзя опустить: the man who called. Если оно — объект действия, в уточняющей части без запятых его часто можно опустить: the book (that) I bought. Для дополнительной, необязательной информации используй запятые и не ставь that.",
     "table": [
       [
         "who",
@@ -4847,7 +4847,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Present Perfect vs Past Simple",
     "subtitle": "Опыт сейчас или завершённое прошлое",
-    "rule": "I saw that film yesterday — событие помещено во вчера. I've seen that film — важен опыт, время не указано. Present Perfect связывает прошлое с настоящим; Past Simple рассказывает о завершённом прошлом. Сначала спроси: помещаю ли я событие в законченный период или говорю об опыте/состоянии до настоящего? Сравни I lived there for five years (период в прошлом) и I've lived there for five years (живу до сих пор).",
+    "rule": "Оба времени говорят о прошлом, но связывают его с настоящим по-разному. Past Simple ставит событие в завершённое время: I saw her yesterday. Present Perfect сообщает об опыте, результате сейчас или периоде до настоящего без точной даты: I've seen her before. Если называешь yesterday, last week или другой законченный момент, выбирай Past Simple. С today возможны оба времени — выбор зависит от смысла и от того, завершён ли период.",
     "note": "Не выбирай время только по русскому переводу: оба могут звучать как «видел». Today может сочетаться с обоими в зависимости от смысла. В американском английском Past Simple чаще встречается с just/already.",
     "table": [
       [
@@ -4998,7 +4998,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Future time clauses",
     "subtitle": "Будущее после when, until, as soon as",
-    "rule": "В придаточной части времени после when, until, as soon as, before обычно не ставят will, даже если событие произойдёт завтра. I'll call when I arrive — позвоню, когда приеду. Главная часть может содержать will. Иногда вместо Present Simple используется Present Perfect, чтобы подчеркнуть завершение: I'll call when I've finished. Правило касается именно придаточного времени: When she arrives, we'll eat. В прямом вопросе When will she arrive? и косвенном I wonder when she will arrive будущее с will нормально.",
+    "rule": "После when, until, as soon as и before в придаточной части о будущем обычно используй Present Simple, хотя событие ещё впереди: I'll call when I arrive. Will остаётся в главной части. Иногда подходит Present Perfect, если важно сначала завершить действие: I'll call when I've finished. Но в прямом или косвенном вопросе will допустим: When will she arrive? I wonder when she will arrive.",
     "note": "Когда when вводит не временное условие, а вопрос, will возможен: I don't know when he will arrive. Сравни смысл: «когда приедет» как вопрос и как момент действия.",
     "table": [
       [
@@ -5158,7 +5158,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Question tags",
     "subtitle": "Вопросы-хвостики",
-    "rule": "Чтобы попросить подтверждение, добавь короткий вопрос в конце: You're tired, aren't you? В обычном подтверждающем вопросе после утверждения используется отрицательный хвостик, после отрицания — положительный. Помощник зависит от времени. В хвостике повторяется подходящий помощник, а вместо существительного используется местоимение: Tom is here, isn't he? Интонация может показать реальный вопрос или ожидание согласия.",
+    "rule": "Question tag — короткий хвостик, который просит подтвердить мысль. После обычного утверждения хвостик чаще отрицательный; после отрицания — положительный: You're ready, aren't you? You aren't ready, are you? Повтори вспомогательный глагол или be, а существительное замени местоимением. Если помощника нет, используй do/does/did. Особая форма: I'm right, aren't I? Интонация покажет, спрашиваешь ли ты по-настоящему или ждёшь согласия.",
     "note": "I am right, aren't I? — особая форма. Если в утверждении нет помощника, используй do/does/did: She works here, doesn't she? Положительный хвостик после утверждения тоже возможен, например для удивления или уточнения новой информации. Здесь тренируем обычную модель с противоположной полярностью. Amn't I встречается в некоторых региональных вариантах, но aren't I — общеупотребительная форма.",
     "table": [
       [
@@ -5309,7 +5309,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Indirect questions",
     "subtitle": "Вежливые косвенные вопросы",
-    "rule": "Вместо Where is the station? можно сказать Could you tell me where the station is? Внутри косвенного вопроса порядок как в утверждении: the station is. Если вопрос да/нет, используй if или whether. Сравни Where does she work? и Do you know where she works? Внутри вложенной части do исчезает, а окончание -s возвращается к works.",
+    "rule": "Косвенный вопрос звучит мягче: Where is the station? → Could you tell me where the station is? Внутри него порядок слов как в обычном утверждении: сначала подлежащее, затем глагол; do/does/did обычно исчезает. В вопросе да/нет добавь if или whether: Do you know if she is home? Важно: после вводной фразы весь вопросительный порядок не сохраняется — не говори where is the station внутри косвенного вопроса.",
     "note": "Не переноси do/does/did из прямого вопроса внутрь косвенного: Do you know where she lives? Но вопросительная форма внешней части сохраняется. Do/does/did внутри косвенной части возможны для особого смыслового усиления, но не как обязательный показатель вопроса.",
     "table": [
       [
@@ -5461,7 +5461,7 @@ window.daliaGrammarLessons=[
     "category": "Глаголы",
     "title": "Phrasal verbs: word order",
     "subtitle": "Порядок слов во фразовых глаголах",
-    "rule": "Некоторые фразовые глаголы допускают разделение: turn off the light или turn the light off. Если объект — местоимение, оно обязательно между частями: turn it off. Но look after не разделяется: look after him. С разделяемым глаголом существительное допускает два порядка, но короткое объектное местоимение только один: pick up the bag / pick the bag up / pick it up.",
+    "rule": "У фразового глагола частица может стоять рядом с глаголом или после объекта. С существительным часто возможны оба порядка: turn off the light / turn the light off. Если объект — короткое местоимение, поставь его между глаголом и частицей: turn it off; не turn off it. У некоторых фразовых глаголов порядок фиксирован, а значение меняется, поэтому учи глагол с примером.",
     "note": "Не все глаголы можно разделять. Изучай конкретное сочетание вместе с примером. Look him after — ошибка; pick him up — правильно.",
     "table": [
       [
@@ -5609,7 +5609,7 @@ window.daliaGrammarLessons=[
     "category": "Прилагательные",
     "title": "So / such",
     "subtitle": "Такой, настолько",
-    "rule": "So усиливает прилагательное или наречие: so beautiful, so quickly. Such усиливает группу с существительным: such a beautiful day, such good news. Если существительное исчисляемое и одно, нужен a/an после such. Для результата обе модели могут продолжаться через that: It was so cold that we stayed home; It was such a cold day that we stayed home.",
+        "rule": "So обычно усиливает прилагательное или наречие: so tired, so quickly. Such усиливает существительное или группу с существительным: such a useful book, such good advice. С исчисляемым предметом в единственном числе схема такая: such + a/an + (прилагательное) + существительное. Чтобы показать результат, добавь that: It was so cold that we went inside; It was such a cold day that we went inside.",
     "note": "So many, so much, so few, so little — особые сочетания. Не говори so a good idea: such a good idea или so good an idea в формальном стиле.",
     "table": [
       [
@@ -5761,7 +5761,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Past Perfect",
     "subtitle": "Предпрошедшее",
-    "rule": "Это способ посмотреть ещё дальше назад из прошлого. When I arrived, she had left — сначала она ушла, потом я приехал. Past Perfect подчёркивает, что действие произошло до выбранного момента в прошлом. Формула: had + V3 для всех лиц. Удобно нарисовать мысленную линию времени: уход → мой приезд → настоящее. Had left относится к первому событию, arrived — ко второму.",
+    "rule": "Past Perfect показывает, что одно действие случилось раньше другого события в прошлом: She had left before I arrived. Формула одна для всех лиц: had + V3. На линии времени это «прошлое до другого прошлого»: сначала она ушла, потом я приехал. Используй форму, когда порядок событий важно подчеркнуть; если последовательность уже ясна и акцент не нужен, часто достаточно Past Simple.",
     "table": [
       [
         "Утверждение",
@@ -5916,7 +5916,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Reported Speech",
     "subtitle": "Косвенная речь",
-    "rule": "Когда пересказываешь чужие слова, часто нужно изменить точку отсчёта. She said, 'I am busy' → She said she was busy. При пересказе в прошлом время часто сдвигается назад, а местоимения, here/there и today/that day меняются по ситуации. Если факт всё ещё актуален, сдвиг времени не всегда нужен. При пересказе общего или косвенного вопроса не сохраняется вопросительный порядок: She asked if I was ready. Утверждение можно вводить через that, которое часто опускается.",
+    "rule": "Reported Speech передаёт чужие слова без точной цитаты: “I am busy” → She said she was busy. Если вводный глагол в прошлом, время часто сдвигается на шаг назад; также меняются местоимения и слова вроде here/today — по ситуации. Если сообщаемый факт всё ещё верен, сдвиг не всегда нужен. В косвенном вопросе порядок становится обычным: She asked if I was ready, не if was I ready.",
     "table": [
       [
         "am/is → was",
@@ -6072,7 +6072,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Present Perfect Continuous",
     "subtitle": "Длительное действие до настоящего",
-    "rule": "Это время показывает процесс, который тянулся до настоящего момента или только что закончился с заметным результатом. I've been waiting for an hour — я жду уже час. Формула: have/has been + -ing. Present Perfect Simple чаще отвечает на вопрос о результате или количестве, Continuous — о процессе и длительности. Форма не гарантирует, что процесс продолжается прямо сейчас: Your hands are dirty. Have you been painting? Возможно, человек только что закончил красить.",
+    "rule": "Present Perfect Continuous строится как have/has been + глагол с -ing. Он подчёркивает процесс или его длительность до настоящего момента: I've been waiting for an hour. Иногда действие только что закончилось, но виден результат: Your hands are dirty — have you been painting? Сравни с Present Perfect Simple: он чаще выделяет результат или количество, а Continuous — сам процесс.",
     "table": [
       [
         "Утверждение",
@@ -6226,7 +6226,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Third / Mixed Conditional",
     "subtitle": "Нереальные условия в прошлом",
-    "rule": "Third Conditional позволяет представить другое прошлое: If I had studied, I would have passed — если бы я учился, я бы сдал. Но события уже произошли иначе. Mixed Conditional связывает разные моменты: прошлое условие → результат сейчас или постоянное нереальное состояние → результат в прошлом. Возможный результат можно также выражать could have или might have, в зависимости от смысла. Сравни If I had studied, I'd have passed (прошлый результат) и If I had studied, I'd know more now (результат сейчас). В смешанном условии формы выбираются отдельно для каждой точки времени.",
+    "rule": "Third Conditional воображает другой исход уже завершившегося прошлого: If I had studied, I would have passed — но на самом деле я не учился достаточно и не сдал. Схема: if + had + V3; would have + V3. Mixed Conditional соединяет прошлую причину с результатом сейчас (If I had studied, I would know more now) или нынешнее состояние с прошлым результатом. Выбирай форму результата по времени, о котором говоришь.",
     "table": [
       [
         "Third",
@@ -6392,7 +6392,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Future Continuous",
     "subtitle": "Процесс в будущем",
-    "rule": "Will be + -ing показывает, что действие будет идти в определённый момент будущего: at eight tomorrow I'll be working. Мы как будто смотрим на один кадр из будущего. Эта форма также подходит для нейтрального вопроса о планах. Future Continuous также может описывать ожидаемый ход событий: I'll be seeing Tom tomorrow anyway. В вопросе will ставится перед подлежащим, be и -ing остаются на своих местах.",
+    "rule": "Future Continuous — will be + глагол с -ing. Используй его, чтобы сказать, что действие будет идти в определённый момент будущего: At eight tomorrow, I'll be working. Представь «кадр» из будущего: важен процесс именно в это время, а не то, закончится ли он. Форма также помогает нейтрально спросить о планах: Will you be using the car tonight?",
     "note": "Не путай I'll work — буду работать, с I'll be working at eight — в восемь буду в процессе работы. После will be нужен -ing.",
     "table": [
       [
@@ -6550,7 +6550,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Future Perfect",
     "subtitle": "Результат к моменту в будущем",
-    "rule": "Will have + V3 показывает результат или состояние к будущему моменту. By Friday I'll have finished — к пятнице я уже закончу. By указывает срок: не позднее пятницы. Для состояния, продолжающегося до этого момента, тоже возможен Future Perfect: By June, I will have known her for ten years. Сравни At six I'll be writing the report (в шесть буду писать) и By six I'll have written the report (к шести уже напишу).",
+    "rule": "Future Perfect — will have + V3. Он показывает, что к указанному моменту в будущем действие уже завершится или состояние будет длиться заданное время: By Friday, I'll have finished; By June, I'll have known her for ten years. By задаёт крайний срок — «к этому времени». Сравни: at six I'll be writing (в шесть буду писать) и by six I'll have written (к шести уже напишу).",
     "note": "Не путай by Friday — к пятнице, и until Friday — до пятницы. Future Perfect выделяет результат к моменту, Future Continuous — процесс в этот момент.",
     "table": [
       [
@@ -6709,7 +6709,7 @@ window.daliaGrammarLessons=[
     "category": "Времена",
     "title": "Past Perfect Continuous",
     "subtitle": "Процесс до момента в прошлом",
-    "rule": "Had been + -ing показывает, сколько длился процесс до другого момента в прошлом. I had been waiting for an hour when she arrived — к её приходу я ждал уже час. В отличие от Past Perfect Simple, здесь акцент на процессе. Процесс мог закончиться незадолго до прошлого момента: He was out of breath because he had been running. Важна связь процесса с состоянием в прошлом, а не его обязательное продолжение.",
+    "rule": "Past Perfect Continuous — had been + глагол с -ing. Он показывает процесс и его длительность до другого момента в прошлом: I had been waiting for an hour when she arrived. Сначала я ждал, затем она пришла. Форма также объясняет прошлое состояние через предшествовавшее действие: He was out of breath because he had been running. Акцент здесь на процессе, а не только на готовом результате.",
     "note": "Had been не меняется по лицам. Глаголы состояния обычно не используют в Continuous: I had known her for years, а не had been knowing.",
     "table": [
       [
@@ -6865,7 +6865,7 @@ window.daliaGrammarLessons=[
     "category": "Глаголы",
     "title": "Modal deduction",
     "subtitle": "Must, might, can't: выводы",
-    "rule": "Must be — очень вероятный вывод по признакам, might/may/could be — возможность, can't be — уверенность, что это невозможно. He must be tired — должно быть, он устал. Это не приказ и не обязанность. Степень уверенности выражается словами, а не фиксированными процентами. Сравни She must be home (сильный вывод) и She might be home (возможность).",
+    "rule": "Модальные глаголы помогают сделать вывод по признакам, а не выразить обязанность. Must be — говорящий считает это очень вероятным; might/may/could be — это возможно; can't be — говорящий считает это почти невозможным: She must be home; she might be home; she can't be home. О прошлом говори по схеме modal + have + V3: must have left, might have forgotten. Это степень уверенности, а не точный процент.",
     "note": "Mustn't обычно означает запрет, а can't be — отрицательный вывод. Для предположений о прошлом используется have + V3: must have left. Can't be — вывод о невозможности, а не абсолютное доказательство. В некоторых контекстах встречается must not в значении отрицательного предположения.",
     "table": [
       [
@@ -7019,7 +7019,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Wish / if only",
     "subtitle": "Желание изменить реальность",
-    "rule": "I wish I knew — жаль, что я не знаю; форма Past показывает нереальное настоящее. I wish I had studied — жаль, что не учился; Past Perfect относится к прошлому. I wish you would stop — желание, чтобы поведение изменилось. If only выражает более сильное сожаление или желание: If only I had more time. Для желания иметь способность употребляется could: I wish I could swim.",
+    "rule": "После wish форма показывает, о каком сожалении или желании речь. I wish I knew — жаль, что сейчас не знаю; Past Simple здесь относится к нереальному настоящему. I wish I had studied — сожаление о прошлом; используй Past Perfect. I wish you would stop — хочется, чтобы чьё-то поведение изменилось. Если речь о способности, подойдет could: I wish I could swim. If only передаёт то же желание, но звучит сильнее.",
     "note": "Для реальной надежды используй hope: I hope she comes. Wish с would часто выражает желание изменения или недовольство; для своего состояния обычно wish + Past. Для нереального настоящего с be часто используют were, а was распространено в менее формальной речи: I wish I were/was there.",
     "table": [
       [
@@ -7169,7 +7169,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Have / get something done",
     "subtitle": "Услуга: кто-то делает за тебя",
-    "rule": "I had my hair cut — мне подстригли волосы. Have/get + объект + V3 показывает, что действие выполняет другой человек по твоей просьбе или что с объектом что-то случилось. I cut my own hair — я сам подстриг себе волосы. Сравни I repaired my car (ремонтировал сам), I had my car repaired (организовал ремонт), I had a mechanic repair my car (назван исполнитель).",
+    "rule": "Have/get something done означает, что ты организовал услугу или что другой человек выполнил действие: I had my hair cut — меня подстригли. Схема: have/get + предмет + V3. Сравни с активным действием: I cut my hair — я подстригся сам; I had my hair cut — стрижку сделал кто-то. Можно назвать исполнителя через дополнительную конструкцию: I had a mechanic repair the car.",
     "note": "Have someone do something — попросить конкретного человека сделать что-то; get someone to do something — уговорить или организовать. Это не та же конструкция, что have something done. Необязательно речь об услуге: I had my phone stolen — у меня украли телефон, без моего желания.",
     "table": [
       [
@@ -7316,7 +7316,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Participle clauses",
     "subtitle": "Обороты с -ing и V3",
-    "rule": "Вместо отдельного придаточного можно использовать оборот: Walking home, I saw Tom — идя домой, я увидел Тома. -ing обычно выражает активное действие, V3 — пассивное: Written in 1900, the book is still popular. Having + V3 явно отмечает более раннее действие: Having finished the report, she left. У обычного -ing-оборота временная связь зависит от контекста.",
+    "rule": "Причастный оборот сжимает придаточное и связывает его с главным предложением: Walking home, I saw Tom — когда я шёл домой, я увидел Тома. Форма -ing обычно показывает активное действие, V3 — действие, которое выполнили над предметом: Written in 1900, the book is still popular. Having + V3 подчёркивает, что действие завершилось раньше: Having finished, she left. Исполнитель оборота должен совпадать с подлежащим главной части.",
     "note": "В обычных оборотах без собственного подлежащего его подразумеваемое подлежащее совпадает с подлежащим главной части. Это относится и к пассивным оборотам. Walking home, the rain started — ошибка: дождь не шёл домой. Перефразируй: While I was walking home, it started to rain.",
     "table": [
       [
@@ -7469,7 +7469,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Reduced relative clauses",
     "subtitle": "Сокращённые придаточные с who/which",
-    "rule": "The man who is standing there → the man standing there. The book that was written in 1900 → the book written in 1900. Убираем относительное местоимение и соответствующую форму be, если смысл сохраняется. Активные обороты обычно используют -ing, пассивные — V3. Проверяй, что оборот относится именно к соседнему существительному: the documents sent yesterday — документы, отправленные вчера; sent не является здесь главным сказуемым.",
+    "rule": "Relative clause можно сократить, если относительное местоимение соединено с be и смысл остаётся ясным: the man who is standing → the man standing; the book that was written → the book written. Для активного действия обычно оставь -ing, для пассивного — V3. Проверь, что короткий оборот описывает существительное рядом: the documents sent yesterday — документы, которые отправили вчера.",
     "note": "Не сокращай механически любое придаточное. The man who called me yesterday не всегда равно the man calling me yesterday: меняется смысл действия. Проверяй время и значение. Не путай сокращённую форму с полным предложением: The man standing there is my uncle, но The man is standing there — самостоятельное утверждение.",
     "table": [
       [
@@ -7620,7 +7620,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Inversion",
     "subtitle": "Обратный порядок слов для акцента",
-    "rule": "В формальном или выразительном английском отрицательные и ограничительные обороты в начале предложения часто меняют порядок слов. I have never seen this → Never have I seen this. Вспомогательный глагол ставится перед подлежащим, хотя предложение не становится вопросом. Это позволяет выделить never, rarely, only then и подобные обороты. Если оборот Not until ... вынесен вперёд, инверсия возникает в главной части: Not until I got home did I notice the mistake. В части I got home порядок обычный.",
+    "rule": "В обычном утверждении подлежащее стоит перед вспомогательным глаголом: I have never seen this. Если ограничительное или отрицательное выражение вынести в начало, в формальном стиле вспомогательный глагол ставится перед подлежащим: Never have I seen this. Это не вопрос, а способ выделить оборот. Сравни: Not until I got home did I notice the mistake — инверсия в главной части, но обычный порядок внутри части после until.",
     "table": [
       [
         "Never",
@@ -7777,7 +7777,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Hedging & modal perfect",
     "subtitle": "Осторожные выводы и предположения о прошлом",
-    "rule": "Не каждое предположение стоит выдавать за факт. В научной, деловой и обычной речи may/might/could, seems to и it appears that показывают степень уверенности. Для предположений о прошлом используется модальный глагол + have + V3: might have forgotten — возможно, забыл; must have forgotten — должно быть, забыл. Сравни The results prove X и The results may suggest X. Второй вариант ограничивает силу вывода, если доказательств недостаточно. Не усиливай предположение до факта.",
+    "rule": "Hedging помогает не выдавать предположение за доказанный факт. May, might, could, seems to и it appears that смягчают утверждение: The results may suggest a link — данные могут указывать на связь. Для осторожного вывода о прошлом используй модальный глагол + have + V3: might have forgotten. Must have forgotten выражает более уверенный вывод. Выбирай формулировку по силе доказательств, а не превращай вероятность в факт.",
     "table": [
       [
         "may / might + V1",
@@ -7926,7 +7926,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Mandative subjunctive",
     "subtitle": "Требования и рекомендации",
-    "rule": "После suggest, recommend, insist, demand в значении требования можно использовать that + обычную форму глагола для всех лиц: I suggest that he go. В британском английском также обычен should: I suggest that he should go. Эта модель называется mandative subjunctive: форма не меняется даже с he/she/it, а отрицание строится через not + V1: They requested that he not leave.",
+    "rule": "После suggest, recommend, insist и demand в значении предложения или требования можно использовать that + начальную форму глагола: They insisted that he leave. Форма не получает -s даже после he/she/it; отрицание — not + начальная форма: They requested that he not leave. В британском английском часто встречается вариант с should: They suggested that he should leave. Это не обычный рассказ о факте, а рекомендация или требование.",
     "note": "He go здесь не ошибка: это особая форма для предложения или требования. Но insist может означать утверждение факта: She insisted that she was right — она настаивала, что права.",
     "table": [
       [
@@ -8077,7 +8077,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Conditional inversion",
     "subtitle": "Условия без if",
-    "rule": "В формальном стиле некоторые if-условия можно выразить инверсией: If I had known → Had I known; If I were you → Were I you; If you should need help → Should you need help. Это сокращает ввод условия и звучит официальнее. Сохраняй время и форму результата при преобразовании. Had I known соответствует If I had known; Were he to resign соответствует If he were to resign.",
+    "rule": "В формальном стиле некоторые условные предложения можно начать без if, поменяв местами вспомогательный глагол и подлежащее: If I had known → Had I known; If I were you → Were I you; If you should need help → Should you need help. Смысл и время остаются теми же. Инверсия заменяет только if-часть; результат условия сохраняет подходящую форму: Had I known, I would have called.",
     "note": "Не применяй инверсию к любому if. If it rains нельзя превращать в Rains it. Используй конструкции с had, were или should. В отрицании not обычно после подлежащего: Had I not known.",
     "table": [
       [
@@ -8228,7 +8228,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Ellipsis and substitution",
     "subtitle": "Как не повторять слова",
-    "rule": "В английском часто опускают то, что уже понятно: I can swim and she can too. Во второй части swim опущено после can, потому что действие уже известно. Do so заменяет действие, one/ones — повторяемое исчисляемое существительное. Это делает речь естественнее. Сравни She likes tea and I do too — do заменяет like tea. В She can swim and I can too остаётся модальный глагол can, а swim опускается.",
+    "rule": "Чтобы не повторять уже понятные слова, английский часто опускает действие или заменяет его. I can swim and she can too — после can не повторяем swim. Do so может заменить ранее названное действие; one/ones заменяют исчисляемое существительное: I need a pen — take this one. Опускай только то, что слушатель легко восстановит из предыдущей части, иначе фраза станет непонятной.",
     "note": "Выбирай заместитель по структуре. One/ones заменяет предмет, не вещество в общем смысле; so может заменять содержание мысли: I think so. Не оставляй пропуск, если смысл неясен. После отрицания «тоже не» обычно either, а не too: I can't swim either.",
     "table": [
       [
@@ -8381,7 +8381,7 @@ window.daliaGrammarLessons=[
     "category": "Глаголы",
     "title": "Emphatic do",
     "subtitle": "Как подчеркнуть, что это правда",
-    "rule": "Do, does и did можно добавить в утвердительное предложение для акцента: I do understand — я действительно понимаю. She does care — ей действительно не всё равно. Did подчёркивает факт прошлого: I did call you. Эта конструкция уместна, когда опровергаешь сомнение или усиливаешь утверждение: You didn't call! — I did call. В нейтральном сообщении дополнительное do не обязательно.",
+    "rule": "В утвердительном предложении do/does/did можно поставить перед начальной формой глагола, чтобы подчеркнуть правдивость или возразить: I do understand; She does care; I did call you. С he/she/it в настоящем используй does, в прошлом — did. После помощника глагол остаётся в начальной форме: does care, did call. В нейтральном сообщении без акцента дополнительный помощник не нужен.",
     "note": "После emphatic do/does/did основной глагол в начальной форме. С be и обычными модальными глаголами акцент обычно передаётся ударением: I AM ready, а не I do am ready.",
     "table": [
       [
@@ -8527,7 +8527,7 @@ window.daliaGrammarLessons=[
     "category": "Существительные",
     "title": "Nominalisation",
     "subtitle": "Как превратить действие в понятие",
-    "rule": "В формальной речи действие иногда выражают существительным: The company decided → the company's decision. Это помогает связывать идеи и строить компактные сообщения: the increase in prices — рост цен. Но не нужно превращать каждый глагол в существительное. При переходе к существительному проверь артикль, предлог и того, кто выполнял действие: They rejected the proposal → their rejection of the proposal. Не теряй важную информацию об исполнителе.",
+        "rule": "Nominalisation превращает действие или качество в существительное: decide → decision; They decided to expand → their decision to expand. Это помогает сделать формальный текст компактнее, но может скрыть, кто действовал. При переходе проверь артикль и предлог: decide on a plan → a decision on a plan; сохрани исполнителя, если он важен: their rejection of the proposal. Не превращай каждый глагол в существительное — выбирай форму, которая делает мысль понятнее.",
     "note": "У существительного меняется окружение: decide to leave → decision to leave; approve the plan → approval of the plan. Избегай тяжёлых цепочек существительных, если простой глагол яснее.",
     "table": [
       [
@@ -8679,7 +8679,7 @@ window.daliaGrammarLessons=[
     "category": "Артикли",
     "title": "Articles: general vs specific",
     "subtitle": "Общее понятие или конкретный случай",
-    "rule": "Life is short — жизнь вообще; the life of a doctor — конкретизированная жизнь. Work, education, society и другие абстрактные понятия часто употребляются без артикля в общем смысле, но получают the, когда контекст выделяет конкретный случай. Само наличие уточнения не всегда автоматически требует the: a book about history всё ещё может быть любой книгой об истории. Важно, может ли слушатель определить конкретный объект.",
+    "rule": "С абстрактным словом без артикля часто говорят об идее или явлении в целом: Life is short; Education matters. The нужен, когда из контекста понятно, какой именно случай или набор имеется в виду: the life of a doctor; the education she received. Не ориентируйся только на наличие уточняющих слов: спроси себя, может ли слушатель определить конкретный предмет. Идиомы вроде go to school тоже могут менять значение с артиклем.",
     "note": "Некоторые учреждения имеют устойчивые формы: go to school — учиться, go to the school — идти в здание школы. Выбор зависит от смысла и регионального варианта; например, in hospital характерно для британского английского.",
     "table": [
       [
@@ -8831,7 +8831,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Discourse markers",
     "subtitle": "Логические связи в тексте",
-    "rule": "However вводит контраст, therefore — следствие, moreover — добавление, nevertheless — неожиданный контраст, otherwise — альтернативное последствие. Они помогают читателю понять логику между высказываниями. However и nevertheless часто допускают разные оттенки и позиции. Therefore обозначает вывод или следствие, а otherwise — результат при невыполнении условия: Leave now; otherwise, you'll be late.",
+    "rule": "Связки показывают отношение между соседними мыслями. However/nevertheless — контраст; therefore — следствие; moreover — дополнительный аргумент; otherwise — что случится, если не выполнить условие. Выбери связку по логике, а не только по переводу. Если however или therefore соединяет два самостоятельных предложения, не разделяй их одной запятой: используй точку или точку с запятой — It was late; however, we stayed.",
     "note": "However не соединяет два самостоятельных предложения одной запятой в формальном письме. Поставь точку или точку с запятой: It was late; however, we stayed.",
     "table": [
       [
@@ -8993,7 +8993,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Advanced subject–verb agreement",
     "subtitle": "Согласование в сложных конструкциях",
-    "rule": "Глагол согласуется с главным словом подлежащего, а не с ближайшим существительным: The quality of the products is high. A number of people are — несколько людей; the number of people is — число людей. Некоторые собирательные существительные допускают варианты. Согласование зависит от грамматической структуры и иногда смысла: Ten years is a long time — период как единое целое. В The list of names is long число names не определяет форму is.",
+    "rule": "Глагол согласуется с главным словом подлежащего, а не обязательно с ближайшим существительным: The list of names is long — главное слово list. A number of people означает «несколько людей», поэтому обычно идёт с are; the number of people — «число людей», поэтому с is. Each of обычно требует единственного числа. У собирательных слов вроде team возможны варианты, особенно в британском и американском английском; контекст может менять согласование.",
     "note": "В британском английском team is и team are могут различаться по смыслу: группа как целое или её участники. В американском английском чаще единственное. Не делай из регионального варианта универсальную ошибку. Each of + множественное существительное обычно требует единственного глагола в формальном стандартном английском.",
     "table": [
       [
@@ -9143,7 +9143,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Cleft sentences",
     "subtitle": "Как выделить главное в предложении",
-    "rule": "Когда важно подчеркнуть конкретную часть сообщения, можно разделить предложение на две части. Jane called me → It was Jane who called me. Акцент падает на Jane: именно она звонила. What I need is time выделяет то, что необходимо. Такая структура особенно полезна для противопоставления или уточнения. Обычное Jane called me сообщает факт; It was Jane who called me выделяет, кто именно звонил. What I need is time выделяет нужный предмет или понятие после is.",
+    "rule": "Cleft sentence делит мысль на части, чтобы выделить главное. It was Jane who called me подчёркивает, кто именно звонил; What I need is time выделяет, что именно нужно. Без такого акцента достаточно Jane called me. В It-cleft после человека обычно используй who или that, после времени — that. Сохраняй время: It was Jane who called, но It is Jane who calls.",
     "table": [
       [
         "It-cleft",
@@ -9291,7 +9291,7 @@ window.daliaGrammarLessons=[
     "category": "Сложная грамматика",
     "title": "Concession & formal contrast",
     "subtitle": "Как сказать «хотя» и «несмотря на»",
-    "rule": "Чтобы выразить «хотя» или «несмотря на», смотри на то, что стоит дальше. Основная модель: although/even though + полноценное предложение: although it rained. Despite/in spite of + существительное или -ing: despite the rain. В формальной речи albeit значит «хотя и», notwithstanding — «несмотря на». Even though обычно подчёркивает контраст с реальным фактом; even if — условие, независимо от того, случится ли оно. Сравни Even though it rained, we went и Even if it rains, we'll go.",
+    "rule": "Уступка показывает: факт есть, но результат неожиданный. Although/even though вводит целое предложение: Although it rained, we went. Despite/in spite of ставится перед существительным или -ing: despite the rain, despite being tired. После despite нельзя ставить of. Even if — не уступка факту, а условие «даже если»: Even if it rains, we'll go. Albeit — более формальное «хотя и», обычно перед кратким пояснением.",
     "table": [
       [
         "although + предложение",
@@ -9451,7 +9451,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Fronting and information focus",
     "subtitle": "Как вынести важную информацию вперёд",
-    "rule": "В обычном предложении объект стоит после глагола, но в выразительной речи его можно вынести в начало: This I cannot accept — вот этого я принять не могу. Fronting помогает выделить тему, создать контраст или связать предложение с предыдущим. Вынесенный объект уже занимает свою позицию в структуре: This book I haven't read (не добавляй повторное it в конце в этой модели). Локативная инверсия особенно характерна для описательного стиля.",
+    "rule": "Fronting — это перенос важной части в начало для темы или контраста: This I cannot accept — вот этого я принять не могу. Перенесённый объект уже занимает своё место в предложении, поэтому не дублируй его местоимением: This book I haven't read, не This book I haven't read it. Сам перенос обычно не меняет порядок подлежащего и помощника: This I can promise. В описательном стиле обстоятельство места может вызвать инверсию: On the hill stood a castle.",
     "note": "Не всякое вынесение вызывает инверсию. This I cannot accept сохраняет порядок I cannot; Never have I seen this требует инверсии из-за отрицательного наречия. В формальной нейтральной речи не злоупотребляй fronting. В инверсии после обстоятельства места обычно употребляется полный именной субъект, а не местоимение: On the hill stood a castle, но There it stood.",
     "table": [
       [
@@ -9600,7 +9600,7 @@ window.daliaGrammarLessons=[
     "category": "Предложения",
     "title": "Extraposition and anticipatory it",
     "subtitle": "Формальное it и длинное подлежащее",
-    "rule": "Когда подлежащее — длинная часть с that или to, английский часто ставит формальное it в начало, а смысловую часть — в конец: It is surprising that he left. Сравни That he left is surprising — грамматически возможно, но часто тяжелее. Похожая структура с объектом: I find it difficult to concentrate. Сравни It is important to listen (смысловое подлежащее — to listen) и I consider it important to listen (формальный объект it). It не переводится как «это» автоматически.",
+    "rule": "Если подлежащее — длинная часть с to или that, поставь формальное it в начало, а смысловую часть — после прилагательного: It is hard to explain; It is clear that he left. It здесь не значит «это», оно занимает грамматическое место подлежащего. Похожая модель бывает с объектом: I find it difficult to concentrate — после find стоит формальное it, а действие названо в конце.",
     "note": "It здесь не обозначает конкретный предмет. Не смешивай с cleft: It was John who called выделяет John, а It is clear that John called оценивает сам факт звонка.",
     "table": [
       [
@@ -9750,7 +9750,7 @@ window.daliaGrammarLessons=[
     "category": "Глаголы",
     "title": "Perfect non-finite forms",
     "subtitle": "Инфинитив и -ing для более раннего действия",
-    "rule": "To have + V3 показывает действие, произошедшее раньше момента, о котором говорится: He seems to have left — похоже, он уже ушёл. Having + V3 тоже обозначает более раннее действие: Having finished the report, she left. В пассивном варианте появляется been: to have been informed, having been informed. В активной форме исполнитель совершает действие: to have informed; в пассивной — сам получает информацию: to have been informed. Having been informed также указывает на предшествующее пассивное действие.",
+    "rule": "Perfect infinitive и perfect participle показывают, что действие произошло раньше точки отсчёта: He seems to have left; Having finished the report, she left. Схема: to have + V3 или having + V3. В пассиве добавь been: to have been informed; having been informed. Следи за исполнителем: в Having finished the report, she left отчёт закончила she. Раннее действие определяется относительно главного глагола, а не обязательно относительно настоящего.",
     "note": "Сравни He seems to be working — похоже, работает сейчас, и He seems to have worked — похоже, уже работал. Такие формы не всегда означают завершённость относительно настоящего: точка отсчёта зависит от главного глагола.",
     "table": [
       [
@@ -9898,7 +9898,7 @@ window.daliaGrammarLessons=[
     "category": "Прилагательные",
     "title": "Correlative and advanced comparison",
     "subtitle": "Чем больше, тем лучше и другие сравнения",
-    "rule": "The more you practise, the easier it becomes — чем больше практикуешься, тем легче становится. Два сравнительных оборота выражают связь изменений. No sooner... than описывает событие, сразу после которого произошло другое. Not more than five означает «не более пяти»; no more than five также может обозначать предел, но часто подчёркивает малое количество — «всего пять». В формальной конструкции No sooner had ... than ... вспомогательный had ставится перед подлежащим из-за вынесенного No sooner. Не заменяй than на when в этой модели.",
+        "rule": "В модели the more..., the more... две перемены связаны: The more you practise, the easier it becomes — чем больше практикуешься, тем легче становится. Обе части содержат сравнительную форму и the; короткий вариант — The sooner, the better. No sooner... than... значит «едва..., как...»: в начале этой части поставь вспомогательный глагол перед подлежащим — No sooner had she arrived than it started raining. Не смешивай эту модель с обычным сравнением и не заменяй than на when.",
     "note": "Не убирай the перед обеими сравнительными частями в конструкции the more..., the better. Это не обычный артикль перед существительным. В зависимости от контекста сокращённая форма тоже возможна: The sooner, the better.",
     "table": [
       [
