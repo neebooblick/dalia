@@ -1108,7 +1108,7 @@ window.daliaGrammarLessons=[
         "Is she working?"
       ]
     ],
-    "note": "Для значения «я сейчас читаю» I reading и I am read — неверные формы: нужна конструкция I am reading. Глаголы состояния вроде know обычно употребляются в Simple: I know the answer.",
+    "note": "Для значения «я сейчас читаю» I reading и I am read — неверные формы: нужна конструкция I am reading. Глаголы состояния вроде know обычно употребляются в Simple: I know the answer. В этом уроке речь о действии чтения, а не о пассивном залоге.",
     "examples": [
       [
         "He is reading now.",
@@ -1494,7 +1494,7 @@ window.daliaGrammarLessons=[
           "This is Mary's bag."
         ],
         "wrong": [],
-        "why": "Mary's означает «Мэри» в значении принадлежности; Marys без апострофа не выражает эту связь."
+        "why": "Mary's — притяжательная форма имени Mary: сумка принадлежит Мэри. Без апострофа Marys не выражает эту принадлежность."
       },
       {
         "type": "order",
@@ -7018,7 +7018,7 @@ window.daliaGrammarLessons=[
           "leave",
           "leaving"
         ],
-        "why": "Had left — Past Perfect после wish. Событие относится к уже прошедшей ситуации, которую нельзя изменить."
+        "why": "Had уже стоит перед пропуском. Нужна третья форма leave — left: had left. После wish это выражает сожаление о том, что говорящий не ушёл раньше."
       },
       {
         "prompt": "I wish it ___ stop raining. (хочу изменения)",
