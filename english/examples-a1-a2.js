@@ -3196,5 +3196,205 @@ window.daliaEnglishExamples={
         "Are you able to stay for dinner?"
       ]
     }
+  ],
+  "kitchen": [
+    {"en": "My sister is making soup in the kitchen.", "ru": "Моя сестра готовит суп на кухне.", "accepted": ["My sister is cooking soup in the kitchen."]},
+    {"en": "We eat breakfast in the kitchen.", "ru": "Мы завтракаем на кухне.", "accepted": ["We have breakfast in the kitchen."]},
+    {"en": "The kitchen has a big window.", "ru": "На кухне есть большое окно.", "accepted": ["There is a big window in the kitchen."]}
+  ],
+  "bathroom": [
+    {"en": "There is a shower in the bathroom.", "ru": "В ванной комнате есть душ.", "accepted": ["The bathroom has a shower."]},
+    {"en": "I keep my toothbrush in the bathroom.", "ru": "Я храню зубную щётку в ванной комнате.", "accepted": ["I leave my toothbrush in the bathroom."]},
+    {"en": "She is in the bathroom.", "ru": "Она в ванной комнате.", "accepted": ["She is inside the bathroom."]}
+  ],
+  "bedroom": [
+    {"en": "The baby is sleeping in the bedroom.", "ru": "Младенец спит в спальне.", "accepted": ["The baby is asleep in the bedroom."]},
+    {"en": "There is a desk in my bedroom.", "ru": "В моей спальне есть письменный стол.", "accepted": ["My bedroom has a desk."]},
+    {"en": "We keep our suitcases in the bedroom.", "ru": "Мы храним чемоданы в спальне.", "accepted": ["Our suitcases are kept in the bedroom."]}
+  ],
+  "bed": [
+    {"en": "I made my bed before breakfast.", "ru": "Я застелил кровать до завтрака.", "accepted": ["I made the bed before breakfast."]},
+    {"en": "The cat is under the bed.", "ru": "Кошка под кроватью.", "accepted": ["The cat is underneath the bed."]},
+    {"en": "We need a bigger bed for the new room.", "ru": "Нам нужна кровать побольше для новой комнаты.", "accepted": ["We need a larger bed for the new room."]}
+  ],
+  "floor": [
+    {"en": "Your keys are on the kitchen floor.", "ru": "Твои ключи лежат на полу кухни.", "accepted": ["The keys are on the kitchen floor."]},
+    {"en": "Our classroom is on the second floor.", "ru": "Наш класс находится на втором этаже.", "accepted": ["The classroom is on the second floor."]},
+    {"en": "Please do not leave wet clothes on the floor.", "ru": "Пожалуйста, не оставляй мокрую одежду на полу.", "accepted": ["Please keep wet clothes off the floor."]}
+  ],
+  "wall": [
+    {"en": "There is a clock on the wall.", "ru": "На стене висят часы.", "accepted": ["The wall has a clock on it."]},
+    {"en": "He painted the wall white.", "ru": "Он покрасил стену в белый цвет.", "accepted": ["He used white paint on the wall."]},
+    {"en": "A small table stands against the wall.", "ru": "У стены стоит маленький столик.", "accepted": ["There is a small table by the wall."]}
+  ],
+  "light": [
+    {"en": "Please turn on the light in the hall.", "ru": "Пожалуйста, включи свет в прихожей.", "accepted": ["Please switch on the light in the hall."]},
+    {"en": "This bag is light, so I can carry it.", "ru": "Эта сумка лёгкая, поэтому я могу её нести.", "accepted": ["I can carry this bag because it is light."]},
+    {"en": "She bought a light blue shirt.", "ru": "Она купила светло-голубую рубашку.", "accepted": ["She got a pale blue shirt."]}
+  ],
+  "key": [
+    {"en": "I cannot find the key to my front door.", "ru": "Я не могу найти ключ от входной двери.", "accepted": ["I cannot find my front door key."]},
+    {"en": "This key opens the small box.", "ru": "Этот ключ открывает маленькую коробку.", "accepted": ["The small box opens with this key."]},
+    {"en": "She gave me the key to her office.", "ru": "Она дала мне ключ от своего офиса.", "accepted": ["She handed me her office key."]}
+  ],
+  "bag": [
+    {"en": "I put my lunch in a paper bag.", "ru": "Я положил обед в бумажный пакет.", "accepted": ["I packed my lunch in a paper bag."]},
+    {"en": "Her bag is under the chair.", "ru": "Её сумка находится под стулом.", "accepted": ["Her bag is beneath the chair."]},
+    {"en": "Can you carry this bag for me?", "ru": "Можешь понести эту сумку за меня?", "accepted": ["Could you take this bag for me?"]}
+  ],
+  "bottle": [
+    {"en": "There is a bottle of water in the fridge.", "ru": "В холодильнике стоит бутылка воды.", "accepted": ["The fridge has a bottle of water in it."]},
+    {"en": "He filled the bottle with cold water.", "ru": "Он наполнил бутылку холодной водой.", "accepted": ["He put cold water into the bottle."]},
+    {"en": "Please recycle this empty bottle.", "ru": "Пожалуйста, отправь эту пустую бутылку на переработку.", "accepted": ["Please put this empty bottle in the recycling."]}
+  ],
+  "cup": [
+    {"en": "Would you like a cup of tea?", "ru": "Хочешь чашку чая?", "accepted": ["Do you want some tea?"]},
+    {"en": "My cup has a small crack.", "ru": "На моей чашке есть небольшая трещина.", "accepted": ["There is a small crack in my cup."]},
+    {"en": "She put the clean cups on the table.", "ru": "Она поставила чистые чашки на стол.", "accepted": ["The clean cups are on the table."]}
+  ],
+  "plate": [
+    {"en": "Put the plates on the table, please.", "ru": "Поставь тарелки на стол, пожалуйста.", "accepted": ["Please set the plates on the table."]},
+    {"en": "There is a sandwich on my plate.", "ru": "На моей тарелке лежит бутерброд.", "accepted": ["My plate has a sandwich on it."]},
+    {"en": "He washed his plate after lunch.", "ru": "Он помыл свою тарелку после обеда.", "accepted": ["He washed his plate when lunch was over."]}
+  ],
+  "spoon": [
+    {"en": "Use a spoon to stir the tea.", "ru": "Размешай чай ложкой.", "accepted": ["Stir the tea with a spoon."]},
+    {"en": "I gave the baby a small spoon.", "ru": "Я дал младенцу маленькую ложку.", "accepted": ["I gave a little spoon to the baby."]},
+    {"en": "I need a spoon for my soup.", "ru": "Мне нужна ложка для супа.", "accepted": ["I need a spoon to eat my soup."]}
+  ],
+  "fork": [
+    {"en": "Eat the salad with a fork.", "ru": "Ешь салат вилкой.", "accepted": ["Use a fork to eat the salad."]},
+    {"en": "There is a fork beside each plate.", "ru": "Рядом с каждой тарелкой лежит вилка.", "accepted": ["A fork is next to every plate."]},
+    {"en": "She dropped her fork under the table.", "ru": "Она уронила вилку под стол.", "accepted": ["Her fork fell under the table."]}
+  ],
+  "knife": [
+    {"en": "Be careful with that sharp knife.", "ru": "Будь осторожен с этим острым ножом.", "accepted": ["Take care when using that sharp knife."]},
+    {"en": "I used a knife to cut the bread.", "ru": "Я использовал нож, чтобы нарезать хлеб.", "accepted": ["I cut the bread with a knife."]},
+    {"en": "That knife is in the top drawer.", "ru": "Этот нож лежит в верхнем ящике.", "accepted": ["You can find that knife in the top drawer."]}
+  ],
+  "shirt": [
+    {"en": "He is wearing a white shirt today.", "ru": "Сегодня на нём белая рубашка.", "accepted": ["He has a white shirt on today."]},
+    {"en": "I need to iron this shirt.", "ru": "Мне нужно погладить эту рубашку.", "accepted": ["This shirt needs ironing."]},
+    {"en": "She changed her shirt after the game.", "ru": "Она сменила рубашку после игры.", "accepted": ["She put on a different shirt after the game."]}
+  ],
+  "dress": [
+    {"en": "She wore a blue dress to the party.", "ru": "Она была в синем платье на вечеринке.", "accepted": ["She went to the party in a blue dress."]},
+    {"en": "This dress is too long for me.", "ru": "Это платье слишком длинное для меня.", "accepted": ["The dress is longer than I want."]},
+    {"en": "I bought a dress for my sister.", "ru": "Я купил платье для сестры.", "accepted": ["I got a dress for my sister."]}
+  ],
+  "coat": [
+    {"en": "Take your coat; it is cold outside.", "ru": "Возьми пальто: на улице холодно.", "accepted": ["Bring your coat because it is cold outside."]},
+    {"en": "My coat is hanging by the door.", "ru": "Моё пальто висит у двери.", "accepted": ["My coat is hanging next to the door."]},
+    {"en": "She left her coat on the bus.", "ru": "Она оставила пальто в автобусе.", "accepted": ["She forgot her coat on the bus."]}
+  ],
+  "hat": [
+    {"en": "He wears a hat in the sun.", "ru": "Он носит головной убор на солнце.", "accepted": ["He puts on a hat when it is sunny."]},
+    {"en": "My hat is too small.", "ru": "Моя шляпа слишком мала.", "accepted": ["This hat does not fit me; it is too small."]},
+    {"en": "She took off her hat at the door.", "ru": "Она сняла шляпу у двери.", "accepted": ["She removed her hat when she came inside."]}
+  ],
+  "shoe": [
+    {"en": "One shoe is missing.", "ru": "Один ботинок пропал.", "accepted": ["I cannot find one of my shoes."]},
+    {"en": "These shoes are good for walking.", "ru": "Эта обувь подходит для ходьбы.", "accepted": ["I can walk comfortably in these shoes."]},
+    {"en": "Please take off your shoes at the door.", "ru": "Пожалуйста, снимай обувь у двери.", "accepted": ["Please leave your shoes by the door."]}
+  ],
+  "sock": [
+    {"en": "I found one sock under the bed.", "ru": "Я нашёл один носок под кроватью.", "accepted": ["There was a sock under the bed."]},
+    {"en": "These socks are warm.", "ru": "Эти носки тёплые.", "accepted": ["This pair of socks keeps my feet warm."]},
+    {"en": "He put on clean socks.", "ru": "Он надел чистые носки.", "accepted": ["He changed into clean socks."]}
+  ],
+  "hand": [
+    {"en": "Please wash your hands before lunch.", "ru": "Пожалуйста, вымой руки перед обедом.", "accepted": ["Wash your hands before eating lunch."]},
+    {"en": "She held the baby by the hand.", "ru": "Она держала младенца за руку.", "accepted": ["She held the baby’s hand."]},
+    {"en": "I raised my hand to ask a question.", "ru": "Я поднял руку, чтобы задать вопрос.", "accepted": ["I put my hand up to ask a question."]}
+  ],
+  "head": [
+    {"en": "He turned his head toward the sound.", "ru": "Он повернул голову в сторону звука.", "accepted": ["He turned to look toward the sound."]},
+    {"en": "I have a hat on my head.", "ru": "На моей голове шляпа.", "accepted": ["I am wearing a hat on my head."]},
+    {"en": "Her head hurts.", "ru": "У неё болит голова.", "accepted": ["She has a headache."]}
+  ],
+  "face": [
+    {"en": "Wash your face with warm water.", "ru": "Вымой лицо тёплой водой.", "accepted": ["Clean your face using warm water."]},
+    {"en": "He has a friendly face.", "ru": "У него дружелюбное лицо.", "accepted": ["His face looks friendly."]},
+    {"en": "A smile appeared on her face.", "ru": "На её лице появилась улыбка.", "accepted": ["Her face lit up with a smile."]}
+  ],
+  "eye": [
+    {"en": "There is dust in my eye.", "ru": "Мне что-то попало в глаз.", "accepted": ["Something got into my eye."]},
+    {"en": "She has brown eyes.", "ru": "У неё карие глаза.", "accepted": ["Her eyes are brown."]},
+    {"en": "Close your eyes and count to ten.", "ru": "Закрой глаза и посчитай до десяти.", "accepted": ["Shut your eyes and count to ten."]}
+  ],
+  "ear": [
+    {"en": "My left ear hurts.", "ru": "У меня болит левое ухо.", "accepted": ["I have pain in my left ear."]},
+    {"en": "He whispered in her ear.", "ru": "Он прошептал ей на ухо.", "accepted": ["He spoke softly into her ear."]},
+    {"en": "The dog has one white ear.", "ru": "У собаки одно ухо белое.", "accepted": ["One of the dog’s ears is white."]}
+  ],
+  "nose": [
+    {"en": "The cold air made my nose hurt.", "ru": "От холодного воздуха у меня заболел нос.", "accepted": ["My nose hurt because of the cold air."]},
+    {"en": "The dog has a black nose.", "ru": "У собаки чёрный нос.", "accepted": ["Its nose is black."]},
+    {"en": "She put sunscreen on her nose.", "ru": "Она нанесла солнцезащитный крем на нос.", "accepted": ["She put sun cream on her nose."]}
+  ],
+  "mouth": [
+    {"en": "Open your mouth and say “ah.”", "ru": "Открой рот и скажи «а».", "accepted": ["Please open your mouth and say the sound “ah.”"]},
+    {"en": "Wipe your mouth with a napkin.", "ru": "Вытри рот салфеткой.", "accepted": ["Clean your mouth with a napkin."]},
+    {"en": "He covered his mouth when he laughed.", "ru": "Он прикрыл рот, когда засмеялся.", "accepted": ["He put his hand over his mouth as he laughed."]}
+  ],
+  "tooth": [
+    {"en": "This tooth hurts when I eat ice cream.", "ru": "Этот зуб болит, когда я ем мороженое.", "accepted": ["I feel pain in this tooth when I eat ice cream."]},
+    {"en": "Brush each tooth gently.", "ru": "Аккуратно почисти каждый зуб.", "accepted": ["Clean every tooth carefully."]},
+    {"en": "My baby is getting a new tooth.", "ru": "У моего малыша прорезается новый зуб.", "accepted": ["A new tooth is coming in for my baby."]}
+  ],
+  "hair": [
+    {"en": "Her hair is still wet from the shower.", "ru": "Её волосы всё ещё мокрые после душа.", "accepted": ["Her hair has not dried after the shower."]},
+    {"en": "He has short, dark hair.", "ru": "У него короткие тёмные волосы.", "accepted": ["His hair is short and dark."]},
+    {"en": "I found a hair on my jacket.", "ru": "Я нашёл волос на своей куртке.", "accepted": ["There is one hair on my jacket."]}
+  ],
+  "leg": [
+    {"en": "He broke his leg last year.", "ru": "Он сломал ногу в прошлом году.", "accepted": ["His leg was broken last year."]},
+    {"en": "My legs hurt after the long walk.", "ru": "После долгой прогулки у меня болят ноги.", "accepted": ["My legs are sore after the long walk."]},
+    {"en": "She crossed her legs and sat down.", "ru": "Она скрестила ноги и села.", "accepted": ["She sat down with her legs crossed."]}
+  ],
+  "foot": [
+    {"en": "My left foot feels cold.", "ru": "У меня мёрзнет левая ступня.", "accepted": ["My left foot is cold."]},
+    {"en": "I hurt my foot while playing tennis.", "ru": "Я повредил ногу, играя в футбол.", "accepted": ["I injured my foot during a tennis game."]},
+    {"en": "He has a small cut on his foot.", "ru": "У него небольшой порез на ступне.", "accepted": ["There is a small cut on his foot."]}
+  ],
+  "arm": [
+    {"en": "She broke her arm in a bike accident.", "ru": "Она сломала руку в аварии на велосипеде.", "accepted": ["Her arm was broken in a cycling accident."]},
+    {"en": "He carried the box under one arm.", "ru": "Он нёс коробку под мышкой.", "accepted": ["He held the box under his arm."]},
+    {"en": "Raise your arm if you know the answer.", "ru": "Подними руку, если знаешь ответ.", "accepted": ["Put your hand up if you know the answer."]}
+  ],
+  "boy": [
+    {"en": "The boy is waiting for the school bus.", "ru": "Мальчик ждёт школьный автобус.", "accepted": ["A boy is waiting for the school bus."]},
+    {"en": "That boy is my cousin.", "ru": "Тот мальчик — мой двоюродный брат.", "accepted": ["That boy is a cousin of mine."]},
+    {"en": "The boy and his dog ran to the park.", "ru": "Мальчик и его собака побежали в парк.", "accepted": ["The boy went running to the park with his dog."]}
+  ],
+  "girl": [
+    {"en": "The girl in the red dress is my sister.", "ru": "Девочка в красном платье — моя сестра.", "accepted": ["My sister is the girl in the red dress."]},
+    {"en": "The girl asked me where the station was.", "ru": "Девушка спросила меня, где находится станция.", "accepted": ["She asked me where the station was."]},
+    {"en": "The girls are playing tennis after school.", "ru": "Девочки играют в теннис после школы.", "accepted": ["After school, they are playing tennis."]}
+  ],
+  "man": [
+    {"en": "The man at the door is our new neighbor.", "ru": "Мужчина у двери — наш новый сосед.", "accepted": ["Our new neighbor is the man at the door."]},
+    {"en": "A man helped me carry the box.", "ru": "Мужчина помог мне донести коробку.", "accepted": ["A man helped me with the box."]},
+    {"en": "The man is waiting for a taxi.", "ru": "Мужчина ждёт такси.", "accepted": ["A man is waiting to take a taxi."]}
+  ],
+  "woman": [
+    {"en": "The woman at the desk can help you.", "ru": "Женщина за стойкой может тебе помочь.", "accepted": ["The woman behind the desk can help you."]},
+    {"en": "I saw a woman with a red umbrella.", "ru": "Я видел женщину с красным зонтом.", "accepted": ["I saw a woman who had a red umbrella."]},
+    {"en": "The woman teaches English at our school.", "ru": "Эта женщина преподаёт английский в нашей школе.", "accepted": ["She is an English teacher at our school."]}
+  ],
+  "baby": [
+    {"en": "The baby is asleep in the stroller.", "ru": "Малыш спит в коляске.", "accepted": ["The baby is sleeping in the stroller."]},
+    {"en": "We bought a baby blanket.", "ru": "Мы купили одеяло для младенца.", "accepted": ["We bought a blanket for the baby."]},
+    {"en": "The baby smiled at his mother.", "ru": "Малыш улыбнулся маме.", "accepted": ["The baby gave his mother a smile."]}
+  ],
+  "uncle": [
+    {"en": "My uncle lives near the beach.", "ru": "Мой дядя живёт недалеко от пляжа.", "accepted": ["My uncle’s home is close to the beach."]},
+    {"en": "We visit our uncle every summer.", "ru": "Мы навещаем дядю каждое лето.", "accepted": ["Every summer, we go to see our uncle."]},
+    {"en": "Uncle Dan works at a hospital.", "ru": "Дядя Дэн работает в больнице.", "accepted": ["My uncle Dan works in a hospital."]}
+  ],
+  "aunt": [
+    {"en": "My aunt makes the best apple pie.", "ru": "Моя тётя печёт самый вкусный яблочный пирог.", "accepted": ["My aunt bakes the best apple pie."]},
+    {"en": "I called my aunt after dinner.", "ru": "Я позвонил тёте после ужина.", "accepted": ["After dinner, I phoned my aunt."]},
+    {"en": "My aunt lives in a small house by the river.", "ru": "Моя тётя живёт в маленьком доме у реки.", "accepted": ["There is a small house by the river where my aunt lives."]}
   ]
 };
