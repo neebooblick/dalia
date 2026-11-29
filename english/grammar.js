@@ -8,7 +8,7 @@ const levelNames={A1:'Начальный',A2:'Базовый',B1:'Средний
 const studiedKey='dalia-english-grammar-studied-v1',lessonIds=new Set(lessons.map(x=>x.id));
 let studied=new Set();
 try{const saved=JSON.parse(localStorage.getItem(studiedKey)||'[]');if(Array.isArray(saved))studied=new Set(saved.filter(id=>lessonIds.has(id)))}catch{}
-function saveStudied(next){try{localStorage.setItem(studiedKey,JSON.stringify([...next]));studied=next;return true}catch{return false}}
+function saveStudied(next){try{localStorage.setItem(studiedKey,JSON.stringify([...next]));studied=next;window.dispatchEvent(new Event('dalia-grammar-progress-change'));return true}catch{return false}}
 const node=(tag,cls='',value='')=>{const e=document.createElement(tag);e.className=cls;e.textContent=value;return e};
 const button=(value,cls,fn)=>{const b=node('button',cls,value);b.type='button';b.onclick=fn;return b};
 const shuffle=items=>{let a=[...items];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -107,4 +107,5 @@ function renderSession(){
  if(session.locked&&session.answer)paint(session.answer.outcome,session.answer.answer)
 }
 window.daliaGrammarOpen=()=>{if(current){if(tab==='practice'&&session)renderSession();else renderLesson()}else if(session)renderSession();else renderCatalog()};
+window.dispatchEvent(new Event('dalia-grammar-progress-change'));
 })();
