@@ -6,8 +6,15 @@ if(!root)return;
 const levels=['A1','A2','B1','B2','C1','C2'];
 const levelNames={A1:'Начальный',A2:'Базовый',B1:'Средний',B2:'Выше среднего',C1:'Продвинутый',C2:'Мастерство'};
 const studiedKey='dalia-english-grammar-studied-v1',lessonIds=new Set(lessons.map(x=>x.id));
-let studied=new Set();
-try{const saved=JSON.parse(localStorage.getItem(studiedKey)||'[]');if(Array.isArray(saved))studied=new Set(saved.filter(id=>lessonIds.has(id)))}catch{}
+function loadStudied(){
+ try{
+  const saved=JSON.parse(localStorage.getItem(studiedKey)||'[]');
+  if(Array.isArray(saved))return new Set(saved.filter(id=>lessonIds.has(id)));
+ }catch{}
+ return new Set();
+}
+let studied=loadStudied();
+window.addEventListener('dalia-grammar-progress-restored',()=>{studied=loadStudied()});
 function saveStudied(next){try{localStorage.setItem(studiedKey,JSON.stringify([...next]));studied=next;window.dispatchEvent(new Event('dalia-grammar-progress-change'));return true}catch{return false}}
 const node=(tag,cls='',value='')=>{const e=document.createElement(tag);e.className=cls;e.textContent=value;return e};
 const button=(value,cls,fn)=>{const b=node('button',cls,value);b.type='button';b.onclick=fn;return b};
