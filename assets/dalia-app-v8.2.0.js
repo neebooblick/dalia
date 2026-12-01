@@ -1044,9 +1044,9 @@ function newQuestion(){
  }
 }
 
-const strokeScript='https://cdn.jsdelivr.net/npm/hanzi-writer@3/dist/hanzi-writer.min.js';
+const strokeScript='https://cdn.jsdelivr.net/npm/hanzi-writer@3.7.3/dist/hanzi-writer.min.js';
 let strokeLibraryPromise=null;
-function loadStrokeLibrary(){if(window.HanziWriter)return Promise.resolve(window.HanziWriter);if(strokeLibraryPromise)return strokeLibraryPromise;strokeLibraryPromise=new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=strokeScript;script.onload=()=>window.HanziWriter?resolve(window.HanziWriter):reject(Error('Библиотека письма не загрузилась'));script.onerror=()=>reject(Error('Нет доступа к библиотеке Hanzi Writer. Нужен интернет.'));document.head.append(script)}).catch(e=>{strokeLibraryPromise=null;throw e});return strokeLibraryPromise}
+function loadStrokeLibrary(){if(window.HanziWriter)return Promise.resolve(window.HanziWriter);if(strokeLibraryPromise)return strokeLibraryPromise;strokeLibraryPromise=new Promise((resolve,reject)=>{const script=document.createElement('script');script.integrity='sha256-F7EaHgJbeAy1GNSbMPqsx3Dfp/vDh6o4duPlwb0x5kI=';script.crossOrigin='anonymous';script.src=strokeScript;script.onload=()=>window.HanziWriter?resolve(window.HanziWriter):reject(Error('Библиотека письма не загрузилась'));script.onerror=()=>reject(Error('Нет доступа к библиотеке Hanzi Writer. Нужен интернет.'));document.head.append(script)}).catch(e=>{strokeLibraryPromise=null;throw e});return strokeLibraryPromise}
 // Stroke data is shared by the practice canvas and the optional animation overlay.
 // A failed request is not cached so a later attempt can retry.
 const strokeDataCache=new Map();
