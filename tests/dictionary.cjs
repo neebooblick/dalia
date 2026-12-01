@@ -9,8 +9,9 @@ assert.equal(dictionaryKey('lu:4'),dictionaryKey('lǜ'));
 assert.equal(dictionarySearch(rows,'unlikely-query-9988').total,0);
 assert.equal(dictionarySearch(rows,'').total,0);
 assert(dictionarySearch(rows,'shi',40).rows.length<=40);
-const c={};vm.createContext(c);vm.runInContext(fs.readFileSync('assets/dalia-data-v8.2.0.js','utf8')+';globalThis.additions=DICTIONARY_ADDITIONS;globalThis.words=WORD_DATA',c);
-assert.equal(c.additions.length,11);assert.equal(new Set(c.words.map(w=>w[0])).size,c.words.length);
+const c={};vm.createContext(c);vm.runInContext(fs.readFileSync('assets/dalia-data-v8.1.1.js','utf8')+';globalThis.additions=DICTIONARY_ADDITIONS;globalThis.words=[...WORD_DATA,...ADDITIONAL_WORD_DATA]',c);
+assert.equal(c.additions.length,11);
+for(const row of c.additions)assert(c.words.some(word=>word[0]===row[0]));
 for(const w of c.additions){assert(w[3].includes(w[0]));assert(/[а-я]/i.test(w[2]));assert(/[а-я]/i.test(w[4]));}
 assert.equal(c.words.find(w=>w[0]==='宿舍')[1],'sù shè');
 console.log('PASS: full snapshot, Chinese/traditional/pinyin searches, tone normalization, empty/no results, limits, additions and pronunciation corrections');

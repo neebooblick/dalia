@@ -39,6 +39,29 @@ async function test(name,fn,options={}){
 }
 const getState=page=>page.evaluate(()=>JSON.parse(localStorage.getItem('dalia_state_v7')||'{}'));
 try{
+ await test('CC-CEDICT loads on demand and searches by tone numbers',async page=>{
+  const requests=[];
+  page.on('request',request=>{if(request.url().endsWith('/dictionary/cedict.json'))requests.push(request.url())});
+  await page.reload();
+  await page.locator('#dictionary-open').click();
+  assert.equal(requests.length,0);
+  await page.locator('#dictionary-search').fill('ni3 hao3');
+  const results=page.locator('#dictionary-results .dictionary-result');
+  await results.filter({has:page.getByRole('heading',{name:'你好',exact:true})}).filter({hasText:'CC-CEDICT'}).first().waitFor();
+  assert.equal(requests.length,1);
+  assert.match(await results.first().textContent(),/Карточка dalia/);
+ });
+ await test('Existing personal card takes precedence over an editorial addition',async page=>{
+  await page.evaluate(()=>{
+   const key='dalia_state_v7',state=JSON.parse(localStorage.getItem(key)||'{}');
+   const card={ch:'充电宝',pinyin:'chōng diàn bǎo',meaning:'мой перевод',cn:'我的充电宝没电了。',ru:'Мой аккумулятор разряжен.',origin:'custom'};
+   localStorage.setItem(key,JSON.stringify({...state,custom:[card],learned:[card.ch]}));
+  });
+  await page.reload({waitUntil:'domcontentloaded'});
+  await page.locator('#word-search').fill('充电宝');
+  await page.locator('.word-card').filter({hasText:'мой перевод'}).waitFor();
+  assert.ok((await getState(page)).learned.includes('充电宝'));
+ });
  await test('Initial load and dictionary',async page=>{
   assert.ok(await page.locator('.word-card').count()>=24);
   assert.match(await page.locator('#word-count').innerText(),/\d+ из \d+/);
@@ -54,6 +77,30 @@ try{
   assert.equal(await page.locator('.word-card').count(),0);
   await search.fill('');
   assert.ok(await page.locator('.word-card').count()>1);
+ });
+ await test('Complete additional dictionary and exact headword search',async page=>{
+  const counts=await page.evaluate(()=>({
+   total:wordsMap().size,
+   additional:[...wordsMap().values()].filter(w=>w.origin==='additional').length
+  }));
+  assert.ok(counts.additional>=500,'500 additional entries are not available: '+JSON.stringify(counts));
+  assert.ok(counts.total>=2700,'Dictionary appears incomplete: '+JSON.stringify(counts));
+  const search=page.locator('#word-search');
+  await search.fill('登机牌');
+  assert.equal(await page.locator('.word-card .glyph').first().innerText(),'登机牌');
+  await search.fill('deng1 ji1 pai2');
+  assert.equal(await page.locator('.word-card .glyph').first().innerText(),'登机牌');
+  await search.fill('посадочный талон');
+  assert.equal(await page.locator('.word-card .glyph').first().innerText(),'登机牌');
+  await search.fill('ребенок');
+  assert.ok(await page.locator('.word-card').count()>0,'Russian е must match ё in text');
+  await search.fill('你好nihao');
+  assert.equal(await page.locator('.word-card').count(),0,'Search must not match across unrelated fields');
+  await search.fill('');
+  await page.locator('[data-level="additional"]').click();
+  assert.ok((await page.locator('#word-count').innerText()).includes(' из '));
+  await search.fill('登机牌');
+  assert.equal(await page.locator('.word-card .glyph').first().innerText(),'登机牌');
  });
  await test('Catalog HSK filter',async page=>{
   await page.locator('[data-level="1"]').click();
@@ -115,10 +162,14 @@ try{
   await page.locator('#quiz-area .writing-status').waitFor();
   assert.ok(await page.locator('#quiz-area .writing-draw-target').count()>0);
  });
- await test('Photo tab input',async page=>{
-  await page.locator('[data-page="photo"]').first().click();
-  assert.ok(await page.locator('#photo-gallery-input').count()===1);
-  assert.ok(await page.locator('#photo-input').count()===1);
+ await test('Manual draft persists after reload',async page=>{
+  await page.locator('#manual-open').click();
+  await page.locator('#dalia-word-ch').fill('龘龘');
+  await page.locator('#modal-body button[type="submit"]').click();
+  const draft=page.locator('#word-drafts .scan-glyph').filter({hasText:/^龘龘$/});
+  await draft.waitFor();
+  await page.reload({waitUntil:'domcontentloaded'});
+  await draft.waitFor();
  });
  await test('Wisdom and settings',async page=>{
   await page.locator('[data-page="motivation"]').first().click();

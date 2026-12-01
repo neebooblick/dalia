@@ -9,6 +9,14 @@ on:
       - 'sw.js'
       - 'tests/**'
       - '.github/workflows/e2e.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'assets/**'
+      - 'sw.js'
+      - 'tests/**'
+      - '.github/workflows/e2e.yml'
   workflow_dispatch:
 
 permissions:
@@ -23,6 +31,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Check CC-CEDICT snapshot and search
+        run: node tests/dictionary.cjs
       - name: Install Playwright browser driver
         run: npm install --no-save --no-package-lock playwright-core
       - name: Run real Chromium user journeys

@@ -42,7 +42,7 @@
      for(const row of data.rows){list.append(article({ch:row[0],trad:row[1],pinyin:row[2],meaning:row[3]},true))}
      status.textContent='Карточки dalia: '+localCount+' · Статьи CC-CEDICT: '+data.total.toLocaleString('ru-RU');
      if(!localCount&&!data.total)status.textContent='Ничего не найдено. Попробуй другое написание или пиньинь.';
-     more.classList.toggle('hidden',data.total<=limit||limit>=400);
+     more.classList.toggle('hidden',Math.max(data.total,localCount)<=limit||limit>=400);
     };
     w.onerror=()=>{if(current()){status.textContent='Словарь временно недоступен. Повтори поиск.'}w.terminate();worker=null};
     w.postMessage({id,query:q,limit});

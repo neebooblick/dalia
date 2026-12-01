@@ -1,5 +1,5 @@
 import fs from 'node:fs';import vm from 'node:vm';
-const context={};vm.createContext(context);vm.runInContext(fs.readFileSync('assets/dalia-data-v8.2.0.js','utf8')+';globalThis.rows=[...WORD_DATA,...REFERENCE_HANZI_DATA];',context);
+const context={};vm.createContext(context);vm.runInContext(fs.readFileSync('assets/dalia-data-v8.1.1.js','utf8')+';globalThis.rows=[...WORD_DATA,...ADDITIONAL_WORD_DATA,...REFERENCE_HANZI_DATA];',context);
 const readings=JSON.parse(fs.readFileSync('assets/dictionary/readings.json','utf8'));
 const norm=s=>s.toLowerCase().replace(/[\s’'·-]/g,'').normalize('NFC');
 const seen=new Set(),missing=[],mismatch=[];let matched=0;
