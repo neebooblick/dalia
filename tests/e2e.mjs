@@ -28,7 +28,6 @@ async function test(name,fn,options={}){
  page.on('pageerror',error=>errors.push(error.message));
  try{
   await page.goto(local,{waitUntil:'domcontentloaded',timeout:30000});
-  await page.locator('.dalia-language-dialog a').filter({hasText:'Китайский'}).click();
   await page.locator('.word-card').first().waitFor({state:'attached',timeout:20000});
   await fn(page);
   assert.deepEqual(errors,[],'Unhandled JavaScript errors');
@@ -40,6 +39,29 @@ async function test(name,fn,options={}){
 }
 const getState=page=>page.evaluate(()=>JSON.parse(localStorage.getItem('dalia_state_v7')||'{}'));
 try{
+ await test('CC-CEDICT loads on demand and searches by tone numbers',async page=>{
+  const requests=[];
+  page.on('request',request=>{if(request.url().endsWith('/dictionary/cedict.json'))requests.push(request.url())});
+  await page.reload();
+  await page.locator('#dictionary-open').click();
+  assert.equal(requests.length,0);
+  await page.locator('#dictionary-search').fill('ni3 hao3');
+  const results=page.locator('#dictionary-results .dictionary-result');
+  await results.filter({has:page.getByRole('heading',{name:'你好',exact:true})}).filter({hasText:'CC-CEDICT'}).first().waitFor();
+  assert.equal(requests.length,1);
+  assert.match(await results.first().textContent(),/Карточка dalia/);
+ });
+ await test('Existing personal card takes precedence over an editorial addition',async page=>{
+  await page.evaluate(()=>{
+   const key='dalia_state_v7',state=JSON.parse(localStorage.getItem(key)||'{}');
+   const card={ch:'充电宝',pinyin:'chōng diàn bǎo',meaning:'мой перевод',cn:'我的充电宝没电了。',ru:'Мой аккумулятор разряжен.',origin:'custom'};
+   localStorage.setItem(key,JSON.stringify({...state,custom:[card],learned:[card.ch]}));
+  });
+  await page.reload({waitUntil:'domcontentloaded'});
+  await page.locator('#word-search').fill('充电宝');
+  await page.locator('.word-card').filter({hasText:'мой перевод'}).waitFor();
+  assert.ok((await getState(page)).learned.includes('充电宝'));
+ });
  await test('Initial load and dictionary',async page=>{
   assert.ok(await page.locator('.word-card').count()>=24);
   assert.match(await page.locator('#word-count').innerText(),/\d+ из \d+/);
@@ -140,10 +162,14 @@ try{
   await page.locator('#quiz-area .writing-status').waitFor();
   assert.ok(await page.locator('#quiz-area .writing-draw-target').count()>0);
  });
- await test('Photo tab input',async page=>{
-  await page.locator('[data-page="photo"]').first().click();
-  assert.ok(await page.locator('#photo-gallery-input').count()===1);
-  assert.ok(await page.locator('#photo-input').count()===1);
+ await test('Manual draft persists after reload',async page=>{
+  await page.locator('#manual-open').click();
+  await page.locator('#dalia-word-ch').fill('龘龘');
+  await page.locator('#modal-body button[type="submit"]').click();
+  const draft=page.locator('#word-drafts .scan-glyph').filter({hasText:/^龘龘$/});
+  await draft.waitFor();
+  await page.reload({waitUntil:'domcontentloaded'});
+  await draft.waitFor();
  });
  await test('Wisdom and settings',async page=>{
   await page.locator('[data-page="motivation"]').first().click();

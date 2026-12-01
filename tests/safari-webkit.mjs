@@ -28,7 +28,6 @@ async function test(name,fn,options={}){
  page.on('pageerror',error=>errors.push(error.message));
  try{
   await page.goto(local,{waitUntil:'domcontentloaded',timeout:30000});
-  await page.locator('.dalia-language-dialog a').filter({hasText:'Китайский'}).click();
   await page.locator('.word-card').first().waitFor({state:'attached',timeout:20000});
   await fn(page);
   assert.deepEqual(errors,[],'Unhandled JavaScript errors');
@@ -116,10 +115,14 @@ try{
   await page.locator('#quiz-area .writing-status').waitFor();
   assert.ok(await page.locator('#quiz-area .writing-draw-target').count()>0);
  });
- await test('Photo tab input',async page=>{
-  await page.locator('[data-page="photo"]').first().click();
-  assert.ok(await page.locator('#photo-gallery-input').count()===1);
-  assert.ok(await page.locator('#photo-input').count()===1);
+ await test('Manual draft persists after reload',async page=>{
+  await page.locator('#manual-open').click();
+  await page.locator('#dalia-word-ch').fill('龘龘');
+  await page.locator('#modal-body button[type="submit"]').click();
+  const draft=page.locator('#word-drafts .scan-glyph').filter({hasText:/^龘龘$/});
+  await draft.waitFor();
+  await page.reload({waitUntil:'domcontentloaded'});
+  await draft.waitFor();
  });
  await test('Wisdom and settings',async page=>{
   await page.locator('[data-page="motivation"]').first().click();
@@ -235,7 +238,7 @@ try{
  await test('Mobile Safari tab navigation and no horizontal overflow',async page=>{
   const nav=page.locator('.mobile-nav');
   assert.ok(await nav.isVisible());
-  const tabs=[['practice','#page-practice'],['photo','#page-photo'],['motivation','#page-motivation'],['learn','#page-learn']];
+  const tabs=[['practice','#page-practice'],['motivation','#page-motivation'],['learn','#page-learn']];
   for(const [p,target] of tabs){
    await nav.locator('[data-page="'+p+'"]').click();
    assert.ok(await page.locator(target).isVisible(),p+' did not become visible');

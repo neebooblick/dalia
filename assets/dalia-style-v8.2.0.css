@@ -1036,3 +1036,15 @@ button:disabled{cursor:not-allowed;opacity:.58}
 /* Manual drafts stay accessible in the study section. */
 .word-drafts:empty{display:none}.word-drafts:not(:empty){margin:0 0 20px;padding:16px;border:1px solid var(--stroke);border-radius:18px;background:var(--surface)}.word-drafts>h3{margin:0 0 10px}.word-drafts .scan-card{min-width:0}.word-drafts .detail{min-width:0;overflow-wrap:anywhere}
 @media(max-width:760px){.word-drafts{padding:12px}.mobile-nav .navbtn{flex:1;min-width:0}}
+
+/* Full dictionary uses the existing dialog. */
+.dictionary-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.dictionary-panel>.search{width:100%;box-sizing:border-box}
+.dictionary-label{display:block;margin:18px 0 8px;font-size:13px}
+.dictionary-result{padding:20px 0;border-bottom:1px solid rgba(255,255,255,.1);overflow-wrap:anywhere}
+.dictionary-result h3{font-size:30px;margin:10px 0 4px;font-weight:500}
+.dictionary-result p{line-height:1.65;margin:8px 0 14px}
+.dictionary-result .dictionary-pinyin{color:#dcb9d8;margin:0 0 8px}
+.dictionary-credit{margin-top:24px;line-height:1.8}.dictionary-credit a{color:inherit;text-decoration:underline}
+#dictionary-more{margin-top:18px}#dictionary-status{min-height:2.5em;margin-top:12px}
+@media(max-width:600px){.section-head>.dictionary-actions{width:100%}.dictionary-actions button{min-height:44px}.dictionary-result .dictionary-actions{align-items:stretch}.dictionary-result .dictionary-actions button{flex:1}}

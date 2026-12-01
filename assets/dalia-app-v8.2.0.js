@@ -51,6 +51,9 @@ for(const raw of [...WORD_DATA,...ADDITIONAL_WORD_DATA,...REFERENCE_HANZI_DATA,.
  if(!builtins.has(ch)&&validWord({ch,pinyin:raw[1],meaning:raw[2],cn:raw[3],ru:raw[4],origin}))
   builtins.set(ch,{ch,pinyin:raw[1],meaning:raw[2],cn:raw[3],ru:raw[4],level:Number(raw[5]),origin});
 }
+function acceptsPersonalCard(ch, builtin=builtins.get(ch)){
+ return !builtin||builtin.origin==='reference'||dictionaryNewKeys.has(ch);
+}
 function validWord(w){
  if(!w||!isHanzi(keyOf(w.ch)))return false;
  const cleanText=x=>typeof x==='string'&&x.trim()&&!/^(?:—|нет перевода|неизвестно|undefined|null|перевод не найден|пример не найден|translation unavailable)$/i.test(x.trim());
@@ -203,7 +206,7 @@ function todayReview(ch){const next=nextStudyDate(ch);if(!state.learned.includes
 function migrateState(){
   const exists=readJSON(STORE,null);if(exists&&typeof exists==='object'&&!Array.isArray(exists)){const s={...initial(),...exists};s.practiceLevels=validPracticeLevels(s.practiceLevels);s.custom=Array.isArray(s.custom)?s.custom:[];s.drafts=cleanPhotoDrafts(s.drafts);s.hidden=unique(s.hidden);s.learned=unique(s.learned);s.autoLearned=unique(s.autoLearned).filter(ch=>s.learned.includes(ch));s.favorites=unique(s.favorites);s.quoteFavorites=(Number(s.quoteSchema)===2?(Array.isArray(s.quoteFavorites)?s.quoteFavorites:[]):remapOldQuotes(s.quoteFavorites)).filter(i=>Number.isInteger(i)&&i>=0&&i<QUOTE_DATA.length);s.quoteSchema=2;s.srs=s.srs&&typeof s.srs==='object'&&!Array.isArray(s.srs)?s.srs:{};s.writingGuideMode=s.writingGuideMode==='trace'?'trace':'memory';s.writingStats=cleanWritingStats(s.writingStats);s.skillStats=cleanSkillStats(s.skillStats);s.studyDays=cleanStudyDays(s.studyDays);s.pinyinPreference=['adaptive','always'].includes(s.pinyinPreference)?s.pinyinPreference:'adaptive';s.wisdomShowPinyin=s.wisdomShowPinyin!==false;s.daily=s.daily&&typeof s.daily==='object'&&!Array.isArray(s.daily)?s.daily:{};s.quizTotals=s.quizTotals&&typeof s.quizTotals==='object'&&!Array.isArray(s.quizTotals)?s.quizTotals:{correct:0,wrong:0};return s}
   const s=initial();s.learned=unique(readJSON('hanzi_learned',[]));s.favorites=unique(readJSON('hanzi_favs',[]));
-  const photo=readJSON('hanzi_photo_words_v3',[]);for(const raw of Array.isArray(photo)?photo:[]){const w=normalizeWord(raw,'photo');if(!isHanzi(w.ch)||builtins.has(w.ch)||s.custom.some(x=>x.ch===w.ch))continue;if(validWord(w))s.custom.push(w);else {} /* неполные карточки удалены */}
+  const photo=readJSON('hanzi_photo_words_v3',[]);for(const raw of Array.isArray(photo)?photo:[]){const w=normalizeWord(raw,'photo');if(!isHanzi(w.ch)||!acceptsPersonalCard(w.ch)||s.custom.some(x=>x.ch===w.ch))continue;if(validWord(w))s.custom.push(w);else {} /* неполные карточки удалены */}
   const old=readJSON('hanzi_activity_v6',{});if(old&&typeof old==='object'){for(const [k,v] of Object.entries(old)){if(/^\d{4}-\d{2}-\d{2}$/.test(k)&&v&&typeof v==='object'){s.daily[k]={learn:Math.max(0,Number(v.learn)||0),correct:Math.max(0,Number(v.correct)||0),wrong:Math.max(0,Number(v.wrong)||0)};s.quizTotals.correct+=s.daily[k].correct;s.quizTotals.wrong+=s.daily[k].wrong}}}
   return s;
 }
@@ -289,7 +292,7 @@ function daliaSfx(kind='tap'){
   daliaNote(ctx,{freq,duration:.13,peak:.0018,attack:.032,cutoff:1000});
  }
 }
-let state=migrateState();state.practiceLevels=validPracticeLevels(state.practiceLevels);state.writingGuideMode=state.writingGuideMode==='trace'?'trace':'memory';state.writingStats=cleanWritingStats(state.writingStats);state.skillStats=cleanSkillStats(state.skillStats);state.autoLearned=unique(state.autoLearned).filter(ch=>state.learned.includes(ch));state.custom=state.custom.map(x=>normalizeWord(x,x?.origin||'custom')).filter(x=>validWord(x)&&(!builtins.has(x.ch)||builtins.get(x.ch).origin==='reference'));state.drafts=cleanPhotoDrafts(state.drafts);state.hidden=[];let displayLimit=48,page='learn',level='all',wordType='all',mode='meaning',dueOnly=false,question=null,previousQuestion=null,answered=false,activeQuoteIndex=Math.floor(Math.random()*100),quoteFavoritesOnly=false,wordStack=[],currentWord=null,toastTimer=null;
+let state=migrateState();state.practiceLevels=validPracticeLevels(state.practiceLevels);state.writingGuideMode=state.writingGuideMode==='trace'?'trace':'memory';state.writingStats=cleanWritingStats(state.writingStats);state.skillStats=cleanSkillStats(state.skillStats);state.autoLearned=unique(state.autoLearned).filter(ch=>state.learned.includes(ch));state.custom=state.custom.map(x=>normalizeWord(x,x?.origin||'custom')).filter(x=>validWord(x)&&acceptsPersonalCard(x.ch));state.drafts=cleanPhotoDrafts(state.drafts);state.hidden=[];let displayLimit=48,page='learn',level='all',wordType='all',mode='meaning',dueOnly=false,question=null,previousQuestion=null,answered=false,activeQuoteIndex=Math.floor(Math.random()*100),quoteFavoritesOnly=false,wordStack=[],currentWord=null,toastTimer=null;
 // Wisdom entries are intentionally isolated from the dictionary, training and random cards.
 function isWisdomOnly(w){
  return w.origin==='saying'||WISDOM_ONLY_KEYS.has([...String(w.ch)].filter(c=>isHanzi(c)).join(''));
@@ -300,14 +303,14 @@ function wordsMap(){
  for(const raw of state.custom){
   const w=normalizeWord(raw,raw.origin||'custom');
   if(state.hidden.includes(w.ch)||isWisdomOnly(w))continue;
-  if(validWord(w)&&(!m.has(w.ch)||m.get(w.ch).origin==='reference'))m.set(w.ch,w);
+  if(validWord(w)&&acceptsPersonalCard(w.ch))m.set(w.ch,w);
  }
  return m;
 }
 function lookup(ch){
  const key=keyOf(ch),base=builtins.get(key);
  const raw=state.custom.find(x=>keyOf(x.ch)===key);
- if(!raw||state.hidden.includes(key)||(base&&base.origin!=='reference'))return base;
+ if(!raw||state.hidden.includes(key)||!acceptsPersonalCard(key,base))return base;
  const w=normalizeWord(raw,raw.origin||'custom');
  return validWord(w)&&!isWisdomOnly(w)?w:base;
 }
@@ -349,7 +352,7 @@ function restoreCheckpoint(point){
  catch(err){toast('Не удалось восстановить: '+err.message,'bad')}
 }
 
-function save({quiet=false}={}){checkpointState();state.practiceLevels=validPracticeLevels(state.practiceLevels);state.writingGuideMode=state.writingGuideMode==='trace'?'trace':'memory';state.writingStats=cleanWritingStats(state.writingStats);state.skillStats=cleanSkillStats(state.skillStats);state.studyDays=cleanStudyDays(state.studyDays);state.drafts=cleanPhotoDrafts(state.drafts);state.custom=[...new Map(state.custom.map(x=>[keyOf(x.ch),x])).values()].filter(w=>validWord(normalizeWord(w))&&(!builtins.has(w.ch)||builtins.get(w.ch).origin==='reference'));state.hidden=ownHiddenOnly(state.hidden,state.custom);state.favorites=unique(state.favorites);state.learned=unique(state.learned);state.autoLearned=unique(state.autoLearned).filter(ch=>state.learned.includes(ch));try{const payload=JSON.stringify(state);localStorage.setItem(STORE,payload);if(localStorage.getItem(STORE)!==payload)throw Error('Проверка записи не прошла');storageFailure=false;updateStats();return true}catch(e){if(!storageFailure||!quiet)toast('Прогресс не сохранился! Проверь место в браузере и скачай резервную копию в настройках.','bad');storageFailure=true;updateStats();return false}}
+function save({quiet=false}={}){checkpointState();state.practiceLevels=validPracticeLevels(state.practiceLevels);state.writingGuideMode=state.writingGuideMode==='trace'?'trace':'memory';state.writingStats=cleanWritingStats(state.writingStats);state.skillStats=cleanSkillStats(state.skillStats);state.studyDays=cleanStudyDays(state.studyDays);state.drafts=cleanPhotoDrafts(state.drafts);state.custom=[...new Map(state.custom.map(x=>[keyOf(x.ch),x])).values()].filter(w=>validWord(normalizeWord(w))&&acceptsPersonalCard(w.ch));state.hidden=ownHiddenOnly(state.hidden,state.custom);state.favorites=unique(state.favorites);state.learned=unique(state.learned);state.autoLearned=unique(state.autoLearned).filter(ch=>state.learned.includes(ch));try{const payload=JSON.stringify(state);localStorage.setItem(STORE,payload);if(localStorage.getItem(STORE)!==payload)throw Error('Проверка записи не прошла');storageFailure=false;updateStats();return true}catch(e){if(!storageFailure||!quiet)toast('Прогресс не сохранился! Проверь место в браузере и скачай резервную копию в настройках.','bad');storageFailure=true;updateStats();return false}}
 function stats(){
  const words=wordsMap(),learnedKeys=new Set(state.learned),favoriteKeys=new Set(state.favorites);
  let learned=0,due=0,favorites=0;

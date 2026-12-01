@@ -41,9 +41,8 @@ function setup(){
 }
 let ui=setup();ui.input.value='我学生';ui.click('Проверить');assert.equal(ui.input.disabled,undefined);assert.equal(ui.scores.length,0);assert.match(ui.feedback.textContent,/нужно 是/);ui.input.value='我是学生';ui.click('Проверить ещё раз');assert.equal(ui.scores.length,1);assert.equal(ui.scores[0][2].assisted,true);
 ui=setup();ui.input.value='我是一名学生';ui.click('Проверить');ui.click('Показать ответ');assert.equal(ui.scores.length,0);assert.match(ui.feedback.textContent,/без оценки/);
-ui=setup();ui.input.value='我是一名学生';ui.click('Проверить');ui.click('Сравнить с примером');ui.input.value='我是学生';ui.click('Проверить ещё раз');assert.equal(ui.scores.length,0);
 ui=setup();ui.input.value='我是一个学生';ui.click('Проверить');assert.equal(ui.scores.length,1);assert.equal(ui.scores[0][2].correct,true);assert.equal(ui.input.disabled,true);ui.input.listeners.keydown({key:'Enter',preventDefault(){}});assert.equal(ui.scores.length,1);
 ui=setup();ui.click('Подсказка');ui.input.value='我是学生';ui.click('Проверить');assert.equal(ui.scores[0][2].hint,true);
-ui=setup();ui.input.value='我是一名学生';ui.click('Проверить');ui.click('Пропустить без оценки');assert.equal(ui.scores.length,0);assert.equal(ui.advances(),1);
+ui=setup();ui.input.value='我是一名学生';ui.click('Проверить');ui.click('Показать ответ');ui.click('Следующее предложение →');assert.equal(ui.scores.length,0);assert.equal(ui.advances(),1);
 ui=setup();ui.input.value='我是学生';ui.input.listeners.keydown({key:'Enter',isComposing:true,preventDefault(){throw Error('IME submission')}});assert.equal(ui.scores.length,0);
 console.log(`PASS: translation validation and UI/scoring regressions; ${expanded} catalogue rows, ${alternatives} alternative answers.`);
